@@ -103,5 +103,11 @@
     "datei": "assets/ui/schuss.webp",
     "breite": 169,
     "hoehe": 192
+  },
+  "schild": {
+    "datei": "assets/ui/schild.webp",
+    "breite": 900,
+    "hoehe": 489,
+    "tafelOben": 0.415
   }
 }

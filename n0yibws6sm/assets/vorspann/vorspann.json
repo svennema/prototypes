@@ -6,6 +6,7 @@
       "stimme": "assets/vorspann/stimme1.mp3",
       "stimmeSekunden": 7.31,
       "text": "Andalusien, früh am Morgen. Auf dem Dorfplatz warten Straßentiere. Die Näpfe sind leer.",
+      "lage": "33% 50%",
       "video": "assets/vorspann/szene1.mp4",
       "videoSekunden": 6.04
     },
@@ -15,6 +16,7 @@
       "stimme": "assets/vorspann/stimme2.mp3",
       "stimmeSekunden": 8.05,
       "text": "Dann rollt der Transporter von VETO auf den Platz. An Bord: Futter für alle – und eine Hündin, die den Weg kennt.",
+      "lage": "35% 50%",
       "video": "assets/vorspann/szene2.mp4",
       "videoSekunden": 6.04
     },
@@ -24,6 +26,7 @@
       "stimme": "assets/vorspann/stimme3.mp3",
       "stimmeSekunden": 5.8,
       "text": "Das Futter steckt in Blasen. Mit der Schleuder bringst du es dorthin, wo es gebraucht wird.",
+      "lage": "45% 50%",
       "video": "assets/vorspann/szene3.mp4",
       "videoSekunden": 6.04
     },
@@ -33,6 +36,7 @@
       "stimme": "assets/vorspann/stimme4.mp3",
       "stimmeSekunden": 3.16,
       "text": "Ziel gut. Jeder Treffer füttert.",
+      "lage": "50% 50%",
       "video": "assets/vorspann/szene4.mp4",
       "videoSekunden": 6.04
     }
