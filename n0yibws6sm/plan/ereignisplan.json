@@ -23,6 +23,46 @@
     ],
     "12": [
       { "ereignis": "sonne", "nachSchuss": 9, "staerke": 2 }
+    ],
+    "13": [
+      { "ereignis": "sonne", "nachSchuss": 6, "staerke": 1 }
+    ],
+    "14": [
+      { "ereignis": "spende", "nachSchuss": 5 }
+    ],
+    "15": [
+      { "ereignis": "marktzeit", "nachSchuss": 6 }
+    ],
+    "16": [
+      { "ereignis": "wind", "nachSchuss": 0, "staerke": 2 }
+    ],
+    "18": [
+      { "ereignis": "regenschauer", "nachSchuss": 5 }
+    ],
+    "19": [
+      { "ereignis": "nachschub", "nachSchuss": 8 }
+    ],
+    "20": [
+      { "ereignis": "spende", "nachSchuss": 10 }
+    ],
+    "22": [
+      { "ereignis": "sonne", "nachSchuss": 7, "staerke": 2 }
+    ],
+    "23": [
+      { "ereignis": "wind", "nachSchuss": 4, "staerke": 1 }
+    ],
+    "24": [
+      { "ereignis": "staubwind", "nachSchuss": 5, "staerke": 2 }
+    ],
+    "26": [
+      { "ereignis": "spende", "nachSchuss": 6 }
+    ],
+    "28": [
+      { "ereignis": "sturmboee", "nachSchuss": 6, "staerke": 2 },
+      { "ereignis": "wind", "nachSchuss": 12, "staerke": 2 }
+    ],
+    "29": [
+      { "ereignis": "spende", "nachSchuss": 5 }
     ]
   }
 }
