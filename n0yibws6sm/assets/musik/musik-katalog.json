@@ -1,0 +1,482 @@
+{
+ "hinweis": "Auszug aus der VETO-Musikbibliothek C:\\Dev\\GAME-MUSIC (werkzeuge/uebernehmen.py) – nicht von Hand bearbeiten, neu übernehmen. Felder: LIESMICH.md der Bibliothek.",
+ "bibliothek_stand": "1adf4fb",
+ "stuecke": [
+  {
+   "kennung": "andalusien-aufbruch",
+   "titel": "Die letzten Schüsse",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "aufbruch",
+   "variante": "a",
+   "stimmung": "zuversichtlich, mehr Antrieb, nicht hektisch",
+   "energie": 4,
+   "eignung": [
+    "letzte Züge",
+    "Kettenreaktion",
+    "Finale"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 87.49,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.0,
+   "hoehen_ueber_4khz": 0.41,
+   "naht": null,
+   "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-aufbruch.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-aufbruch.m4a"
+   },
+   "original": "original/andalusien-aufbruch.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "627b9e5d-f2b9-4eb6-8534-5799c000fc92",
+    "datum": "2026-11-29",
+    "prompt_kern": "Aufbruch für die letzten Schüsse: Marimba und Gitarre zusammen, aktiver Bass, weiches Arpeggio, Klatschen, Cajón; zuversichtlich, kein Alarm; A-Dur, 104 BPM",
+    "credits": 13.08,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Geliefert in D-Dur, um zwei Halbtöne nach C verschoben, damit es zu den Grundthemen in C und G passt.",
+   "bytes": {
+    "ogg": 1397885,
+    "m4a": 1441736
+   },
+   "name_im_spiel": "musik-andalusien-aufbruch",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-aufbruch.ogg",
+    "m4a": "musik-andalusien-aufbruch.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-erleichterung",
+   "titel": "Futterregen",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "erleichterung",
+   "variante": "a",
+   "stimmung": "warm, erleichtert",
+   "energie": 2,
+   "eignung": [
+    "Level geschafft",
+    "Futterregen"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "G",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 24.22,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -17.0,
+   "lufs_ziel": -17.0,
+   "spitze_dbtp": -5.3,
+   "hoehen_ueber_4khz": 0.3,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-erleichterung.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-erleichterung.m4a"
+   },
+   "original": "original/andalusien-erleichterung.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "2ca68215-95d9-476f-a24c-6cdbe74c3851",
+    "datum": "2026-11-29",
+    "prompt_kern": "Erleichterung nach geschafftem Level: Marimba und Gitarre, fallende und steigende Figur, Fläche, Bass; endet ruhig auf A-Dur; 104 BPM",
+    "credits": 3.63,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen Grundton G, Profil C-Dur.",
+   "bytes": {
+    "ogg": 380714,
+    "m4a": 394422
+   },
+   "name_im_spiel": "musik-andalusien-erleichterung",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-erleichterung.ogg",
+    "m4a": "musik-andalusien-erleichterung.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-ruhe",
+   "titel": "Karte am Morgen",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "ruhe",
+   "variante": "a",
+   "stimmung": "still, sonnig, viel Luft",
+   "energie": 1,
+   "eignung": [
+    "Karte",
+    "Menü",
+    "Album"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 57.69,
+   "schleife": true,
+   "schleifenpunkte": {
+    "start_s": 0.0,
+    "ende_s": 57.69,
+    "takte": 25,
+    "blende_s": 2.308
+   },
+   "lufs": -20.0,
+   "lufs_ziel": -20.0,
+   "spitze_dbtp": -9.6,
+   "hoehen_ueber_4khz": 0.03,
+   "naht": {
+    "naht_abtastsprung": 0.0021,
+    "abtast_typisch": 0.0278,
+    "naht_pegel_db": 3.2,
+    "naht_klang": 9.69,
+    "takt_pegel_median": 4.1,
+    "takt_pegel_max": 5.3,
+    "takt_klang_median": 8.52,
+    "takt_klang_max": 17.35
+   },
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-ruhe.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-ruhe.m4a"
+   },
+   "original": "original/andalusien-ruhe.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "d0363907-60f0-4c30-ae8a-accbfb76f84f",
+    "datum": "2026-11-29",
+    "prompt_kern": "Ruhe für Karte und Menüs: einzelne Marimba-Töne, warme Synthesizer-Fläche, Gitarren-Flageoletts, sehr leiser Shaker; kein Schlagwerk, keine Melodie; A-Dur, 104 BPM, Schleife",
+    "credits": 8.72,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen G-Dur statt A-Dur (bestellt). Der Satz liegt gemessen in G, C und D; Übergänge anhören.",
+   "bytes": {
+    "ogg": 724123,
+    "m4a": 939400
+   },
+   "name_im_spiel": "musik-andalusien-ruhe",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-ruhe.ogg",
+    "m4a": "musik-andalusien-ruhe.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-schluss-nicht",
+   "titel": "Nicht geschafft",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "schluss",
+   "variante": "nicht",
+   "stimmung": "tröstlich, ermutigend",
+   "energie": 2,
+   "eignung": [
+    "nicht geschafft",
+    "neuer Versuch"
+   ],
+   "tempo_bpm": 103.4,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 8.24,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.8,
+   "hoehen_ueber_4khz": 0.03,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-schluss-nicht.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-schluss-nicht.m4a"
+   },
+   "original": "original/andalusien-schluss-nicht.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "64aef52c-f556-4cc7-b546-7d3ffab824bc",
+    "datum": "2026-11-29",
+    "prompt_kern": "Schlussakzent nicht geschafft: Marimba und Gitarre, fallende Linie, die sich am Ende hebt; tröstlich, leise; A",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen C-Dur statt A.",
+   "bytes": {
+    "ogg": 122434,
+    "m4a": 134376
+   },
+   "name_im_spiel": "musik-andalusien-schluss-nicht",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-schluss-nicht.ogg",
+    "m4a": "musik-andalusien-schluss-nicht.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-schluss-ziel",
+   "titel": "Geschafft",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "schluss",
+   "variante": "ziel",
+   "stimmung": "froh, leise",
+   "energie": 2,
+   "eignung": [
+    "Level geschafft"
+   ],
+   "tempo_bpm": 104.2,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 8.59,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -3.6,
+   "hoehen_ueber_4khz": 0.0,
+   "naht": null,
+   "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-schluss-ziel.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-schluss-ziel.m4a"
+   },
+   "original": "original/andalusien-schluss-ziel.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "ffc34ef4-2a98-4b90-94ea-4d573240608a",
+    "datum": "2026-11-29",
+    "prompt_kern": "Schlussakzent geschafft: Marimba und Gitarre steigen, Bass und Fläche lösen in A-Dur auf; leise, keine Fanfare",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Geliefert in D-Dur, um zwei Halbtöne nach C verschoben.",
+   "bytes": {
+    "ogg": 115033,
+    "m4a": 139891
+   },
+   "name_im_spiel": "musik-andalusien-schluss-ziel",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-schluss-ziel.ogg",
+    "m4a": "musik-andalusien-schluss-ziel.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-titel",
+   "titel": "Titel",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "aufbruch",
+   "variante": "titel",
+   "stimmung": "freundlich, einladend, ruhig",
+   "energie": 2,
+   "eignung": [
+    "Titel",
+    "Vorspann"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 59.09,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.4,
+   "hoehen_ueber_4khz": 0.03,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-titel.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-titel.m4a"
+   },
+   "original": "original/andalusien-titel.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "d50e0d97-1c0c-45a3-a49e-78a1e3ab08b8",
+    "datum": "2026-11-29",
+    "prompt_kern": "Titelstück: Marimba stellt ein einfaches warmes Thema vor, Gitarre und Fläche, Kontrabass, später leichter Shaker und Klatschen; A-Dur, 104 BPM",
+    "credits": 8.72,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen G-Dur statt A-Dur.",
+   "bytes": {
+    "ogg": 819402,
+    "m4a": 970459
+   },
+   "name_im_spiel": "musik-andalusien-titel",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-titel.ogg",
+    "m4a": "musik-andalusien-titel.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-unterwegs-a",
+   "titel": "Unterwegs (Marimba)",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "unterwegs",
+   "variante": "a",
+   "stimmung": "federnd, heiter, entspannt",
+   "energie": 3,
+   "eignung": [
+    "normales Level",
+    "Bubble Shooter",
+    "Rätseln"
+   ],
+   "tempo_bpm": 103.8,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 119.15,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.1,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -1.6,
+   "hoehen_ueber_4khz": 0.21,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-a.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-a.m4a"
+   },
+   "original": "original/andalusien-unterwegs-a.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "44ebe5bc-1a85-4a1b-8cb7-a04ad34cd093",
+    "datum": "2026-11-29",
+    "prompt_kern": "Grundthema A: Marimba in langen Bögen, gezupfter Kontrabass, Konzertgitarre, warme Fläche, Handklatschen und Shaker; federnd, nicht hektisch; A-Dur, 104 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen C-Dur statt A-Dur.",
+   "bytes": {
+    "ogg": 1888338,
+    "m4a": 1953737
+   },
+   "name_im_spiel": "musik-andalusien-unterwegs-a",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-unterwegs-a.ogg",
+    "m4a": "musik-andalusien-unterwegs-a.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-unterwegs-b",
+   "titel": "Unterwegs (Gitarre und Kalimba)",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "unterwegs",
+   "variante": "b",
+   "stimmung": "sonnig, gelassen",
+   "energie": 3,
+   "eignung": [
+    "normales Level",
+    "Bubble Shooter",
+    "Rätseln"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 120.01,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.4,
+   "hoehen_ueber_4khz": 0.64,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-b.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-b.m4a"
+   },
+   "original": "original/andalusien-unterwegs-b.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "69e948c8-0ab4-4be0-b320-14667911d20b",
+    "datum": "2026-11-29",
+    "prompt_kern": "Grundthema B: Konzertgitarre führt, Kalimba und Marimba antworten, Kontrabass, runde Synthesizer-Zupfer, Cajón und Shaker; A-Dur, 104 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen G-Dur statt A-Dur.",
+   "bytes": {
+    "ogg": 1949144,
+    "m4a": 1970083
+   },
+   "name_im_spiel": "musik-andalusien-unterwegs-b",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-unterwegs-b.ogg",
+    "m4a": "musik-andalusien-unterwegs-b.m4a"
+   }
+  },
+  {
+   "kennung": "andalusien-unterwegs-c",
+   "titel": "Unterwegs (Abend und Nacht)",
+   "stil": "arcade-leicht",
+   "satz": "andalusien",
+   "phase": "unterwegs",
+   "variante": "c",
+   "stimmung": "ruhig, gemütlich, etwas verträumt",
+   "energie": 2,
+   "eignung": [
+    "Level am Abend und in der Nacht",
+    "ruhige Runde"
+   ],
+   "tempo_bpm": 104.0,
+   "tempo_soll": 104,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "A-Dur",
+   "dauer_s": 119.24,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.0,
+   "hoehen_ueber_4khz": 0.06,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-c.ogg",
+    "m4a": "stuecke/arcade-leicht/andalusien/andalusien-unterwegs-c.m4a"
+   },
+   "original": "original/andalusien-unterwegs-c.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "5bbcaf80-79eb-44d5-be1e-957301badf60",
+    "datum": "2026-11-29",
+    "prompt_kern": "Grundthema C, sparsam für Abend und Nacht: E-Piano und Marimba, Kontrabass, Fläche, sehr leichter Shaker, kein Klatschen; A-Dur, 104 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen C-Dur statt A-Dur.",
+   "bytes": {
+    "ogg": 1722173,
+    "m4a": 1947551
+   },
+   "name_im_spiel": "musik-andalusien-unterwegs-c",
+   "dateien_im_spiel": {
+    "ogg": "musik-andalusien-unterwegs-c.ogg",
+    "m4a": "musik-andalusien-unterwegs-c.m4a"
+   }
+  }
+ ]
+}
