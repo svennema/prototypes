@@ -1,0 +1,69 @@
+{
+	"version": 1,
+	"teile": [
+		{
+			"id": "welt",
+			"name": "Gebäude und Gelände",
+			"vor_titel": true,
+			"datei": "teil_welt.pck",
+			"groesse": 29826976,
+			"sha256": "115f4370c2e06aa77054c8fc019f83cf3993823f9017d5740f180ba033e0de54"
+		},
+		{
+			"id": "hunde",
+			"name": "Hunde",
+			"vor_titel": false,
+			"datei": "teil_hunde.pck",
+			"groesse": 33815788,
+			"sha256": "083e6e88479b29b2a50617fe938d133331b48d5b957771bccce610a7b33d689a"
+		},
+		{
+			"id": "klang",
+			"name": "Musik und Geräusche",
+			"vor_titel": false,
+			"datei": "teil_klang.pck",
+			"groesse": 16556416,
+			"sha256": "e820e7e20a9fd0ae09a912d8d8f7fd877f0fdf96f8c4dfa7ab81f0f3ecd03616"
+		},
+		{
+			"id": "bilder",
+			"name": "Bilder",
+			"vor_titel": false,
+			"datei": "teil_bilder.pck",
+			"groesse": 10371452,
+			"sha256": "16d177b608ba459ac9de9aa19f367df01ee94f4890cd97ba7022137fc0eb0aa3"
+		},
+		{
+			"id": "gebaeude2",
+			"name": "Neue Gebäude",
+			"vor_titel": false,
+			"datei": "teil_gebaeude2.pck",
+			"groesse": 27385752,
+			"sha256": "08d6ee5dab01e1e3cd90221c246da8474c97fb9f940345648e1222b2bfe38fe1"
+		},
+		{
+			"id": "katzen",
+			"name": "Katzen",
+			"vor_titel": false,
+			"datei": "teil_katzen.pck",
+			"groesse": 39063844,
+			"sha256": "0c084e03d2d2c6b4b44a99045a9952860eefe4bd43a8520c9c56bb987aa30e10"
+		},
+		{
+			"id": "hunde2",
+			"name": "Weitere Hunde",
+			"vor_titel": false,
+			"datei": "teil_hunde2.pck",
+			"groesse": 39377748,
+			"sha256": "7eafd6937a2b5c9ff6bd7cfeedf7af72d7b6be5fb139ea73d7528ab7c72a5bb5"
+		},
+		{
+			"id": "menschen",
+			"name": "Personal und Freiwillige",
+			"vor_titel": false,
+			"datei": "teil_menschen.pck",
+			"groesse": 14842948,
+			"sha256": "bfb854065f4f886b0d6b41e51f9cf7e28541f76608202eb3604cc4e40e0b0b1e"
+		}
+	]
+}
