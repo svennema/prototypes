@@ -78,5 +78,149 @@
     "ort": "Marktplatz der Stadt",
     "breite": 1080,
     "hoehe": 1910
+  },
+  "stadtgasse": {
+    "bild": "assets/orte/stadtgasse.webp",
+    "rand": "assets/orte/stadtgasse_rand.webp",
+    "licht": "morgen",
+    "ort": "Gasse in der Altstadt",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "brunnenplatz": {
+    "bild": "assets/orte/brunnenplatz.webp",
+    "rand": "assets/orte/brunnenplatz_rand.webp",
+    "licht": "mittag",
+    "ort": "Platz mit Brunnen",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "weinberg": {
+    "bild": "assets/orte/weinberg.webp",
+    "rand": "assets/orte/weinberg_rand.webp",
+    "licht": "abend",
+    "ort": "Weinberg",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "windmuehlen": {
+    "bild": "assets/orte/windmuehlen.webp",
+    "rand": "assets/orte/windmuehlen_rand.webp",
+    "licht": "mittag",
+    "ort": "Höhenzug mit Windmühlen",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "steinbruch": {
+    "bild": "assets/orte/steinbruch.webp",
+    "rand": "assets/orte/steinbruch_rand.webp",
+    "licht": "mittag",
+    "ort": "alter Steinbruch",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "flussbett": {
+    "bild": "assets/orte/flussbett.webp",
+    "rand": "assets/orte/flussbett_rand.webp",
+    "licht": "abend",
+    "ort": "trockenes Flussbett",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "bergdorf_nacht": {
+    "bild": "assets/orte/bergdorf_nacht.webp",
+    "rand": "assets/orte/bergdorf_nacht_rand.webp",
+    "licht": "nacht",
+    "ort": "Bergdorf bei Nacht",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "klosterhof_nacht": {
+    "bild": "assets/orte/klosterhof_nacht.webp",
+    "rand": "assets/orte/klosterhof_nacht_rand.webp",
+    "licht": "nacht",
+    "ort": "Klosterhof bei Nacht",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "bergpass": {
+    "bild": "assets/orte/bergpass.webp",
+    "rand": "assets/orte/bergpass_rand.webp",
+    "licht": "morgen",
+    "ort": "Bergpass",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "mandelhain": {
+    "bild": "assets/orte/mandelhain.webp",
+    "rand": "assets/orte/mandelhain_rand.webp",
+    "licht": "mittag",
+    "ort": "Mandelhain in Blüte",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "stausee": {
+    "bild": "assets/orte/stausee.webp",
+    "rand": "assets/orte/stausee_rand.webp",
+    "licht": "abend",
+    "ort": "Ufer am Stausee",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "sonnenblumenfeld": {
+    "bild": "assets/orte/sonnenblumenfeld.webp",
+    "rand": "assets/orte/sonnenblumenfeld_rand.webp",
+    "licht": "mittag",
+    "ort": "Feldweg am Sonnenblumenfeld",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "salzebene": {
+    "bild": "assets/orte/salzebene.webp",
+    "rand": "assets/orte/salzebene_rand.webp",
+    "licht": "mittag",
+    "ort": "Salzebene in der Hitze",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "tankstelle": {
+    "bild": "assets/orte/tankstelle.webp",
+    "rand": "assets/orte/tankstelle_rand.webp",
+    "licht": "mittag",
+    "ort": "alte Tankstelle in der Hitze",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "leuchtturm": {
+    "bild": "assets/orte/leuchtturm.webp",
+    "rand": "assets/orte/leuchtturm_rand.webp",
+    "licht": "abend",
+    "ort": "Leuchtturm",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "klippen_regen": {
+    "bild": "assets/orte/klippen_regen.webp",
+    "rand": "assets/orte/klippen_regen_rand.webp",
+    "licht": "regen",
+    "ort": "Klippenweg im Regen",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "strand_nacht": {
+    "bild": "assets/orte/strand_nacht.webp",
+    "rand": "assets/orte/strand_nacht_rand.webp",
+    "licht": "nacht",
+    "ort": "Strand bei Nacht",
+    "breite": 1080,
+    "hoehe": 1910
+  },
+  "tierheim": {
+    "bild": "assets/orte/tierheim.webp",
+    "rand": "assets/orte/tierheim_rand.webp",
+    "licht": "morgen",
+    "ort": "Hof des Tierheims",
+    "breite": 1080,
+    "hoehe": 1910
   }
 }

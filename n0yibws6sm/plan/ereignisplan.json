@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "stand": "2026-11-28",
+  "stand": "2026-11-29",
   "level": {
     "6": [
       { "ereignis": "spende", "nachSchuss": 5 }
@@ -9,10 +9,10 @@
       { "ereignis": "wind", "nachSchuss": 0, "staerke": 1 }
     ],
     "8": [
-      { "ereignis": "sonne", "nachSchuss": 6, "staerke": 2 }
+      { "ereignis": "sturmboee", "nachSchuss": 6, "staerke": 1 }
     ],
     "9": [
-      { "ereignis": "marktzeit", "nachSchuss": 4 }
+      { "ereignis": "spende", "nachSchuss": 4 }
     ],
     "10": [
       { "ereignis": "nachschub", "alleSchuesse": 8, "hoechstens": 2 }
@@ -20,6 +20,9 @@
     "11": [
       { "ereignis": "sturmboee", "nachSchuss": 12, "staerke": 2 },
       { "ereignis": "wind", "nachSchuss": 20, "staerke": 1 }
+    ],
+    "12": [
+      { "ereignis": "sonne", "nachSchuss": 9, "staerke": 2 }
     ]
   }
 }
