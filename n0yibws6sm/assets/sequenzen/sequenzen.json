@@ -1,0 +1,68 @@
+{
+  "sequenzen": [
+    {
+      "kennung": "kapitel1",
+      "nachLevel": 12,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/k1.webp",
+          "stimme": "assets/sequenzen/k1.mp3",
+          "stimmeSekunden": 7.08,
+          "text": "Die Küste ist geschafft. Zwölf Futterstellen sind versorgt. Jetzt führt die Route hinauf ins Hinterland.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/k1.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
+    },
+    {
+      "kennung": "kapitel2",
+      "nachLevel": 20,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/k2.webp",
+          "stimme": "assets/sequenzen/k2.mp3",
+          "stimmeSekunden": 10.11,
+          "text": "Nacht im Klosterhof. Der Transporter wird neu beladen: Futter, Wasser und Supplements. Morgen geht es über den Pass, zurück ans Meer.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/k2.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
+    },
+    {
+      "kennung": "finale1",
+      "nachLevel": 30,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/f1.webp",
+          "stimme": "assets/sequenzen/f1.mp3",
+          "stimmeSekunden": 6.03,
+          "text": "Das Tierheim am Meer. Die große Lieferung ist angekommen, das Lager ist gefüllt.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/f1.mp4",
+          "videoSekunden": 8.04
+        },
+        {
+          "bild": "assets/sequenzen/f2.webp",
+          "stimme": "assets/sequenzen/f2.mp3",
+          "stimmeSekunden": 5.88,
+          "text": "Die Tiere entlang der Route sind kräftiger geworden. Ihre Futterstellen werden weiter versorgt.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/f2.mp4",
+          "videoSekunden": 8.04
+        },
+        {
+          "bild": "assets/sequenzen/f3.webp",
+          "stimme": "assets/sequenzen/f3.mp3",
+          "stimmeSekunden": 6.27,
+          "text": "Die Route durch Spanien ist geschafft. Der Transporter fährt weiter. Es warten noch viele Näpfe.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/f3.mp4",
+          "videoSekunden": 8.04,
+          "schlussbild": "assets/sequenzen/f3_ende.webp"
+        }
+      ]
+    }
+  ]
+}
