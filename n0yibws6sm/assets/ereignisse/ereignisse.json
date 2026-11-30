@@ -58,5 +58,10 @@
     "datei": "assets/ereignisse/nebelbank.webp",
     "breite": 188,
     "hoehe": 192
+  },
+  "tauwetter": {
+    "datei": "assets/ereignisse/tauwetter.webp",
+    "breite": 186,
+    "hoehe": 192
   }
 }

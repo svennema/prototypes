@@ -63,6 +63,36 @@
           "schlussbild": "assets/sequenzen/f3_ende.webp"
         }
       ]
+    },
+    {
+      "kennung": "auftakt_welt2",
+      "nachLevel": 0,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w2_auftakt.webp",
+          "stimme": "assets/sequenzen/w2_auftakt.mp3",
+          "stimmeSekunden": 9.17,
+          "text": "Der Transporter fährt weiter. Zwei Tage später liegt Schnee auf der Straße. Im Dorf hinter dem Pass warten Tiere auf den Winter.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w2_auftakt.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
+    },
+    {
+      "kennung": "welt2_kapitel1",
+      "nachLevel": 2110,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w2_k1.webp",
+          "stimme": "assets/sequenzen/w2_k1.mp3",
+          "stimmeSekunden": 10.03,
+          "text": "Am Dorfrand steht jetzt jeden Tag Futter. Doina und ihre Welpen kommen jeden Abend. Ursu auch. Der Winter ist noch lang. Die Futterstelle bleibt.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w2_k1.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
     }
   ]
 }
