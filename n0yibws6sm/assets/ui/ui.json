@@ -74,9 +74,9 @@
     "breite": 192,
     "hoehe": 176
   },
-  "snack": {
-    "datei": "assets/ui/snack.webp",
-    "breite": 192,
+  "coin": {
+    "datei": "assets/ui/coin.webp",
+    "breite": 188,
     "hoehe": 192
   },
   "pause": {
