@@ -252,6 +252,36 @@ const engine = new Engine(GODOT_CONFIG);
     || window.matchMedia('(display-mode: standalone)').matches
     || window.matchMedia('(display-mode: fullscreen)').matches;
   var finger = window.matchMedia('(pointer: coarse)').matches;
+
+  // Nach dem Verlassen des Vollbilds oder der Rückkehr aus einer anderen App zeigt Chrome auf Android die Seite
+  // mitunter verkleinert (wie herausgezoomt), und das Spiel erfährt nichts von der endgültigen Größe.
+  // Deshalb: Seitenmaßstab neu festlegen und dem Spiel mehrmals eine Größenänderung melden.
+  if (finger) {
+    var richtenZeiten = [];
+    var richtenEinmal = function () {
+      try {
+        var m = d.querySelector('meta[name="viewport"]');
+        if (m) {
+          var inhalt = m.getAttribute('data-pv-inhalt') || m.getAttribute('content') || 'width=device-width, initial-scale=1';
+          m.setAttribute('data-pv-inhalt', inhalt);
+          m.setAttribute('content', inhalt + ', minimum-scale=1, maximum-scale=1');
+          requestAnimationFrame(function () { m.setAttribute('content', inhalt + ', minimum-scale=1'); });
+        }
+        if (window.scrollX || window.scrollY) window.scrollTo(0, 0);
+        window.dispatchEvent(new Event('resize'));
+      } catch (e) { /* nur eine Hilfe; das Spiel läuft auch ohne */ }
+    };
+    var richten = function () {
+      richtenZeiten.forEach(clearTimeout);
+      richtenZeiten = [0, 150, 400, 900, 1800].map(function (ms) { return setTimeout(richtenEinmal, ms); });
+    };
+    d.addEventListener('fullscreenchange', richten);
+    d.addEventListener('webkitfullscreenchange', richten);
+    d.addEventListener('visibilitychange', function () { if (!d.hidden) richten(); });
+    window.addEventListener('pageshow', richten);
+    window.addEventListener('focus', richten);
+    if (screen.orientation && screen.orientation.addEventListener) screen.orientation.addEventListener('change', richten);
+  }
   // Vom Home-Bildschirm gestartet läuft das Spiel schon ohne Leisten; am Rechner stört der Hinweis nur.
   if (alsApp || !finger) return;
 
