@@ -1,6 +1,6 @@
 {
  "hinweis": "Auszug aus der VETO-Musikbibliothek C:\\Dev\\GAME-MUSIC (werkzeuge/uebernehmen.py) – nicht von Hand bearbeiten, neu übernehmen. Felder: LIESMICH.md der Bibliothek.",
- "bibliothek_stand": "1adf4fb",
+ "bibliothek_stand": "71df6b1",
  "stuecke": [
   {
    "kennung": "andalusien-aufbruch",
@@ -476,6 +476,432 @@
    "dateien_im_spiel": {
     "ogg": "musik-andalusien-unterwegs-c.ogg",
     "m4a": "musik-andalusien-unterwegs-c.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-aufbruch",
+   "titel": "Die letzten Schüsse",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "aufbruch",
+   "variante": "a",
+   "stimmung": "zuversichtlich, mehr Antrieb, nicht hektisch",
+   "energie": 4,
+   "eignung": [
+    "letzte Züge",
+    "Kettenreaktion",
+    "Finale"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 88.55,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.2,
+   "hoehen_ueber_4khz": 0.09,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-aufbruch.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-aufbruch.m4a"
+   },
+   "original": "original/karpaten-aufbruch.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "48ea10bd-cbd2-4581-98a0-44d9c8b0d6e9",
+    "datum": "2026-11-30",
+    "prompt_kern": "Aufbruch für die letzten Schüsse: Marimba und Hackbrett zusammen, aktiver Bass, weiches Arpeggio, Pizzicato, Klatschen, Besen; zuversichtlich, kein Alarm; G-Dur, 100 BPM",
+    "credits": 13.08,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1391335,
+    "m4a": 1446568
+   },
+   "name_im_spiel": "musik-karpaten-aufbruch",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-aufbruch.ogg",
+    "m4a": "musik-karpaten-aufbruch.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-erleichterung",
+   "titel": "Futterregen im Schnee",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "erleichterung",
+   "variante": "a",
+   "stimmung": "warm, erleichtert",
+   "energie": 2,
+   "eignung": [
+    "Level geschafft",
+    "Futterregen"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 24.37,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -17.0,
+   "lufs_ziel": -17.0,
+   "spitze_dbtp": -4.8,
+   "hoehen_ueber_4khz": 0.0,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-erleichterung.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-erleichterung.m4a"
+   },
+   "original": "original/karpaten-erleichterung.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "81d820aa-11be-48f3-aaa2-fdddfa8783a1",
+    "datum": "2026-11-30",
+    "prompt_kern": "Erleichterung nach geschafftem Level: Marimba und Hackbrett, fallende und steigende Figur, Fläche, Bass, etwas Celesta; endet ruhig auf G-Dur; 100 BPM",
+    "credits": 3.63,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 343119,
+    "m4a": 395338
+   },
+   "name_im_spiel": "musik-karpaten-erleichterung",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-erleichterung.ogg",
+    "m4a": "musik-karpaten-erleichterung.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-ruhe",
+   "titel": "Karte im Schnee",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "ruhe",
+   "variante": "a",
+   "stimmung": "still, klar, warm",
+   "energie": 1,
+   "eignung": [
+    "Karte",
+    "Menü",
+    "Album"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 55.2,
+   "schleife": true,
+   "schleifenpunkte": {
+    "start_s": 0.0,
+    "ende_s": 55.2,
+    "takte": 23,
+    "blende_s": 2.4
+   },
+   "lufs": -20.0,
+   "lufs_ziel": -20.0,
+   "spitze_dbtp": -6.8,
+   "hoehen_ueber_4khz": 0.26,
+   "naht": {
+    "naht_abtastsprung": 0.008,
+    "abtast_typisch": 0.0501,
+    "naht_pegel_db": 5.5,
+    "naht_klang": 13.72,
+    "takt_pegel_median": 5.1,
+    "takt_pegel_max": 6.0,
+    "takt_klang_median": 12.59,
+    "takt_klang_max": 15.12
+   },
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-ruhe.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-ruhe.m4a"
+   },
+   "original": "original/karpaten-ruhe.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "e8b196c5-1047-4c03-99e4-be66f550dc55",
+    "datum": "2026-11-30",
+    "prompt_kern": "Ruhe für Karte und Menüs: einzelne Celesta- und Marimba-Töne, warme Fläche, wenige leise Hackbrett-Töne, sehr leiser Shaker; kein Schlagwerk, kaum Melodie; nicht festlich, keine Schellen; G-Dur, 100 BPM, Schleife",
+    "credits": 8.72,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 898152,
+    "m4a": 906789
+   },
+   "name_im_spiel": "musik-karpaten-ruhe",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-ruhe.ogg",
+    "m4a": "musik-karpaten-ruhe.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-schluss-nicht",
+   "titel": "Nicht geschafft",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "schluss",
+   "variante": "nicht",
+   "stimmung": "tröstlich, ermutigend",
+   "energie": 2,
+   "eignung": [
+    "nicht geschafft",
+    "neuer Versuch"
+   ],
+   "tempo_bpm": 99.9,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 9.11,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -4.7,
+   "hoehen_ueber_4khz": 0.02,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-schluss-nicht.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-schluss-nicht.m4a"
+   },
+   "original": "original/karpaten-schluss-nicht.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "0b6336d8-2522-44b1-8b8f-013256034d3d",
+    "datum": "2026-11-30",
+    "prompt_kern": "Schlussakzent nicht geschafft: Marimba und Hackbrett, fallende Linie, die sich am Ende hebt; tröstlich, leise; G",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 137705,
+    "m4a": 148333
+   },
+   "name_im_spiel": "musik-karpaten-schluss-nicht",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-schluss-nicht.ogg",
+    "m4a": "musik-karpaten-schluss-nicht.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-schluss-ziel",
+   "titel": "Geschafft",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "schluss",
+   "variante": "ziel",
+   "stimmung": "froh, leise",
+   "energie": 2,
+   "eignung": [
+    "Level geschafft"
+   ],
+   "tempo_bpm": 200.4,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 8.14,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.7,
+   "hoehen_ueber_4khz": 0.01,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-schluss-ziel.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-schluss-ziel.m4a"
+   },
+   "original": "original/karpaten-schluss-ziel.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "2d7b0abe-aae2-4692-916f-2eeaf630815a",
+    "datum": "2026-11-30",
+    "prompt_kern": "Schlussakzent geschafft: Marimba und Celesta steigen, Bass und Fläche lösen in G-Dur auf; leise, keine Fanfare",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 119273,
+    "m4a": 132503
+   },
+   "name_im_spiel": "musik-karpaten-schluss-ziel",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-schluss-ziel.ogg",
+    "m4a": "musik-karpaten-schluss-ziel.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-unterwegs-a",
+   "titel": "Unterwegs (Marimba und Hackbrett)",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "unterwegs",
+   "variante": "a",
+   "stimmung": "federnd, heiter, gemütlich",
+   "energie": 3,
+   "eignung": [
+    "normales Level",
+    "Bubble Shooter",
+    "Rätseln"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 118.89,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -15.9,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -3.4,
+   "hoehen_ueber_4khz": 0.1,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-a.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-a.m4a"
+   },
+   "original": "original/karpaten-unterwegs-a.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "16d7176d-dff2-4512-bf72-2afff0407497",
+    "datum": "2026-11-30",
+    "prompt_kern": "Grundthema A: Marimba in langen Bögen, Hackbrett antwortet, gezupfter Kontrabass, Pizzicato, Fläche, Shaker und leises Klatschen; federnd, nicht hektisch, nicht festlich; G-Dur, 100 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1771429,
+    "m4a": 1945468
+   },
+   "name_im_spiel": "musik-karpaten-unterwegs-a",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-unterwegs-a.ogg",
+    "m4a": "musik-karpaten-unterwegs-a.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-unterwegs-b",
+   "titel": "Unterwegs (Hackbrett und Celesta)",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "unterwegs",
+   "variante": "b",
+   "stimmung": "freundlich, gelassen",
+   "energie": 3,
+   "eignung": [
+    "normales Level",
+    "Bubble Shooter",
+    "Rätseln"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "G-dur",
+   "grundton": "G",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 119.42,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.4,
+   "hoehen_ueber_4khz": 0.3,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-b.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-b.m4a"
+   },
+   "original": "original/karpaten-unterwegs-b.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "41ac2efb-714f-4822-a091-fe84c2c472b1",
+    "datum": "2026-11-30",
+    "prompt_kern": "Grundthema B: Hackbrett führt, Celesta und Marimba antworten, leise Klarinette, Kontrabass, runde Synthesizer-Zupfer, Besen und Shaker; G-Dur, 100 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1918234,
+    "m4a": 1958247
+   },
+   "name_im_spiel": "musik-karpaten-unterwegs-b",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-unterwegs-b.ogg",
+    "m4a": "musik-karpaten-unterwegs-b.m4a"
+   }
+  },
+  {
+   "kennung": "karpaten-unterwegs-c",
+   "titel": "Unterwegs (Abend, Nacht, Schneefall)",
+   "stil": "arcade-leicht",
+   "satz": "karpaten",
+   "phase": "unterwegs",
+   "variante": "c",
+   "stimmung": "ruhig, warm, etwas verträumt",
+   "energie": 2,
+   "eignung": [
+    "Level am Abend und in der Nacht",
+    "Schneefall",
+    "ruhige Runde"
+   ],
+   "tempo_bpm": 100.0,
+   "tempo_soll": 100,
+   "tonart": "C-dur",
+   "grundton": "C",
+   "tonart_soll": "G-Dur",
+   "dauer_s": 119.75,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.8,
+   "hoehen_ueber_4khz": 0.0,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-c.ogg",
+    "m4a": "stuecke/arcade-leicht/karpaten/karpaten-unterwegs-c.m4a"
+   },
+   "original": "original/karpaten-unterwegs-c.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "e9105626-3c71-4570-8cb2-486103298902",
+    "datum": "2026-11-30",
+    "prompt_kern": "Grundthema C, sparsam für Abend, Nacht und Schneefall: E-Piano und Celesta, Kontrabass, Fläche, sehr leichter Shaker, kein Klatschen; G-Dur, 100 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-BUBBLE (Ordner 14207017-b365-4232-a846-2b11861a5341)"
+   },
+   "hinweis": "Gemessen C-Dur statt G-Dur (Nachbartonart); die übrigen sieben Stücke liegen in G.",
+   "bytes": {
+    "ogg": 1514381,
+    "m4a": 1953505
+   },
+   "name_im_spiel": "musik-karpaten-unterwegs-c",
+   "dateien_im_spiel": {
+    "ogg": "musik-karpaten-unterwegs-c.ogg",
+    "m4a": "musik-karpaten-unterwegs-c.m4a"
    }
   }
  ]
