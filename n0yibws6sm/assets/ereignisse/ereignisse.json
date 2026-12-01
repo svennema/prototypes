@@ -63,5 +63,10 @@
     "datei": "assets/ereignisse/tauwetter.webp",
     "breite": 186,
     "hoehe": 192
+  },
+  "frost": {
+    "datei": "assets/ereignisse/frost.webp",
+    "breite": 186,
+    "hoehe": 192
   }
 }

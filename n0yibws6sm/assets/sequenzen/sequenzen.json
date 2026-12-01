@@ -108,6 +108,31 @@
           "videoSekunden": 8.04
         }
       ]
+    },
+    {
+      "kennung": "welt2_finale",
+      "nachLevel": 2310,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w2_f1.webp",
+          "stimme": "assets/sequenzen/w2_f1.mp3",
+          "stimmeSekunden": 8.28,
+          "text": "Das Winterquartier steht. Es gibt Hütten, Stroh und jeden Tag Futter. Alle Tiere sind geimpft und kastriert.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w2_f1.mp4",
+          "videoSekunden": 4.62
+        },
+        {
+          "bild": "assets/sequenzen/w2_f2.webp",
+          "stimme": "assets/sequenzen/w2_f2.mp3",
+          "stimmeSekunden": 7.24,
+          "text": "Für die Welpen sucht ein Verein ein Zuhause. Doina und Ursu bleiben hier. Der Winter kann kommen.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w2_f2.mp4",
+          "videoSekunden": 8.04,
+          "schlussbild": "assets/sequenzen/w2_f2_ende.webp"
+        }
+      ]
     }
   ]
 }
