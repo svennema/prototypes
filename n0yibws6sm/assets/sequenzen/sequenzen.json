@@ -93,6 +93,21 @@
           "videoSekunden": 8.04
         }
       ]
+    },
+    {
+      "kennung": "welt2_kapitel2",
+      "nachLevel": 2210,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w2_k2.webp",
+          "stimme": "assets/sequenzen/w2_k2.mp3",
+          "stimmeSekunden": 10.92,
+          "text": "Hinter dem Pass steht eine alte Sennhütte. Sie ist trocken, und der Wind kommt nicht hinein. Doina und ihre Welpen bleiben. Ursu legt sich vor die Tür.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w2_k2.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
     }
   ]
 }

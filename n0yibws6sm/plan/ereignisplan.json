@@ -72,6 +72,15 @@
     ],
     "2109": [
       { "ereignis": "spende", "nachSchuss": 5 }
+    ],
+    "2204": [
+      { "ereignis": "tauwetter", "nachSchuss": 8 }
+    ],
+    "2209": [
+      { "ereignis": "nebelbank", "nachSchuss": 6 }
+    ],
+    "2210": [
+      { "ereignis": "spende", "nachSchuss": 5 }
     ]
   }
 }
