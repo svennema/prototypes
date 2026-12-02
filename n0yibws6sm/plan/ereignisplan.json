@@ -85,6 +85,12 @@
     "2309": [
       { "ereignis": "schneefall", "nachSchuss": 4 },
       { "ereignis": "spende", "nachSchuss": 9 }
+    ],
+    "3104": [
+      { "ereignis": "muellabfuhr", "nachSchuss": 5 }
+    ],
+    "3106": [
+      { "ereignis": "spende", "nachSchuss": 5 }
     ]
   }
 }

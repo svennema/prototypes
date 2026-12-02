@@ -68,5 +68,10 @@
     "datei": "assets/ereignisse/frost.webp",
     "breite": 186,
     "hoehe": 192
+  },
+  "muellabfuhr": {
+    "datei": "assets/ereignisse/muellabfuhr.webp",
+    "breite": 186,
+    "hoehe": 192
   }
 }

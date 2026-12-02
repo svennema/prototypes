@@ -133,6 +133,21 @@
           "schlussbild": "assets/sequenzen/w2_f2_ende.webp"
         }
       ]
+    },
+    {
+      "kennung": "auftakt_welt3",
+      "nachLevel": 0,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w3_auftakt.webp",
+          "stimme": "assets/sequenzen/w3_auftakt.mp3",
+          "stimmeSekunden": 12.2,
+          "text": "Der Transporter fährt weiter nach Osten. Die Straße führt hinauf ins Hochland. Am Rand einer kleinen Stadt leben viele Tiere auf der Straße. Ein Tierheim gibt es hier nicht.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w3_auftakt.mp4",
+          "videoSekunden": 8.04
+        }
+      ]
     }
   ]
 }
