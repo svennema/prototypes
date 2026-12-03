@@ -73,5 +73,15 @@
     "datei": "assets/ereignisse/muellabfuhr.webp",
     "breite": 186,
     "hoehe": 192
+  },
+  "windstille": {
+    "datei": "assets/ereignisse/windstille.webp",
+    "breite": 94,
+    "hoehe": 192
+  },
+  "windsack": {
+    "datei": "assets/ereignisse/windsack.webp",
+    "breite": 192,
+    "hoehe": 145
   }
 }

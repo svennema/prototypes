@@ -91,6 +91,12 @@
     ],
     "3106": [
       { "ereignis": "spende", "nachSchuss": 5 }
+    ],
+    "3204": [
+      { "ereignis": "spende", "nachSchuss": 5 }
+    ],
+    "3206": [
+      { "ereignis": "windstille", "nachSchuss": 8 }
     ]
   }
 }
