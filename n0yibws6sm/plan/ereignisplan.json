@@ -97,6 +97,24 @@
     ],
     "3206": [
       { "ereignis": "windstille", "nachSchuss": 8 }
+    ],
+    "3302": [
+      { "ereignis": "windstille", "nachSchuss": 8 }
+    ],
+    "3303": [
+      { "ereignis": "sonne", "nachSchuss": 6, "staerke": 1 }
+    ],
+    "3304": [
+      { "ereignis": "spende", "nachSchuss": 5 }
+    ],
+    "3306": [
+      { "ereignis": "muellabfuhr", "nachSchuss": 5 }
+    ],
+    "3307": [
+      { "ereignis": "windstille", "nachSchuss": 10 }
+    ],
+    "3309": [
+      { "ereignis": "spende", "nachSchuss": 6 }
     ]
   }
 }

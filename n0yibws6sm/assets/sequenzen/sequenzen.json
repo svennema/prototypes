@@ -148,6 +148,31 @@
           "videoSekunden": 8.04
         }
       ]
+    },
+    {
+      "kennung": "welt3_finale",
+      "nachLevel": 3310,
+      "szenen": [
+        {
+          "bild": "assets/sequenzen/w3_f1.webp",
+          "stimme": "assets/sequenzen/w3_f1.mp3",
+          "stimmeSekunden": 9.48,
+          "text": "Das Tierschutzzentrum ist fertig. Es gibt eine Klinik, eine Quarantäne und weite Gehege. Karabaş lebt hier im Freilauf.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w3_f1.mp4",
+          "videoSekunden": 8.04
+        },
+        {
+          "bild": "assets/sequenzen/w3_f2.webp",
+          "stimme": "assets/sequenzen/w3_f2.mp3",
+          "stimmeSekunden": 8.05,
+          "text": "Für Pamuk sucht ein Verein ein Zuhause. Zeytin bleibt an der Futterstelle. Aus der Steppe kommen die Nächsten.",
+          "lage": "50% 50%",
+          "video": "assets/sequenzen/w3_f2.mp4",
+          "videoSekunden": 8.04,
+          "schlussbild": "assets/sequenzen/w3_f2_ende.webp"
+        }
+      ]
     }
   ]
 }
