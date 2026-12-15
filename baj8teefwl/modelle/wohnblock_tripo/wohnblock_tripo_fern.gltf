@@ -1,0 +1,119 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 2709,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 379,
+      "max": [
+        14217,
+        32767,
+        18858
+      ],
+      "min": [
+        -14217,
+        -32767,
+        -18858
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 379,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 379,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5420,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5420,
+      "byteLength": 7580,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "wohnblock_tripo_fern.bin",
+      "byteLength": 13000
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_742aa547-2861-493f-b437-078e7358d49c",
+      "extras": {
+        "name": "tripo_mesh_742aa547-2861-493f-b437-078e7358d49c"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_742aa547-2861-493f-b437-078e7358d49c",
+      "translation": [
+        -0.007512860000133514,
+        -0.01725839078426361,
+        -0.0038184523582458496
+      ],
+      "scale": [
+        0.47153885662555695,
+        0.47153885662555695,
+        0.47153885662555695
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "KHR_mesh_quantization"
+  ]
+}

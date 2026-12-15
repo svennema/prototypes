@@ -7,23 +7,23 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 110964,
+      "count": 19497,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 24606,
+      "count": 6696,
       "max": [
         32767,
-        17678,
-        18230
+        17662,
+        18058
       ],
       "min": [
         -32767,
-        -17678,
-        -18230
+        -17662,
+        -18058
       ],
       "normalized": true,
       "bufferView": 1,
@@ -32,7 +32,7 @@
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 24606,
+      "count": 6696,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,7 +40,7 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 24606,
+      "count": 6696,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 16
@@ -50,13 +50,13 @@
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 221928,
+      "byteLength": 38996,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 221928,
-      "byteLength": 492120,
+      "byteOffset": 38996,
+      "byteLength": 133920,
       "byteStride": 20,
       "target": 34962
     }
@@ -113,7 +113,7 @@
   "buffers": [
     {
       "uri": "lieferwagen_tripo.bin",
-      "byteLength": 714048
+      "byteLength": 172916
     }
   ],
   "materials": [
@@ -156,14 +156,14 @@
     {
       "name": "tripo_node_064bad0f-8189-4f66-ab74-752bfbb84895",
       "translation": [
-        0.0001246035099029541,
-        0.000018402934074401855,
-        0.00003841519355773926
+        -0.00005771219730377197,
+        -0.00018081068992614746,
+        0.00006495416164398193
       ],
       "scale": [
-        0.4906182587146759,
-        0.4906182587146759,
-        0.4906182587146759
+        0.4904359430074692,
+        0.4904359430074692,
+        0.4904359430074692
       ],
       "mesh": 0
     }

@@ -1,0 +1,119 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 681,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 74,
+      "max": [
+        24807,
+        30431,
+        32767
+      ],
+      "min": [
+        -24807,
+        -30431,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 74,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 74,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 1364,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1364,
+      "byteLength": 1480,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "reifen_tripo_fern.bin",
+      "byteLength": 2844
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_c9309384-f6d8-4ee4-b4d5-a47a1a974144",
+      "extras": {
+        "name": "tripo_mesh_c9309384-f6d8-4ee4-b4d5-a47a1a974144"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_c9309384-f6d8-4ee4-b4d5-a47a1a974144",
+      "translation": [
+        -0.004107356071472168,
+        0.0007826536893844604,
+        -0.000008568167686462402
+      ],
+      "scale": [
+        0.47474493086338043,
+        0.47474493086338043,
+        0.47474493086338043
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "KHR_mesh_quantization"
+  ]
+}

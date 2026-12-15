@@ -1,0 +1,119 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 17958,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 6322,
+      "max": [
+        27435,
+        29391,
+        32767
+      ],
+      "min": [
+        -27435,
+        -29391,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 6322,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 6322,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 35916,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 35916,
+      "byteLength": 126440,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "paletten_tripo_nah.bin",
+      "byteLength": 162356
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_15ba7282-1649-4af5-80c0-d3254bdacef1",
+      "extras": {
+        "name": "tripo_mesh_15ba7282-1649-4af5-80c0-d3254bdacef1"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_15ba7282-1649-4af5-80c0-d3254bdacef1",
+      "translation": [
+        0.0007428377866744995,
+        -0.00042816996574401855,
+        0.00024709105491638184
+      ],
+      "scale": [
+        0.4973759055137634,
+        0.4973759055137634,
+        0.4973759055137634
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "KHR_mesh_quantization"
+  ]
+}
