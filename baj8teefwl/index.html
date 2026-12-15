@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#13372D" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE · Grafikdemo</title>
-    <script type="module" crossorigin src="./assets/index-CT0k145R.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DHcYEzJ0.css">
+    <script type="module" crossorigin src="./assets/index-6P7VJCyV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BASmQw2e.css">
   </head>
   <body>
     <canvas id="buehne" aria-label="Grafikdemo: ein Hund rennt über eine nasse Straße am Stadtrand"></canvas>
@@ -29,23 +29,60 @@
       <button type="button" class="knopf" id="k-texturen"><span class="bez">Texturen</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-tier"><span class="bez">Tier</span><span class="wert">Hund</span></button>
       <button type="button" class="knopf" id="k-gelaende"><span class="bez">Gelände</span><span class="wert">an</span></button>
+      <button type="button" class="knopf" id="k-kamera"><span class="bez">Kamera</span><span class="wert">hinten</span></button>
       <button type="button" class="knopf" id="k-selbstlauf"><span class="bez">Selbstlauf</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-leitbild"><span class="bez">Leitbild</span><span class="wert">zeigen</span></button>
       <button type="button" class="knopf" id="k-fps"><span class="bez">Bilder/s</span><span class="wert">aus</span></button>
+      <button type="button" class="knopf" id="k-zusammenstoesse"><span class="bez">Zusammenstöße</span><span class="wert">an</span></button>
     </header>
+
+    <div id="spielanzeige">
+      <div class="anzeige" id="a-vorsprung" role="meter" aria-label="Vorsprung" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3">
+        <span class="a-bez">Vorsprung</span>
+        <span class="a-abschnitte"><span class="a-teil voll"></span><span class="a-teil voll"></span><span class="a-teil voll"></span></span>
+        <span class="a-zahl">3/3</span>
+      </div>
+      <div class="anzeige" id="a-kraft" role="meter" aria-label="Kraft" aria-valuemin="0" aria-valuemax="3" aria-valuenow="3">
+        <span class="a-bez">Kraft</span>
+        <span class="a-abschnitte"><span class="a-teil voll"></span><span class="a-teil voll"></span><span class="a-teil voll"></span></span>
+        <span class="a-zahl">3/3</span>
+        <span class="a-ladung versteckt" id="a-ladung"><span class="a-ladung-fuellung" id="a-ladung-fuellung"></span><span class="a-ladung-text">Laden</span></span>
+      </div>
+    </div>
+
+    <div id="hinweis-steuerung" class="versteckt" aria-live="polite">
+      <div class="hs-titel">Sonderbewegungen</div>
+      <div class="hs-zeile"><b>2× zur Seite</b> wischen: Rolle</div>
+      <div class="hs-zeile"><b>2× nach oben</b> wischen: Megasprung</div>
+      <div class="hs-zeile"><b>Unten halten</b>: Kräfte sammeln</div>
+      <div class="hs-zeile"><b>Loslassen</b>: Turbo</div>
+    </div>
+
+    <div id="versteck" class="versteckt" aria-live="polite">Im Spiel schlüpft das Tier jetzt in ein Versteck. Die Demo füllt den Vorsprung wieder auf.</div>
 
     <div id="werte" class="versteckt" aria-hidden="true"></div>
 
+    <div id="warnungen" aria-hidden="true">
+      <div class="warnung versteckt" id="warnung-0"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
+      <div class="warnung versteckt" id="warnung-1"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
+      <div class="warnung versteckt" id="warnung-2"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
+    </div>
+
+    <div id="unten-texte">
+      <div id="einblendung" class="versteckt" aria-live="polite"></div>
+      <div id="vorfuehrung-text" class="versteckt" aria-live="polite"><div class="vf-titel" id="vf-titel"></div><div class="vf-satz" id="vf-satz"></div></div>
+    </div>
+
     <footer id="fuss">
       <div class="zaehler"><span class="bez">Futter</span> <span id="z-futter">0</span><span class="bez abstand">Meter</span> <span id="z-meter">0</span></div>
-      <button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button>
-      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.5</div>
+      <span class="fuss-knoepfe"><button type="button" id="k-vorfuehrung" class="fuss-knopf">Vorführung</button><button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button></span>
+      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.6</div>
     </footer>
 
     <div id="laden">
       <div class="laden-inhalt">
         <div class="laden-titel">VETO-ESCAPE</div>
-        <div class="laden-text">Grafikdemo · Version 0.5 · kein Spiel</div>
+        <div class="laden-text">Grafikdemo · Version 0.6 · kein Spiel</div>
         <div class="laden-balken"><div id="laden-fortschritt"></div></div>
         <div class="laden-text" id="laden-status">Lädt Texturen und Modelle …</div>
       </div>
