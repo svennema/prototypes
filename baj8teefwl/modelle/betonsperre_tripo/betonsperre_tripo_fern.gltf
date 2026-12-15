@@ -7,22 +7,22 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 564,
+      "count": 597,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 89,
+      "count": 280,
       "max": [
-        8973,
-        10993,
+        9137,
+        11193,
         32767
       ],
       "min": [
-        -8973,
-        -10993,
+        -9137,
+        -11193,
         -32767
       ],
       "normalized": true,
@@ -31,8 +31,8 @@
     },
     {
       "type": "VEC3",
-      "componentType": 5122,
-      "count": 89,
+      "componentType": 5120,
+      "count": 280,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,39 +40,69 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 89,
+      "count": 280,
       "normalized": true,
       "bufferView": 1,
-      "byteOffset": 16
+      "byteOffset": 12
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 1128,
+      "byteLength": 1196,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 1128,
-      "byteLength": 1780,
-      "byteStride": 20,
+      "byteOffset": 1196,
+      "byteLength": 4480,
+      "byteStride": 16,
       "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "betonsperre_tripo_fern_farbe",
+      "mimeType": "image/webp",
+      "uri": "betonsperre_tripo_fern_farbe.webp"
     }
   ],
   "buffers": [
     {
       "uri": "betonsperre_tripo_fern.bin",
-      "byteLength": 2908
+      "byteLength": 5676
+    }
+  ],
+  "materials": [
+    {
+      "name": "betonsperre_tripo_fern",
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9585690278632968,
+        "metallicFactor": 0.023030036804722806,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
     }
   ],
   "meshes": [
     {
-      "name": "tripo_mesh_c45456b2-3383-4d8b-aa96-80dbe4d3f9d9",
-      "extras": {
-        "name": "tripo_mesh_c45456b2-3383-4d8b-aa96-80dbe4d3f9d9"
-      },
+      "name": "tripo_mesh_c45456b2-3383-4d8b-aa96-80dbe4d3f9d9.001",
       "primitives": [
         {
           "attributes": {
@@ -81,6 +111,7 @@
             "TEXCOORD_0": 3
           },
           "mode": 4,
+          "material": 0,
           "indices": 0
         }
       ]
@@ -88,22 +119,23 @@
   ],
   "nodes": [
     {
-      "name": "tripo_node_c45456b2-3383-4d8b-aa96-80dbe4d3f9d9",
+      "name": "fern",
       "translation": [
-        -0.0013957545161247253,
-        -0.0011426657438278198,
-        0.003741130232810974
+        -0.00010340660810470581,
+        -0.0004075393080711365,
+        -0.0009277313947677612
       ],
       "scale": [
-        0.48634253442287445,
-        0.48634253442287445,
-        0.48634253442287445
+        0.48864133656024933,
+        0.48864133656024933,
+        0.48864133656024933
       ],
       "mesh": 0
     }
   ],
   "scenes": [
     {
+      "name": "Scene",
       "nodes": [
         0
       ]

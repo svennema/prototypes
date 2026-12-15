@@ -7,22 +7,22 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 681,
+      "count": 585,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 74,
+      "count": 410,
       "max": [
-        24807,
-        30431,
+        23850,
+        29567,
         32767
       ],
       "min": [
-        -24807,
-        -30431,
+        -23850,
+        -29567,
         -32767
       ],
       "normalized": true,
@@ -31,8 +31,8 @@
     },
     {
       "type": "VEC3",
-      "componentType": 5122,
-      "count": 74,
+      "componentType": 5120,
+      "count": 410,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,39 +40,69 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 74,
+      "count": 410,
       "normalized": true,
       "bufferView": 1,
-      "byteOffset": 16
+      "byteOffset": 12
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 1364,
+      "byteLength": 1172,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 1364,
-      "byteLength": 1480,
-      "byteStride": 20,
+      "byteOffset": 1172,
+      "byteLength": 6560,
+      "byteStride": 16,
       "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "reifen_tripo_fern_farbe",
+      "mimeType": "image/webp",
+      "uri": "reifen_tripo_fern_farbe.webp"
     }
   ],
   "buffers": [
     {
       "uri": "reifen_tripo_fern.bin",
-      "byteLength": 2844
+      "byteLength": 7732
+    }
+  ],
+  "materials": [
+    {
+      "name": "reifen_tripo_fern",
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.8872492944493013,
+        "metallicFactor": 0.04474473093070236,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
     }
   ],
   "meshes": [
     {
-      "name": "tripo_mesh_c9309384-f6d8-4ee4-b4d5-a47a1a974144",
-      "extras": {
-        "name": "tripo_mesh_c9309384-f6d8-4ee4-b4d5-a47a1a974144"
-      },
+      "name": "tripo_mesh_c9309384-f6d8-4ee4-b4d5-a47a1a974144.001",
       "primitives": [
         {
           "attributes": {
@@ -81,6 +111,7 @@
             "TEXCOORD_0": 3
           },
           "mode": 4,
+          "material": 0,
           "indices": 0
         }
       ]
@@ -88,22 +119,23 @@
   ],
   "nodes": [
     {
-      "name": "tripo_node_c9309384-f6d8-4ee4-b4d5-a47a1a974144",
+      "name": "fern",
       "translation": [
-        -0.004107356071472168,
-        0.0007826536893844604,
-        -0.000008568167686462402
+        -0.005624428391456604,
+        0.000732719898223877,
+        0.0006226450204849243
       ],
       "scale": [
-        0.47474493086338043,
-        0.47474493086338043,
-        0.47474493086338043
+        0.4885431379079819,
+        0.4885431379079819,
+        0.4885431379079819
       ],
       "mesh": 0
     }
   ],
   "scenes": [
     {
+      "name": "Scene",
       "nodes": [
         0
       ]

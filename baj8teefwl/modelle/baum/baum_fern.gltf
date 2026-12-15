@@ -7,23 +7,23 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 2553,
+      "count": 4923,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 410,
+      "count": 3090,
       "max": [
-        27599,
+        28959,
         32767,
-        18178
+        20030
       ],
       "min": [
-        -27599,
+        -28959,
         -32767,
-        -18178
+        -20030
       ],
       "normalized": true,
       "bufferView": 1,
@@ -31,8 +31,8 @@
     },
     {
       "type": "VEC3",
-      "componentType": 5122,
-      "count": 410,
+      "componentType": 5120,
+      "count": 3090,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,36 +40,70 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 410,
+      "count": 3090,
       "normalized": true,
       "bufferView": 1,
-      "byteOffset": 16
+      "byteOffset": 12
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 5108,
+      "byteLength": 9848,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 5108,
-      "byteLength": 8200,
-      "byteStride": 20,
+      "byteOffset": 9848,
+      "byteLength": 49440,
+      "byteStride": 16,
       "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "baum_fern_farbe",
+      "mimeType": "image/webp",
+      "uri": "baum_fern_farbe.webp"
     }
   ],
   "buffers": [
     {
       "uri": "baum_fern.bin",
-      "byteLength": 13308
+      "byteLength": 59288
+    }
+  ],
+  "materials": [
+    {
+      "name": "baum_fern",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.7006351695341222,
+        "metallicFactor": 0.0011178951637417663,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
     }
   ],
   "meshes": [
     {
-      "name": "Mesh_0",
+      "name": "Mesh_0.001",
       "primitives": [
         {
           "attributes": {
@@ -78,6 +112,7 @@
             "TEXCOORD_0": 3
           },
           "mode": 4,
+          "material": 0,
           "indices": 0
         }
       ]
@@ -85,16 +120,16 @@
   ],
   "nodes": [
     {
-      "name": "Mesh_0",
+      "name": "fern",
       "translation": [
-        0.016340553760528564,
-        -0.029402822256088257,
-        -0.05115911364555359
+        -0.05527523159980774,
+        -0.03337183594703674,
+        0.01594322919845581
       ],
       "scale": [
-        0.9213575422763824,
-        0.9213575422763824,
-        0.9213575422763824
+        0.917388528585434,
+        0.917388528585434,
+        0.917388528585434
       ],
       "mesh": 0
     }
