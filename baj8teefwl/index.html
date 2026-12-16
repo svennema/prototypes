@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#13372D" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE · Grafikdemo</title>
-    <script type="module" crossorigin src="./assets/index-6P7VJCyV.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BASmQw2e.css">
+    <script type="module" crossorigin src="./assets/index-BJYGWqPS.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B_LPtwW_.css">
   </head>
   <body>
     <canvas id="buehne" aria-label="Grafikdemo: ein Hund rennt über eine nasse Straße am Stadtrand"></canvas>
@@ -29,6 +29,7 @@
       <button type="button" class="knopf" id="k-texturen"><span class="bez">Texturen</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-tier"><span class="bez">Tier</span><span class="wert">Hund</span></button>
       <button type="button" class="knopf" id="k-gelaende"><span class="bez">Gelände</span><span class="wert">an</span></button>
+      <button type="button" class="knopf" id="k-ebenen"><span class="bez">Ebenen</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-kamera"><span class="bez">Kamera</span><span class="wert">hinten</span></button>
       <button type="button" class="knopf" id="k-selbstlauf"><span class="bez">Selbstlauf</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-leitbild"><span class="bez">Leitbild</span><span class="wert">zeigen</span></button>
@@ -63,9 +64,9 @@
     <div id="werte" class="versteckt" aria-hidden="true"></div>
 
     <div id="warnungen" aria-hidden="true">
-      <div class="warnung versteckt" id="warnung-0"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
-      <div class="warnung versteckt" id="warnung-1"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
-      <div class="warnung versteckt" id="warnung-2"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /></svg></div>
+      <div class="warnung versteckt" id="warnung-0"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /><path class="warn-pfeil" d="M24 11 L32.5 22 H27 V34 H21 V22 H15.5 Z" /></svg></div>
+      <div class="warnung versteckt" id="warnung-1"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /><path class="warn-pfeil" d="M24 11 L32.5 22 H27 V34 H21 V22 H15.5 Z" /></svg></div>
+      <div class="warnung versteckt" id="warnung-2"><svg viewBox="0 0 48 42"><path class="warn-dreieck" d="M24 3 L45 39 H3 Z" /><rect class="warn-zeichen" x="21.5" y="13" width="5" height="15" rx="2" /><circle class="warn-zeichen" cx="24" cy="33.5" r="2.8" /><path class="warn-pfeil" d="M24 11 L32.5 22 H27 V34 H21 V22 H15.5 Z" /></svg></div>
     </div>
 
     <div id="unten-texte">
@@ -73,16 +74,26 @@
       <div id="vorfuehrung-text" class="versteckt" aria-live="polite"><div class="vf-titel" id="vf-titel"></div><div class="vf-satz" id="vf-satz"></div></div>
     </div>
 
+    <div id="frei-hinweis" class="versteckt" aria-live="polite">Ziehen dreht die Kamera, zwei Finger zoomen.</div>
+
+    <section id="frei-leiste" class="versteckt" aria-label="Kamera frei einstellen">
+      <label class="frei-regler" for="r-drehung"><span class="frei-bez">Drehung <span class="frei-wert" id="w-drehung">0°</span></span><input type="range" id="r-drehung" min="0" max="360" step="1" value="0" /></label>
+      <label class="frei-regler" for="r-hoehe"><span class="frei-bez">Höhe <span class="frei-wert" id="w-hoehe">23°</span></span><input type="range" id="r-hoehe" min="4" max="85" step="0.5" value="23" /></label>
+      <label class="frei-regler" for="r-abstand"><span class="frei-bez">Abstand <span class="frei-wert" id="w-abstand">1,0×</span></span><input type="range" id="r-abstand" min="0" max="1000" step="1" value="500" /></label>
+      <label class="frei-regler" for="r-bildwinkel"><span class="frei-bez">Bildwinkel <span class="frei-wert" id="w-bildwinkel">1,0×</span></span><input type="range" id="r-bildwinkel" min="0" max="1000" step="1" value="500" /></label>
+      <span class="frei-knoepfe"><button type="button" id="k-frei-zurueck" class="frei-knopf">Zurücksetzen</button><button type="button" id="k-frei-fertig" class="frei-knopf frei-fertig">Fertig</button></span>
+    </section>
+
     <footer id="fuss">
       <div class="zaehler"><span class="bez">Futter</span> <span id="z-futter">0</span><span class="bez abstand">Meter</span> <span id="z-meter">0</span></div>
-      <span class="fuss-knoepfe"><button type="button" id="k-vorfuehrung" class="fuss-knopf">Vorführung</button><button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button></span>
-      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.6</div>
+      <span class="fuss-knoepfe"><button type="button" id="k-vorfuehrung" class="fuss-knopf">Vorführung</button><button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button><button type="button" id="k-frei" class="fuss-knopf">Kamera frei</button></span>
+      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.7</div>
     </footer>
 
     <div id="laden">
       <div class="laden-inhalt">
         <div class="laden-titel">VETO-ESCAPE</div>
-        <div class="laden-text">Grafikdemo · Version 0.6 · kein Spiel</div>
+        <div class="laden-text">Grafikdemo · Version 0.7 · kein Spiel</div>
         <div class="laden-balken"><div id="laden-fortschritt"></div></div>
         <div class="laden-text" id="laden-status">Lädt Texturen und Modelle …</div>
       </div>
