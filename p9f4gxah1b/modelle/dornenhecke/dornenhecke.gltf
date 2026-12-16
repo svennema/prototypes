@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 20934,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 8912,
+      "max": [
+        25415,
+        27259,
+        32767
+      ],
+      "min": [
+        -25415,
+        -27259,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 8912,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 8912,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 41868,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41868,
+      "byteLength": 178240,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "dornenhecke_farbe",
+      "mimeType": "image/webp",
+      "uri": "dornenhecke_farbe.webp"
+    },
+    {
+      "name": "dornenhecke_rauheit",
+      "mimeType": "image/webp",
+      "uri": "dornenhecke_rauheit.webp"
+    },
+    {
+      "name": "dornenhecke_normale",
+      "mimeType": "image/webp",
+      "uri": "dornenhecke_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "dornenhecke.bin",
+      "byteLength": 220108
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_939dcce7-a1b0-41ed-951d-b59deb3ee87f",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_939dcce7-a1b0-41ed-951d-b59deb3ee87f",
+      "extras": {
+        "name": "tripo_mesh_939dcce7-a1b0-41ed-951d-b59deb3ee87f"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_939dcce7-a1b0-41ed-951d-b59deb3ee87f",
+      "translation": [
+        -0.013824939727783203,
+        0.0013412237167358398,
+        0
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

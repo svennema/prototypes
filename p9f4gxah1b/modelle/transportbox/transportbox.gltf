@@ -1,0 +1,187 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4794,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2113,
+      "max": [
+        28695,
+        32767,
+        32263
+      ],
+      "min": [
+        -28695,
+        -32767,
+        -32263
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2113,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2113,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 9588,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9588,
+      "byteLength": 42260,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "transportbox_farbe",
+      "mimeType": "image/webp",
+      "uri": "transportbox_farbe.webp"
+    },
+    {
+      "name": "transportbox_rauheit",
+      "mimeType": "image/webp",
+      "uri": "transportbox_rauheit.webp"
+    },
+    {
+      "name": "transportbox_normale",
+      "mimeType": "image/webp",
+      "uri": "transportbox_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "transportbox.bin",
+      "byteLength": 51848
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_5bcf5247-afe0-4953-8083-163559586238",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_5bcf5247-afe0-4953-8083-163559586238",
+      "extras": {
+        "name": "tripo_mesh_5bcf5247-afe0-4953-8083-163559586238"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_5bcf5247-afe0-4953-8083-163559586238",
+      "translation": [
+        0.0004616081714630127,
+        0.0011306703090667725,
+        0.007963180541992188
+      ],
+      "scale": [
+        0.4988693296909332,
+        0.4988693296909332,
+        0.4988693296909332
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
