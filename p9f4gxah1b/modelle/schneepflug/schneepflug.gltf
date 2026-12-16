@@ -1,0 +1,196 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 20970,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5120,
+      "count": 6925,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 6925,
+      "max": [
+        32767,
+        21586,
+        15821
+      ],
+      "min": [
+        -32767,
+        -21586,
+        -15821
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 4
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 6925,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 6925,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 41940,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41940,
+      "byteLength": 166200,
+      "byteStride": 24,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "schneepflug_farbe",
+      "mimeType": "image/webp",
+      "uri": "schneepflug_farbe.webp"
+    },
+    {
+      "name": "schneepflug_rauheit",
+      "mimeType": "image/webp",
+      "uri": "schneepflug_rauheit.webp"
+    },
+    {
+      "name": "schneepflug_normale",
+      "mimeType": "image/webp",
+      "uri": "schneepflug_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "schneepflug.bin",
+      "byteLength": 208140
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_b2c6d4f8-fc46-4957-b480-cdd7a33d971b",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_b2c6d4f8-fc46-4957-b480-cdd7a33d971b",
+      "extras": {
+        "name": "tripo_mesh_b2c6d4f8-fc46-4957-b480-cdd7a33d971b"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "TANGENT": 1,
+            "POSITION": 2,
+            "NORMAL": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_b2c6d4f8-fc46-4957-b480-cdd7a33d971b",
+      "translation": [
+        0,
+        0,
+        -0.0009895265102386475
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
