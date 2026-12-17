@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#13372D" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE · Grafikdemo</title>
-    <script type="module" crossorigin src="./assets/index-BJYGWqPS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-B_LPtwW_.css">
+    <script type="module" crossorigin src="./assets/index-BGElncLN.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-nxnpChXK.css">
   </head>
   <body>
     <canvas id="buehne" aria-label="Grafikdemo: ein Hund rennt über eine nasse Straße am Stadtrand"></canvas>
@@ -30,6 +30,7 @@
       <button type="button" class="knopf" id="k-tier"><span class="bez">Tier</span><span class="wert">Hund</span></button>
       <button type="button" class="knopf" id="k-gelaende"><span class="bez">Gelände</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-ebenen"><span class="bez">Ebenen</span><span class="wert">an</span></button>
+      <button type="button" class="knopf" id="k-gangart"><span class="bez">Gangart</span><span class="wert">normal</span></button>
       <button type="button" class="knopf" id="k-kamera"><span class="bez">Kamera</span><span class="wert">hinten</span></button>
       <button type="button" class="knopf" id="k-selbstlauf"><span class="bez">Selbstlauf</span><span class="wert">an</span></button>
       <button type="button" class="knopf" id="k-leitbild"><span class="bez">Leitbild</span><span class="wert">zeigen</span></button>
@@ -86,19 +87,19 @@
 
     <footer id="fuss">
       <div class="zaehler"><span class="bez">Futter</span> <span id="z-futter">0</span><span class="bez abstand">Meter</span> <span id="z-meter">0</span></div>
-      <span class="fuss-knoepfe"><button type="button" id="k-vorfuehrung" class="fuss-knopf">Vorführung</button><button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button><button type="button" id="k-frei" class="fuss-knopf">Kamera frei</button></span>
-      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.7</div>
+      <span class="fuss-knoepfe"><button type="button" id="k-vorfuehrung" class="fuss-knopf">Vorführung</button><button type="button" id="k-stoesse" class="fuss-knopf" title="Reaktionen bei Zusammenstößen zeigen">Stöße</button><button type="button" id="k-bewegungen" class="fuss-knopf">Bewegungen</button><button type="button" id="k-frei" class="fuss-knopf">Kamera frei</button></span>
+      <div class="hinweis">VETO-ESCAPE · GRAFIKDEMO · KEIN SPIEL · Version 0.8</div>
     </footer>
 
     <div id="laden">
       <div class="laden-inhalt">
         <div class="laden-titel">VETO-ESCAPE</div>
-        <div class="laden-text">Grafikdemo · Version 0.7 · kein Spiel</div>
+        <div class="laden-text">Grafikdemo · Version 0.8 · kein Spiel</div>
         <div class="laden-balken"><div id="laden-fortschritt"></div></div>
         <div class="laden-text" id="laden-status">Lädt Texturen und Modelle …</div>
       </div>
     </div>
-
+
   <!-- prototypen-vollbild:anfang -->
 <style id="pv-stil">
   #pv-start { position: fixed; inset: 0; z-index: 2147483647; display: flex; align-items: center; justify-content: center;
