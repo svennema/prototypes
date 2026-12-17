@@ -1,0 +1,196 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 20994,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5120,
+      "count": 5268,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 5268,
+      "max": [
+        27135,
+        32767,
+        28395
+      ],
+      "min": [
+        -27135,
+        -32767,
+        -28395
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 4
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 5268,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 5268,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 41988,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 41988,
+      "byteLength": 126432,
+      "byteStride": 24,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "sirenenmast_farbe",
+      "mimeType": "image/webp",
+      "uri": "sirenenmast_farbe.webp"
+    },
+    {
+      "name": "sirenenmast_rauheit",
+      "mimeType": "image/webp",
+      "uri": "sirenenmast_rauheit.webp"
+    },
+    {
+      "name": "sirenenmast_normale",
+      "mimeType": "image/webp",
+      "uri": "sirenenmast_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "sirenenmast.bin",
+      "byteLength": 168420
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_c023e3bb-443e-40de-8e57-c1226dc22360",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_c023e3bb-443e-40de-8e57-c1226dc22360",
+      "extras": {
+        "name": "tripo_mesh_c023e3bb-443e-40de-8e57-c1226dc22360"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "TANGENT": 1,
+            "POSITION": 2,
+            "NORMAL": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_c023e3bb-443e-40de-8e57-c1226dc22360",
+      "translation": [
+        -0.00015510618686676025,
+        0.00004433095455169678,
+        -0.0003990381956100464
+      ],
+      "scale": [
+        0.4999556690454483,
+        0.4999556690454483,
+        0.4999556690454483
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
