@@ -9,28 +9,43 @@
   <link rel="manifest" href="manifest.webmanifest">
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="theme-color" content="#13372D" />
+    <meta name="theme-color" content="#15171B" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE</title>
-    <script type="module" crossorigin src="./assets/index-B2WxeoCS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Da06TkIY.css">
+    <script type="module" crossorigin src="./assets/index-DISBuF8Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-TMJy8NO4.css">
   </head>
   <body>
-    <!-- Schritt 1d: alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt das Skript
-         (src/oberflaeche/oberflaeche.ts). Keine Stile und keine Skripte im HTML. -->
+    <!-- Schritt 1d, Oberfläche 2b (Stil VETO-FRIENDS): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t),
+         alle Bilder setzt das Skript (src/oberflaeche/oberflaeche.ts). Keine Stile und keine Skripte im HTML. -->
+    <svg class="zeichensatz" aria-hidden="true" focusable="false">
+      <symbol id="i-pfote" viewBox="0 0 64 64"><ellipse cx="32" cy="42" rx="14" ry="12"/><ellipse cx="14" cy="27" rx="6" ry="8" transform="rotate(-20 14 27)"/><ellipse cx="25" cy="15" rx="6" ry="8.5" transform="rotate(-6 25 15)"/><ellipse cx="39" cy="15" rx="6" ry="8.5" transform="rotate(6 39 15)"/><ellipse cx="50" cy="27" rx="6" ry="8" transform="rotate(20 50 27)"/></symbol>
+      <symbol id="i-pokal" viewBox="0 0 64 64"><path d="M18 8h28v6h10v6c0 9-6 15-14 16-2 5-5 8-8 9v7h10v6H20v-6h10v-7c-3-1-6-4-8-9-8-1-14-7-14-16v-6h10zM12 20c0 5 3 9 7 10-1-3-1-6-1-10zm40 0h-6c0 4 0 7-1 10 4-1 7-5 7-10z"/></symbol>
+      <symbol id="i-frage" viewBox="0 0 64 64"><path d="M32 6c-10 0-17 6-17 15h9c0-4 3-7 8-7s8 3 8 6c0 7-12 8-12 19v4h9v-3c0-8 12-9 12-20 0-8-7-14-17-14zm-5 44h10v9H27z"/></symbol>
+      <symbol id="i-zurueck" viewBox="0 0 64 64"><path d="M36 10 14 32l22 22 6-6-12-12h22v-8H30l12-12z"/></symbol>
+      <symbol id="i-links" viewBox="0 0 64 64"><path d="M40 8 16 32l24 24 7-7-17-17 17-17z"/></symbol>
+      <symbol id="i-rechts" viewBox="0 0 64 64"><path d="M24 8 48 32 24 56l-7-7 17-17-17-17z"/></symbol>
+      <symbol id="i-tier" viewBox="0 0 64 64"><path d="M14 10 8 30c0 12 8 24 24 24s24-12 24-24l-6-20-12 10h-12zm9 22a4 4 0 1 1 0 .1zm18 0a4 4 0 1 1 0 .1zM27 42h10l-5 5z"/></symbol>
+      <symbol id="i-taste" viewBox="0 0 64 64"><path d="M10 16h44a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6zm4 8v6h6v-6zm10 0v6h6v-6zm10 0v6h6v-6zm10 0v6h6v-6zM18 36v6h28v-6z"/></symbol>
+      <symbol id="i-hand" viewBox="0 0 64 64"><path d="M26 6a5 5 0 0 1 5 5v20l2-1V19a5 5 0 0 1 10 0v13l2-1v-6a5 5 0 0 1 10 0v15c0 12-8 20-20 20-8 0-12-3-17-10L9 39a5 5 0 0 1 8-6l4 5V11a5 5 0 0 1 5-5z"/></symbol>
+    </svg>
     <canvas id="buehne" aria-label="Ein Tier rennt über eine Straße am Stadtrand"></canvas>
     <div id="abdunkeln" class="versteckt"></div>
 
     <!-- Anzeigen im Lauf -->
     <div id="anzeigen" class="versteckt">
       <div class="oben-links">
-        <div class="kasten vorsprung" id="a-vorsprung" role="meter" data-t-aria="vorsprung" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1"></div>
-        <div class="kasten kraft" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
-          <img class="zeichen-klein" data-z="kraft" alt="" /><span class="kraft-leiste" id="a-kraft-leiste"></span>
+        <div class="pille vorsprung" id="a-vorsprung" role="meter" data-t-aria="vorsprung" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1"></div>
+        <div class="pille kraft" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
+          <span class="pille-zeichen"><img data-z="kraft" alt="" /></span><span class="kraft-leiste" id="a-kraft-leiste"></span>
         </div>
-        <div class="kasten zahlen"><span id="a-meter">0 m</span><span class="futter-zahl" role="group" data-t-aria="futter"><img class="zeichen-klein" data-z="pawpoint" alt="" /><span id="a-futter">0</span></span></div>
+        <div class="zahlen-reihe">
+          <span class="pille zahl"><span id="a-meter">0 m</span></span>
+          <span class="pille zahl futter-zahl" role="group" data-t-aria="futter"><span class="pille-zeichen orange"><img data-z="pawpoint" alt="" /></span><span id="a-futter">0</span></span>
+        </div>
+        <span class="fps versteckt" id="a-fps"></span>
       </div>
-      <button type="button" id="k-pause" class="rund oben-rechts" data-t-aria="pause"><img class="zeichen-knopf" data-z="pause" alt="" /></button>
+      <button type="button" id="k-pause" data-klang="tafel_auf" class="rund-knopf oben-rechts" data-t-aria="pause"><img class="zeichen-knopf" data-z="pause" alt="" /></button>
       <div class="wirkungen" id="a-wirkungen">
         <div class="wirkung versteckt" id="a-witterung"><img data-z="witterung" alt="" /></div>
         <div class="wirkung versteckt" id="a-spurt"><img data-z="spurt" alt="" /></div>
@@ -50,94 +65,226 @@
       </div>
     </div>
 
-    <!-- Titel -->
+    <!-- Titel und Hauptmenü -->
     <section id="titel" class="ansicht versteckt">
       <div class="titel-bild" id="titel-bild"></div>
       <div class="titel-kopf">
-        <h1 class="schriftzug" data-t="spielname"></h1>
+        <h1 class="schriftzug"><svg class="schriftzug-pfote" aria-hidden="true"><use href="#i-pfote" /></svg><span class="schriftzug-text" data-t="spielname"></span></h1>
         <p class="leitsatz" data-t="leitsatz"></p>
       </div>
-      <div class="titel-fuss">
-        <button type="button" id="k-spielstart" data-klang="bestaetigen" class="knopf haupt breit" data-t="spielStarten"></button>
-        <div class="titel-zeile">
-          <span class="version" id="titel-version"></span>
-          <button type="button" id="k-titel-einstellungen" class="rund klein" data-t-aria="einstellungen"><img class="zeichen-knopf" data-z="einstellungen" alt="" /></button>
+      <nav class="titel-menue" data-t-aria="hauptmenue">
+        <button type="button" id="k-spielstart" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt knopf-gross" data-t="spielen"></button>
+        <div class="medaillen">
+          <button type="button" id="k-titel-tierwahl" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-tier" /></svg></span><span class="medaille-name" data-t="tierWaehlen"></span></button>
+          <button type="button" id="k-titel-bestweiten" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-pokal" /></svg></span><span class="medaille-name" data-t="bestweiten"></span></button>
+          <button type="button" id="k-titel-anleitung" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-frage" /></svg></span><span class="medaille-name" data-t="anleitung"></span></button>
+          <button type="button" id="k-titel-einstellungen" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><img data-z="einstellungen" alt="" /></span><span class="medaille-name" data-t="einstellungen"></span></button>
         </div>
-      </div>
+      </nav>
+      <span class="version titel-version" id="titel-version"></span>
     </section>
 
     <!-- Tierwahl -->
-    <section id="tierwahl" class="ansicht mitte versteckt">
-      <div class="tafel">
-        <h2 class="tafel-titel" data-t="tierwahlTitel"></h2>
-        <div class="karten">
-          <button type="button" class="karte" data-tier="hund"><img class="karte-bild" data-bild="hund" alt="" /><span class="karte-text"><span class="karte-name"></span><span class="karte-zeile"></span></span></button>
-          <button type="button" class="karte" data-tier="katze"><img class="karte-bild" data-bild="katze" alt="" /><span class="karte-text"><span class="karte-name"></span><span class="karte-zeile"></span></span></button>
+    <section id="tierwahl" class="ansicht versteckt">
+      <h2 class="schild tierwahl-schild" data-t="tierwahlTitel"></h2>
+      <div class="tier-buehne">
+        <button type="button" id="k-tier-vorher" class="rund-knopf pfeil" data-t-aria="tierVorher"><svg aria-hidden="true"><use href="#i-links" /></svg></button>
+        <img class="tier-bild" id="tw-bild" data-bild="hund" alt="" />
+        <button type="button" id="k-tier-naechstes" class="rund-knopf pfeil" data-t-aria="tierNaechstes"><svg aria-hidden="true"><use href="#i-rechts" /></svg></button>
+      </div>
+      <div class="tafel tierwahl-tafel">
+        <div class="segment" id="tw-segment" role="radiogroup" data-t-aria="tierwahlTitel">
+          <button type="button" class="segment-knopf karte" data-tier="hund" role="radio"><span class="karte-name"></span></button>
+          <button type="button" class="segment-knopf karte" data-tier="katze" role="radio"><span class="karte-name"></span></button>
         </div>
+        <p class="tier-name" id="tw-name"></p>
+        <p class="tier-zeile" id="tw-zeile"></p>
         <div class="knopf-reihe">
-          <button type="button" id="k-tier-zurueck" data-klang="zurueck" class="knopf zweit" data-t="zurueck"></button>
-          <button type="button" id="k-loslaufen" data-klang="bestaetigen" class="knopf haupt" data-t="loslaufen"></button>
+          <button type="button" id="k-tier-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
+          <button type="button" id="k-loslaufen" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="loslaufen"></button>
         </div>
       </div>
     </section>
 
     <!-- Laden -->
-    <section id="laden" class="ansicht mitte versteckt">
-      <div class="tafel tafel-schmal">
-        <h2 class="tafel-titel" data-t="ladenTitel"></h2>
+    <section id="laden" class="ansicht versteckt">
+      <div class="laden-mitte">
+        <p class="schriftzug schriftzug-klein"><svg class="schriftzug-pfote" aria-hidden="true"><use href="#i-pfote" /></svg><span class="schriftzug-text" data-t="spielname"></span></p>
         <div class="laden-balken"><div id="laden-fortschritt"></div></div>
         <p class="nebentext" id="laden-status"></p>
+      </div>
+    </section>
+
+    <!-- Bestweiten -->
+    <section id="bestweiten" class="ansicht seite versteckt">
+      <header class="seiten-kopf">
+        <button type="button" id="k-bestweiten-zurueck" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
+        <h2 class="schild" data-t="bestweiten"></h2>
+      </header>
+      <div class="rollen">
+        <div class="seiten-inhalt" id="bw-liste"></div>
+        <div class="platte platte-zeile bw-laeufe"><span data-t="laeufeGesamt"></span><strong id="bw-laeufe">0</strong></div>
+      </div>
+    </section>
+
+    <!-- So wird gespielt -->
+    <section id="anleitung" class="ansicht seite versteckt">
+      <header class="seiten-kopf">
+        <button type="button" id="k-anleitung-zurueck" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
+        <h2 class="schild" data-t="anleitung"></h2>
+      </header>
+      <div class="rollen">
+        <div class="seiten-inhalt">
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-hand" /></svg><span data-t="anl_handy"></span></h3>
+            <div class="platte">
+              <p class="anl-zeile"><img data-z="links" alt="" /><span data-t="anl_seite"></span></p>
+              <p class="anl-zeile"><img data-z="rechts" alt="" /><span data-t="anl_rolle"></span></p>
+              <p class="anl-zeile"><img data-z="hoch" alt="" /><span data-t="anl_hoch"></span></p>
+              <p class="anl-zeile"><img data-z="kraft" alt="" /><span data-t="anl_mega"></span></p>
+              <p class="anl-zeile"><img data-z="runter" alt="" /><span data-t="anl_runter"></span></p>
+              <p class="anl-zeile"><img data-z="runter" alt="" /><span data-t="anl_halten"></span></p>
+              <p class="anl-zeile"><img data-z="einstellungen" alt="" /><span data-t="anl_knoepfe"></span></p>
+            </div>
+          </section>
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-taste" /></svg><span data-t="anl_tasten"></span></h3>
+            <div class="platte">
+              <p class="anl-zeile"><kbd data-t="taste_pfeile"></kbd><span data-t="anl_pfeile"></span></p>
+              <p class="anl-zeile"><kbd data-t="taste_leer"></kbd><span data-t="anl_leertaste"></span></p>
+              <p class="anl-zeile"><kbd data-t="taste_m"></kbd><span data-t="anl_mut_taste"></span></p>
+              <p class="anl-zeile"><kbd data-t="taste_esc"></kbd><span data-t="anl_pause_taste"></span></p>
+            </div>
+          </section>
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-pfote" /></svg><span data-t="anl_lauf"></span></h3>
+            <div class="platte">
+              <p class="anl-zeile"><img data-z="pawpoint" alt="" /><span data-t="anl_pawpoints"></span></p>
+              <p class="anl-zeile"><img data-z="mut" alt="" /><span data-t="anl_mut"></span></p>
+              <p class="anl-zeile"><img data-z="kescher" alt="" /><span data-t="anl_vorsprung"></span></p>
+              <p class="anl-zeile"><img data-z="haus" alt="" /><span data-t="anl_versteck"></span></p>
+            </div>
+          </section>
+        </div>
       </div>
     </section>
 
     <!-- Pause -->
     <section id="pause" class="ansicht mitte versteckt">
       <div class="tafel tafel-schmal">
-        <h2 class="tafel-titel" data-t="pause"></h2>
+        <h2 class="tafel-kopf" data-t="pause"></h2>
         <div class="knopf-spalte">
-          <button type="button" id="k-weiter" data-klang="zurueck" class="knopf haupt" data-t="weiter"></button>
-          <button type="button" id="k-pause-einstellungen" class="knopf zweit" data-t="einstellungen"></button>
-          <button type="button" id="k-beenden" class="knopf zweit" data-t="beenden"></button>
+          <button type="button" id="k-weiter" data-fokus data-klang="zurueck" class="knopf knopf-haupt" data-t="weiter"></button>
+          <button type="button" id="k-pause-einstellungen" data-klang="tafel_auf" class="knopf knopf-zweit" data-t="einstellungen"></button>
+          <button type="button" id="k-beenden" class="knopf knopf-zweit" data-t="beenden"></button>
         </div>
       </div>
     </section>
 
     <!-- Einstellungen -->
-    <section id="einstellungen" class="ansicht mitte versteckt">
-      <div class="tafel">
-        <h2 class="tafel-titel" data-t="einstellungen"></h2>
-        <div class="zeilen">
-          <label class="zeile regler-zeile"><img class="zeichen-klein" data-z="musik" alt="" /><span class="zeile-name" data-t="musik"></span><input type="range" min="0" max="100" step="1" id="e-musik" /><span class="zeile-wert" id="e-musik-wert"></span></label>
-          <label class="zeile regler-zeile"><img class="zeichen-klein" data-z="geraeusche" alt="" /><span class="zeile-name" data-t="geraeusche"></span><input type="range" min="0" max="100" step="1" id="e-geraeusche" /><span class="zeile-wert" id="e-geraeusche-wert"></span></label>
-          <div class="zeile schalter-zeile"><span class="zeile-name" data-t="ruhigeKamera"></span><button type="button" class="schalter" id="e-ruhig" role="switch" aria-checked="false" data-t-aria="ruhigeKamera"><span class="schalter-knopf"></span></button></div>
-          <div class="zeile schalter-zeile"><span class="zeile-name" data-t="knoepfe"></span><button type="button" class="schalter" id="e-knoepfe" role="switch" aria-checked="false" data-t-aria="knoepfe"><span class="schalter-knopf"></span></button></div>
-          <div class="zeile gangart-zeile" id="e-gangart-zeile">
-            <span class="zeile-name" data-t="gangart"></span>
-            <div class="wahl" id="e-gangart" role="radiogroup" data-t-aria="gangart"></div>
-            <span class="nebentext gangart-hinweis versteckt" id="e-gangart-hinweis" data-t="gangartSpaeter"></span>
-          </div>
+    <section id="einstellungen" class="ansicht seite versteckt">
+      <header class="seiten-kopf">
+        <button type="button" id="k-fertig" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
+        <h2 class="schild" data-t="einstellungen"></h2>
+      </header>
+      <div class="rollen" id="e-rollen">
+        <div class="seiten-inhalt">
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><img data-z="musik" alt="" /><span data-t="abschnittTon"></span></h3>
+            <div class="platte">
+              <label class="zeile regler-zeile"><span class="zeile-name" data-t="musik"></span><input type="range" min="0" max="100" step="1" id="e-musik" /><span class="zeile-wert" id="e-musik-wert"></span></label>
+              <label class="zeile regler-zeile"><span class="zeile-name" data-t="geraeusche"></span><input type="range" min="0" max="100" step="1" id="e-geraeusche" /><span class="zeile-wert" id="e-geraeusche-wert"></span></label>
+            </div>
+          </section>
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-hand" /></svg><span data-t="abschnittSteuerung"></span></h3>
+            <div class="platte">
+              <div class="zeile"><span class="zeile-name" data-t="knoepfe"></span><button type="button" class="schalter" id="e-knoepfe" role="switch" aria-checked="false" data-t-aria="knoepfe"><span class="schalter-an" data-t="an"></span><span class="schalter-aus" data-t="aus"></span><span class="schalter-knopf"></span></button></div>
+              <div class="zeile wahl-zeile" id="e-gangart-zeile">
+                <span class="zeile-name" data-t="gangart"></span>
+                <div class="segment" id="e-gangart" role="radiogroup" data-t-aria="gangart"></div>
+                <span class="nebentext versteckt" id="e-gangart-hinweis" data-t="gangartSpaeter"></span>
+              </div>
+            </div>
+          </section>
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><img data-z="einstellungen" alt="" /><span data-t="abschnittBild"></span></h3>
+            <div class="platte">
+              <div class="zeile wahl-zeile">
+                <span class="zeile-name" data-t="grafik"></span>
+                <div class="segment segment-viele" id="e-guete" role="radiogroup" data-t-aria="grafik"></div>
+              </div>
+              <div class="zeile"><span class="zeile-name" data-t="ruhigeKamera"></span><button type="button" class="schalter" id="e-ruhig" role="switch" aria-checked="false" data-t-aria="ruhigeKamera"><span class="schalter-an" data-t="an"></span><span class="schalter-aus" data-t="aus"></span><span class="schalter-knopf"></span></button></div>
+              <div class="zeile"><span class="zeile-name" data-t="fpsAnzeigen"></span><button type="button" class="schalter" id="e-fps" role="switch" aria-checked="false" data-t-aria="fpsAnzeigen"><span class="schalter-an" data-t="an"></span><span class="schalter-aus" data-t="aus"></span><span class="schalter-knopf"></span></button></div>
+              <div class="zeile" id="e-vollbild-zeile"><span class="zeile-name" data-t="vollbild"></span><button type="button" class="schalter" id="e-vollbild" role="switch" aria-checked="false" data-t-aria="vollbild"><span class="schalter-an" data-t="an"></span><span class="schalter-aus" data-t="aus"></span><span class="schalter-knopf"></span></button></div>
+            </div>
+          </section>
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><img data-z="neu" alt="" /><span data-t="abschnittAblauf"></span></h3>
+            <div class="platte">
+              <div class="zeile wahl-zeile">
+                <span class="zeile-name" data-t="intro"></span>
+                <div class="segment" id="e-intro" role="radiogroup" data-t-aria="intro"></div>
+              </div>
+            </div>
+          </section>
+          <section class="abschnitt abschnitt-test">
+            <h3 class="abschnitt-titel"><span class="plakette" data-t="testPlakette"></span><span data-t="abschnittTest"></span></h3>
+            <div class="platte">
+              <p class="test-satz" data-t="testSatz"></p>
+              <div class="zeile wahl-zeile">
+                <span class="zeile-name" data-t="stimmung"></span>
+                <div class="segment segment-breit" id="e-stimmung" role="radiogroup" data-t-aria="stimmung"></div>
+                <span class="nebentext" data-t="stimmungSpaeter"></span>
+              </div>
+              <button type="button" id="k-kamera-justage" class="knopf knopf-zweit versteckt" data-t="kameraEinstellen"></button>
+              <button type="button" id="k-sequenzen" data-klang="tafel_auf" class="knopf knopf-zweit versteckt" data-t="sequenzenAnsehen"></button>
+              <button type="button" id="k-zuruecksetzen" data-klang="tafel_auf" class="knopf knopf-warnung" data-t="spielstandZuruecksetzen"></button>
+            </div>
+          </section>
+          <p class="version seiten-version" id="e-version"></p>
         </div>
-        <button type="button" id="k-fertig" data-klang="zurueck" class="knopf haupt" data-t="fertig"></button>
+      </div>
+    </section>
+
+    <!-- Rückfrage: Spielstand zurücksetzen -->
+    <section id="rueckfrage" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="rf-titel">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-kopf" id="rf-titel" data-t="spielstandZuruecksetzen"></h2>
+        <p class="tafel-text" data-t="rueckfrageText"></p>
+        <div class="knopf-spalte">
+          <button type="button" id="k-rf-ja" class="knopf knopf-warnung" data-t="zuruecksetzen"></button>
+          <button type="button" id="k-rf-nein" data-klang="zurueck" class="knopf knopf-haupt" data-t="abbrechen"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sequenzen (nur zum Testen) -->
+    <section id="sequenzen" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="sq-titel">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-kopf" id="sq-titel" data-t="sequenzenAnsehen"></h2>
+        <div class="knopf-spalte sequenz-liste" id="sq-liste"></div>
+        <button type="button" id="k-sq-schliessen" data-klang="zurueck" class="knopf knopf-zweit" data-t="schliessen"></button>
       </div>
     </section>
 
     <!-- Ergebnis -->
     <section id="ergebnis" class="ansicht mitte versteckt">
       <div class="tafel tafel-schmal">
-        <h2 class="tafel-titel" id="e-titel"></h2>
-        <p class="bestweite-neu versteckt" id="e-neu" data-t="neueBestweite"></p>
+        <h2 class="tafel-kopf" id="e-titel"></h2>
+        <p class="plakette-gold versteckt" id="e-neu" data-t="neueBestweite"></p>
         <dl class="werte">
-          <div class="wert-zeile"><dt data-t="strecke"></dt><dd id="e-strecke"></dd></div>
-          <div class="wert-zeile"><dt data-t="futter"></dt><dd id="e-futter"></dd></div>
-          <div class="wert-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
+          <div class="platte platte-zeile"><dt data-t="strecke"></dt><dd id="e-strecke"></dd></div>
+          <div class="platte platte-zeile"><dt data-t="futter"></dt><dd class="wert-pawpoints"><img data-z="pawpoint" alt="" /><span id="e-futter"></span></dd></div>
+          <div class="platte platte-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
         </dl>
         <div class="knopf-spalte">
-          <button type="button" id="k-neuer-lauf" data-klang="bestaetigen" class="knopf haupt" data-t="neuerLauf"></button>
-          <button type="button" id="k-zum-titel" class="knopf zweit" data-t="zumTitel"></button>
+          <button type="button" id="k-neuer-lauf" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="neuerLauf"></button>
+          <button type="button" id="k-zum-titel" data-klang="zurueck" class="knopf knopf-zweit" data-t="zumTitel"></button>
         </div>
       </div>
     </section>
-
+
   <!-- prototypen-vollbild:anfang -->
 <style id="pv-stil">
   #pv-start { position: fixed; inset: 0; z-index: 2147483647; display: flex; align-items: center; justify-content: center;

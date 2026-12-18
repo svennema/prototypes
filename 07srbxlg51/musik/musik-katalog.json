@@ -1,477 +1,407 @@
 {
  "hinweis": "Auszug aus der VETO-Musikbibliothek C:\\Dev\\GAME-MUSIC (werkzeuge/uebernehmen.py) – nicht von Hand bearbeiten, neu übernehmen. Felder: LIESMICH.md der Bibliothek.",
- "bibliothek_stand": "ab4248f",
+ "bibliothek_stand": "12e7b0a",
  "stuecke": [
   {
-   "kennung": "rumaenien-erleichterung",
-   "titel": "Entkommen",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-erleichterung",
+   "titel": "Ausrollen",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "erleichterung",
    "variante": "a",
-   "stimmung": "warm, aufatmend",
+   "stimmung": "warm, erleichtert",
    "energie": 2,
    "eignung": [
-    "entkommen",
-    "Abschnitt geschafft",
-    "Futter nach Erschöpfung"
+    "Level geschafft"
    ],
-   "tempo_bpm": 100.0,
-   "tempo_soll": 100,
-   "tonart": "D-dur",
-   "grundton": "D",
-   "tonart_soll": "D-Dur",
-   "dauer_s": 39.73,
+   "tempo_bpm": 126.0,
+   "tempo_soll": 126,
+   "tonart": "D#-dur",
+   "grundton": "G",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 24.52,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -17.0,
    "lufs_ziel": -17.0,
-   "spitze_dbtp": -5.0,
-   "hoehen_ueber_4khz": 0.01,
+   "spitze_dbtp": -6.4,
+   "hoehen_ueber_4khz": 0.19,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-erleichterung.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-erleichterung.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-erleichterung.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-erleichterung.m4a"
    },
-   "original": "original/rumaenien-erleichterung.mp3",
+   "original": "original/puls-erleichterung.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "5ebc4a40-f59b-4a84-baa7-d4d6f917eba8",
-    "datum": "2026-11-24",
-    "prompt_kern": "Erleichterung: warme Auflösung – Gitarren-Arpeggien, tiefe Streicher, Klarinette löst nach D-Dur auf, leise Kalimba; tröstlich, nicht sentimental; 100 BPM, ruhiges Ende",
-    "credits": 5.81,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "job": "e1dae7da-39f3-4701-b94a-766250f55f06",
+    "datum": "2026-12-15",
+    "prompt_kern": "Erleichterung: Deep House, warme Flächenakkorde, weicher Subbass, sanfte gefilterte Pluck-Melodie, Kick blendet aus; f-Moll nach As-Dur, 126 BPM",
+    "credits": 3.63,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 597447,
-    "m4a": 645075
+    "ogg": 352747,
+    "m4a": 404104
    },
-   "name_im_spiel": "musik-rumaenien-erleichterung",
+   "name_im_spiel": "musik-puls-erleichterung",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-erleichterung.ogg",
-    "m4a": "musik-rumaenien-erleichterung.m4a"
+    "ogg": "musik-puls-erleichterung.ogg",
+    "m4a": "musik-puls-erleichterung.m4a"
    }
   },
   {
-   "kennung": "rumaenien-gefahr",
-   "titel": "Davonlaufen",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-gefahr",
+   "titel": "Großeinsatz",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "gefahr",
    "variante": "a",
-   "stimmung": "treibend, entschlossen, kindgerecht",
+   "stimmung": "wuchtig, entschlossen, kindgerecht",
    "energie": 5,
    "eignung": [
-    "Verfolgung",
-    "Straße",
-    "Sturm",
+    "Großeinsatz",
+    "starker Gegner",
     "Zeitdruck"
    ],
-   "tempo_bpm": 100.0,
-   "tempo_soll": 100,
-   "tonart": "D-moll",
-   "grundton": "D",
-   "tonart_soll": "D-Moll",
-   "dauer_s": 55.2,
+   "tempo_bpm": 84.0,
+   "tempo_soll": 126,
+   "tonart": "E-moll",
+   "grundton": "F",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 57.15,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 55.2,
-    "takte": 23,
-    "blende_s": 2.4
+    "ende_s": 57.15,
+    "takte": 20,
+    "blende_s": 2.5
    },
    "lufs": -16.0,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -3.5,
-   "hoehen_ueber_4khz": 0.34,
+   "spitze_dbtp": -3.7,
+   "hoehen_ueber_4khz": 1.57,
    "naht": {
-    "naht_abtastsprung": 0.0119,
-    "abtast_typisch": 0.0956,
-    "naht_pegel_db": 6.9,
-    "naht_klang": 10.77,
-    "takt_pegel_median": 2.9,
-    "takt_pegel_max": 8.1,
-    "takt_klang_median": 10.23,
-    "takt_klang_max": 12.53
+    "naht_abtastsprung": 0.0072,
+    "abtast_typisch": 0.1954,
+    "naht_pegel_db": 5.1,
+    "naht_klang": 7.2,
+    "takt_pegel_median": 3.5,
+    "takt_pegel_max": 5.1,
+    "takt_klang_median": 7.21,
+    "takt_klang_max": 9.13
    },
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-gefahr.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-gefahr.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-gefahr.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-gefahr.m4a"
    },
-   "original": "original/rumaenien-gefahr.mp3",
+   "original": "original/puls-gefahr.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "ab8d58cf-4a62-4866-838e-ab1f7e816a15",
-    "datum": "2026-11-24",
-    "prompt_kern": "Gefahr: treibend, entschlossen, kindgerecht – schnelles Bass- und Gitarren-Ostinato, Rahmentrommel, Besen-Snare, Staccato-Streicher, Klarinettenläufe; d-Moll, 100 BPM, Achtel, Schleife",
+    "job": "62080977-2ebe-4d68-bc9c-a3f83c45236f",
+    "datum": "2026-12-15",
+    "prompt_kern": "Gefahr/Großeinsatz: schwerer, freundlicher Dubstep-Drop im Halftime über 126er Puls; große Kick und Snare, knurrender Wobble-Bass, dicker Sub; kein Horror; f-Moll, Schleife",
     "credits": 8.72,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 894935,
-    "m4a": 904403
+    "ogg": 906148,
+    "m4a": 970856
    },
-   "name_im_spiel": "musik-rumaenien-gefahr",
+   "name_im_spiel": "musik-puls-gefahr",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-gefahr.ogg",
-    "m4a": "musik-rumaenien-gefahr.m4a"
+    "ogg": "musik-puls-gefahr.ogg",
+    "m4a": "musik-puls-gefahr.m4a"
    }
   },
   {
-   "kennung": "rumaenien-ruhe",
-   "titel": "Rast im Laub",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-ruhe",
+   "titel": "Leerlauf",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "ruhe",
    "variante": "a",
-   "stimmung": "still, geborgen, viel Luft",
-   "energie": 1,
+   "stimmung": "kühl, gelassen, dunkel",
+   "energie": 2,
    "eignung": [
-    "Rast",
-    "Versteck",
-    "Schlaf",
-    "Pause im Spiel"
+    "Menü",
+    "Startbild",
+    "Lager",
+    "Shop"
    ],
-   "tempo_bpm": 160.6,
-   "tempo_soll": 100,
-   "tonart": "D-dur",
-   "grundton": "D",
-   "tonart_soll": "D-Dur",
-   "dauer_s": 52.8,
+   "tempo_bpm": 126.0,
+   "tempo_soll": 126,
+   "tonart": "F-moll",
+   "grundton": "F",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 55.24,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 52.8,
-    "takte": 22,
-    "blende_s": 2.4
+    "ende_s": 55.24,
+    "takte": 29,
+    "blende_s": 1.905
    },
    "lufs": -20.0,
    "lufs_ziel": -20.0,
-   "spitze_dbtp": -3.5,
-   "hoehen_ueber_4khz": 0.01,
+   "spitze_dbtp": -8.2,
+   "hoehen_ueber_4khz": 1.2,
    "naht": {
-    "naht_abtastsprung": 0.015,
-    "abtast_typisch": 0.024,
-    "naht_pegel_db": 1.0,
-    "naht_klang": 9.6,
-    "takt_pegel_median": 0.3,
-    "takt_pegel_max": 3.5,
-    "takt_klang_median": 5.07,
-    "takt_klang_max": 15.12
+    "naht_abtastsprung": 0.0119,
+    "abtast_typisch": 0.1176,
+    "naht_pegel_db": 3.3,
+    "naht_klang": 9.12,
+    "takt_pegel_median": 4.4,
+    "takt_pegel_max": 10.8,
+    "takt_klang_median": 9.66,
+    "takt_klang_max": 11.47
    },
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-ruhe.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-ruhe.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-ruhe.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-ruhe.m4a"
    },
-   "original": "original/rumaenien-ruhe.mp3",
+   "original": "original/puls-ruhe.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "3a6170fb-0eaf-4382-acde-ba23cfcb75b5",
-    "datum": "2026-11-24",
-    "prompt_kern": "Rast: sehr sparsam, fast Atmosphäre – Streicherfläche, tiefe Klarinette, einzelne Kalimba-Töne, Gitarren-Flageoletts, Kontrabass auf D; kein Schlagwerk, keine Melodie; D-Dur, 100 BPM, Schleife",
+    "job": "dfed85ac-1aa6-4869-8767-5523016bd0e9",
+    "datum": "2026-12-15",
+    "prompt_kern": "Ruhe für Menüs: dunkler Deep House, zurückgenommen; runder Subbass, gefilterte Moll-Akkorde, dunkle Fläche, gedämpfte Kick, weiche Hi-Hats; f-Moll, 126 BPM, Schleife",
     "credits": 8.72,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 751792,
-    "m4a": 856722
+    "ogg": 867269,
+    "m4a": 920034
    },
-   "name_im_spiel": "musik-rumaenien-ruhe",
+   "name_im_spiel": "musik-puls-ruhe",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-ruhe.ogg",
-    "m4a": "musik-rumaenien-ruhe.m4a"
+    "ogg": "musik-puls-ruhe.ogg",
+    "m4a": "musik-puls-ruhe.m4a"
    }
   },
   {
-   "kennung": "rumaenien-schluss-nicht",
-   "titel": "Nicht geschafft",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-schluss-ziel",
+   "titel": "Geschafft",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "schluss",
-   "variante": "nicht",
-   "stimmung": "tröstlich, ermutigend",
-   "energie": 2,
+   "variante": "ziel",
+   "stimmung": "stolz, kurz, warm",
+   "energie": 3,
    "eignung": [
-    "gefangen",
-    "erschöpft",
-    "neuer Versuch"
+    "Level geschafft"
    ],
-   "tempo_bpm": 99.4,
-   "tempo_soll": 100,
-   "tonart": "D-dur",
-   "grundton": "D",
-   "tonart_soll": "D-Dur",
-   "dauer_s": 8.83,
+   "tempo_bpm": 126.1,
+   "tempo_soll": 126,
+   "tonart": "D#-dur",
+   "grundton": "D#",
+   "tonart_soll": "As-Dur",
+   "dauer_s": 8.11,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -16.0,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -2.5,
-   "hoehen_ueber_4khz": 0.12,
+   "spitze_dbtp": -4.5,
+   "hoehen_ueber_4khz": 3.17,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-schluss-nicht.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-schluss-nicht.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.m4a"
    },
-   "original": "original/rumaenien-schluss-nicht.mp3",
+   "original": "original/puls-schluss-ziel.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "7b2d1671-4cf1-4cb5-bde6-82bca457fdae",
-    "datum": "2026-11-24",
-    "prompt_kern": "Schlussakzent nicht geschafft: Klarinette und Gitarre, kleine fallende Linie, landet weich auf D-Dur; tröstlich, nicht hämisch",
-    "credits": 1.46,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "job": "e5746cda-4105-4461-96e9-462ec3a39e0c",
+    "datum": "2026-12-15",
+    "prompt_kern": "Schlussakzent geschafft: steigende Synth-Stab-Figur mit tiefem Bass-Schlag, löst hell in As-Dur auf; kurz, stolz, keine Fanfare",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 132566,
-    "m4a": 143934
+    "ogg": 127385,
+    "m4a": 133934
    },
-   "name_im_spiel": "musik-rumaenien-schluss-nicht",
+   "name_im_spiel": "musik-puls-schluss-ziel",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-schluss-nicht.ogg",
-    "m4a": "musik-rumaenien-schluss-nicht.m4a"
+    "ogg": "musik-puls-schluss-ziel.ogg",
+    "m4a": "musik-puls-schluss-ziel.m4a"
    }
   },
   {
-   "kennung": "rumaenien-spannung",
-   "titel": "Jemand sucht",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-spannung",
+   "titel": "Wenige Züge",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "spannung",
    "variante": "a",
-   "stimmung": "verhalten, unruhig, ohne Melodie",
+   "stimmung": "drängend, konzentriert, ohne Melodie",
    "energie": 3,
    "eignung": [
-    "Tierfänger sucht",
-    "Wachhund aufmerksam",
-    "Unwetter zieht auf"
+    "wenige Züge",
+    "Gegner holt aus"
    ],
-   "tempo_bpm": 100.0,
-   "tempo_soll": 100,
-   "tonart": "D-moll",
-   "grundton": "D",
-   "tonart_soll": "D (Moll-Farbe)",
-   "dauer_s": 55.21,
+   "tempo_bpm": 126.0,
+   "tempo_soll": 126,
+   "tonart": "E-moll",
+   "grundton": "F",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 53.34,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 55.21,
-    "takte": 23,
-    "blende_s": 2.4
+    "ende_s": 53.34,
+    "takte": 28,
+    "blende_s": 1.905
    },
-   "lufs": -18.1,
+   "lufs": -18.0,
    "lufs_ziel": -18.0,
-   "spitze_dbtp": -2.2,
-   "hoehen_ueber_4khz": 0.0,
+   "spitze_dbtp": -6.9,
+   "hoehen_ueber_4khz": 0.01,
    "naht": {
-    "naht_abtastsprung": 0.0019,
-    "abtast_typisch": 0.0142,
-    "naht_pegel_db": 10.4,
-    "naht_klang": 9.34,
-    "takt_pegel_median": 11.0,
-    "takt_pegel_max": 17.8,
-    "takt_klang_median": 9.55,
-    "takt_klang_max": 28.07
+    "naht_abtastsprung": 0.0034,
+    "abtast_typisch": 0.0387,
+    "naht_pegel_db": 4.4,
+    "naht_klang": 14.25,
+    "takt_pegel_median": 3.9,
+    "takt_pegel_max": 5.2,
+    "takt_klang_median": 12.98,
+    "takt_klang_max": 15.75
    },
-   "bearbeitung": null,
+   "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-spannung.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-spannung.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-spannung.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-spannung.m4a"
    },
-   "original": "original/rumaenien-spannung.mp3",
+   "original": "original/puls-spannung.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "0bc34003-c5d5-4a76-9a88-b7e8784c5577",
-    "datum": "2026-11-24",
-    "prompt_kern": "Spannung: ohne Melodie – Kontrabass-Ostinato auf D, gedämpftes Pizzicato, leises Holz-Ticken, Tremolo, einzelne tiefe Klarinettentöne; nicht gruselig; D (Moll-Farbe), 100 BPM, Schleife",
+    "job": "77e38460-2fd2-4df9-a087-8a166ebf72c0",
+    "datum": "2026-12-15",
+    "prompt_kern": "Spannung: dunkler Minimal House, zurückgehalten; pulsierender Subbass auf einem Ton, gedämpfte Kick, tickende tiefe Perkussion, steigendes gefiltertes Rauschen; keine Melodie; f-Moll, 126 BPM, Schleife",
     "credits": 8.72,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
-   "hinweis": null,
+   "hinweis": "Geliefert in g-Moll (Bass G, dazu D und Es), um zwei Halbtöne nach f-Moll verschoben. Gemessen, nicht gehört.",
    "bytes": {
-    "ogg": 762709,
-    "m4a": 900980
+    "ogg": 567469,
+    "m4a": 873335
    },
-   "name_im_spiel": "musik-rumaenien-spannung",
+   "name_im_spiel": "musik-puls-spannung",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-spannung.ogg",
-    "m4a": "musik-rumaenien-spannung.m4a"
+    "ogg": "musik-puls-spannung.ogg",
+    "m4a": "musik-puls-spannung.m4a"
    }
   },
   {
-   "kennung": "rumaenien-unterwegs-a",
-   "titel": "Unterwegs (Klarinette)",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-unterwegs-a",
+   "titel": "Unterwegs (Bass House)",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "unterwegs",
    "variante": "a",
-   "stimmung": "leicht, freundlich, vorankommen",
-   "energie": 2,
+   "stimmung": "treibend, selbstbewusst, dunkel",
+   "energie": 4,
    "eignung": [
-    "Erkunden",
-    "normales Vorankommen"
+    "normales Level",
+    "Verbinde-3",
+    "Rätseln mit Antrieb"
    ],
-   "tempo_bpm": 100.0,
-   "tempo_soll": 100,
-   "tonart": "D-dur",
-   "grundton": "D",
-   "tonart_soll": "D-Dur",
-   "dauer_s": 118.75,
+   "tempo_bpm": 84.1,
+   "tempo_soll": 126,
+   "tonart": "D#-dur",
+   "grundton": "F",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 120.03,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -16.0,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -2.6,
-   "hoehen_ueber_4khz": 0.11,
+   "spitze_dbtp": -1.4,
+   "hoehen_ueber_4khz": 0.49,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-unterwegs-a.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-unterwegs-a.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-unterwegs-a.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-unterwegs-a.m4a"
    },
-   "original": "original/rumaenien-unterwegs-a.mp3",
+   "original": "original/puls-unterwegs-a.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "53e18a0d-10e6-45ac-88a9-7a88675be211",
-    "datum": "2026-11-24",
-    "prompt_kern": "Unterwegs A: gezupfte Konzertgitarre, Kontrabass, Besen, Klarinettenmelodie in langen Bögen (keine Ohrwurm-Figur), Kalimba; Bogen leicht – voller mit Flöte und Streichern – ruhig; D-Dur, 100 BPM, weiches Ende",
+    "job": "5cdd6a51-e864-4755-b3c8-975937748596",
+    "datum": "2026-12-15",
+    "prompt_kern": "Unterwegs A: dunkler, energetischer Bass House mit Dubstep-Bass; Kick auf allen Vieren, Clap, rollender Subbass mit Wobble, dunkles Pluck-Motiv; f-Moll, 126 BPM",
     "credits": 17.44,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 1655362,
-    "m4a": 1931841
+    "ogg": 1851168,
+    "m4a": 1978345
    },
-   "name_im_spiel": "musik-rumaenien-unterwegs-a",
+   "name_im_spiel": "musik-puls-unterwegs-a",
    "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-unterwegs-a.ogg",
-    "m4a": "musik-rumaenien-unterwegs-a.m4a"
+    "ogg": "musik-puls-unterwegs-a.ogg",
+    "m4a": "musik-puls-unterwegs-a.m4a"
    }
   },
   {
-   "kennung": "rumaenien-unterwegs-c",
-   "titel": "Unterwegs (Halde, älteres Thema)",
-   "stil": "akustisch-warm",
-   "satz": "rumaenien",
+   "kennung": "puls-unterwegs-c",
+   "titel": "Unterwegs (Arpeggio und Growl)",
+   "stil": "elektro-dunkel",
+   "satz": "puls",
    "phase": "unterwegs",
    "variante": "c",
-   "stimmung": "gedämpft, nachdenklich, vorankommen",
-   "energie": 2,
+   "stimmung": "treibend, geheimnisvoll, hebt sich",
+   "energie": 4,
    "eignung": [
-    "Erkunden",
-    "Schrottplatz, Halde"
+    "normales Level",
+    "Verbinde-3",
+    "Rätseln mit Antrieb"
    ],
-   "tempo_bpm": 100.0,
-   "tempo_soll": 100,
-   "tonart": "D-moll",
-   "grundton": "A",
-   "tonart_soll": "D-Moll",
-   "dauer_s": 72.01,
-   "schleife": true,
-   "schleifenpunkte": {
-    "start_s": 0.0,
-    "ende_s": 72.01,
-    "takte": 30,
-    "blende_s": 2.4
-   },
-   "lufs": -15.9,
-   "lufs_ziel": -16.0,
-   "spitze_dbtp": -2.5,
-   "hoehen_ueber_4khz": 0.04,
-   "naht": {
-    "naht_abtastsprung": 0.0082,
-    "abtast_typisch": 0.0424,
-    "naht_pegel_db": 9.2,
-    "naht_klang": 15.25,
-    "takt_pegel_median": 9.7,
-    "takt_pegel_max": 13.1,
-    "takt_klang_median": 15.7,
-    "takt_klang_max": 19.4
-   },
-   "bearbeitung": null,
-   "dateien": {
-    "ogg": "stuecke/akustisch-warm/rumaenien/rumaenien-unterwegs-c.ogg",
-    "m4a": "stuecke/akustisch-warm/rumaenien/rumaenien-unterwegs-c.m4a"
-   },
-   "original": "original/alt-rumaenien-halde.mp3",
-   "herkunft": {
-    "modell": "elevenlabs_music_v2_5",
-    "job": "7e2f5ad0-837c-4a66-b23c-17bb04b10730",
-    "datum": "2026-11-18 (VETO-JNR assets-src/gemeinsam/PROTOKOLL-ton.md)",
-    "prompt_kern": "Thema Halde, vollere Besetzung: zwei Gitarren, Kalimba, Kontrabass, Besen, Klarinette mit Flöte, Streicherfläche, Glockenspiel, 100 BPM, Schleife",
-    "credits": null,
-    "quelle": "VETO-JNR, älterer Bestand"
-   },
-   "hinweis": "Aus dem älteren Bestand: Grundton D und 100 BPM gemessen, passt deshalb in den Satz (Moll statt Dur).",
-   "bytes": {
-    "ogg": 1082628,
-    "m4a": 1176664
-   },
-   "name_im_spiel": "musik-rumaenien-unterwegs-c",
-   "dateien_im_spiel": {
-    "ogg": "musik-rumaenien-unterwegs-c.ogg",
-    "m4a": "musik-rumaenien-unterwegs-c.m4a"
-   }
-  },
-  {
-   "kennung": "weit-titel",
-   "titel": "Titel",
-   "stil": "weit-hoffnungsvoll",
-   "satz": "weit",
-   "phase": "aufbruch",
-   "variante": "titel",
-   "stimmung": "weit, aufrichtig, hoffnungsvoll",
-   "energie": 3,
-   "eignung": [
-    "Titel",
-    "Menü",
-    "Abspann"
-   ],
-   "tempo_bpm": 160.0,
-   "tempo_soll": 80,
-   "tonart": "F-dur",
-   "grundton": "F",
-   "tonart_soll": "F-Dur",
-   "dauer_s": 79.0,
+   "tempo_bpm": 126.0,
+   "tempo_soll": 126,
+   "tonart": "F-moll",
+   "grundton": "G#",
+   "tonart_soll": "F-Moll",
+   "dauer_s": 120.03,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -16.0,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -3.8,
-   "hoehen_ueber_4khz": 0.17,
+   "spitze_dbtp": -3.1,
+   "hoehen_ueber_4khz": 1.07,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/weit-hoffnungsvoll/weit/weit-titel.ogg",
-    "m4a": "stuecke/weit-hoffnungsvoll/weit/weit-titel.m4a"
+    "ogg": "stuecke/elektro-dunkel/puls/puls-unterwegs-c.ogg",
+    "m4a": "stuecke/elektro-dunkel/puls/puls-unterwegs-c.m4a"
    },
-   "original": "original/weit-titel.mp3",
+   "original": "original/puls-unterwegs-c.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "ea5a5b7e-16d4-40c1-852d-e44a57963ef3",
-    "datum": "2026-11-24",
-    "prompt_kern": "Titelmusik: Klavier, Gitarre, Streicher, Horn- und Cello-Melodie in langen Bögen, leise Pauken-Schwellungen, Glockenspiel; beginnt sanft, warmer breiter Höhepunkt; aufrichtig, nicht kitschig, kein Trailer-Pathos; F-Dur, 80 BPM",
-    "credits": 11.62,
-    "quelle": "Higgsfield, Projekt VETO-JNR, Ordner GAME-MUSIC"
+    "job": "437106a0-1dc0-45bf-82a6-e4157d4faa95",
+    "datum": "2026-12-15",
+    "prompt_kern": "Unterwegs C: dunkler Melodic House, Dubstep-Growl-Bass als Antwort, Arpeggio mit sich öffnendem Filter, weite Moll-Flächen; f-Moll, 126 BPM",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 1166185,
-    "m4a": 1283685
+    "ogg": 1833790,
+    "m4a": 1981767
    },
-   "name_im_spiel": "musik-weit-titel",
+   "name_im_spiel": "musik-puls-unterwegs-c",
    "dateien_im_spiel": {
-    "ogg": "musik-weit-titel.ogg",
-    "m4a": "musik-weit-titel.m4a"
+    "ogg": "musik-puls-unterwegs-c.ogg",
+    "m4a": "musik-puls-unterwegs-c.m4a"
    }
   }
  ]
