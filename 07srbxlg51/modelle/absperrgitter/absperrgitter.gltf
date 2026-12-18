@@ -1,0 +1,196 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6000,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5120,
+      "count": 2475,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2475,
+      "max": [
+        11565,
+        21702,
+        32767
+      ],
+      "min": [
+        -11565,
+        -21702,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 4
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2475,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2475,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12000,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12000,
+      "byteLength": 59400,
+      "byteStride": 24,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "absperrgitter_farbe",
+      "mimeType": "image/webp",
+      "uri": "absperrgitter_farbe.webp"
+    },
+    {
+      "name": "absperrgitter_rauheit",
+      "mimeType": "image/webp",
+      "uri": "absperrgitter_rauheit.webp"
+    },
+    {
+      "name": "absperrgitter_normale",
+      "mimeType": "image/webp",
+      "uri": "absperrgitter_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "absperrgitter.bin",
+      "byteLength": 71400
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_077d026c-f9d5-4cdf-99ef-0b10d985e93c",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_077d026c-f9d5-4cdf-99ef-0b10d985e93c",
+      "extras": {
+        "name": "tripo_mesh_077d026c-f9d5-4cdf-99ef-0b10d985e93c"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "TANGENT": 1,
+            "POSITION": 2,
+            "NORMAL": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_077d026c-f9d5-4cdf-99ef-0b10d985e93c",
+      "translation": [
+        -0.000020131468772888184,
+        0.000020250678062438965,
+        -0.0000033676624298095703
+      ],
+      "scale": [
+        0.49998176097869873,
+        0.49998176097869873,
+        0.49998176097869873
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

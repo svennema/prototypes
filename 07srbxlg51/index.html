@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="de">
+  <head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="VETO-ESCAPE">
+  <link rel="manifest" href="manifest.webmanifest">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#13372D" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <title>VETO-ESCAPE</title>
+    <script type="module" crossorigin src="./assets/index-CeI2Yuqp.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Da06TkIY.css">
+  </head>
+  <body>
+    <!-- Schritt 1d: alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt das Skript
+         (src/oberflaeche/oberflaeche.ts). Keine Stile und keine Skripte im HTML. -->
+    <canvas id="buehne" aria-label="Ein Tier rennt über eine Straße am Stadtrand"></canvas>
+    <div id="abdunkeln" class="versteckt"></div>
+
+    <!-- Anzeigen im Lauf -->
+    <div id="anzeigen" class="versteckt">
+      <div class="oben-links">
+        <div class="kasten vorsprung" id="a-vorsprung" role="meter" data-t-aria="vorsprung" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1"></div>
+        <div class="kasten kraft" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
+          <img class="zeichen-klein" data-z="kraft" alt="" /><span class="kraft-leiste" id="a-kraft-leiste"></span>
+        </div>
+        <div class="kasten zahlen"><span id="a-meter">0 m</span><span class="futter-zahl" role="group" data-t-aria="futter"><img class="zeichen-klein" data-z="pawpoint" alt="" /><span id="a-futter">0</span></span></div>
+      </div>
+      <button type="button" id="k-pause" class="rund oben-rechts" data-t-aria="pause"><img class="zeichen-knopf" data-z="pause" alt="" /></button>
+      <div class="wirkungen" id="a-wirkungen">
+        <div class="wirkung versteckt" id="a-witterung"><img data-z="witterung" alt="" /></div>
+        <div class="wirkung versteckt" id="a-spurt"><img data-z="spurt" alt="" /></div>
+      </div>
+      <div class="napf-blitz versteckt" id="a-napf"><img data-z="napf" alt="" /></div>
+      <button type="button" id="k-mut" class="mut versteckt" data-t-aria="mut"><img data-z="mut" alt="" /><span data-t="mut"></span></button>
+      <div class="hinweis versteckt" id="a-hinweis" aria-live="polite"><img class="zeichen-klein" id="a-hinweis-zeichen" alt="" /><span id="a-hinweis-text"></span></div>
+      <div class="knoepfe versteckt" id="a-knoepfe">
+        <div class="knopf-gruppe">
+          <button type="button" class="steuer" data-geste="links" data-t-aria="knopfLinks"><img data-z="links" alt="" /></button>
+          <button type="button" class="steuer" data-geste="rechts" data-t-aria="knopfRechts"><img data-z="rechts" alt="" /></button>
+        </div>
+        <div class="knopf-gruppe">
+          <button type="button" class="steuer" data-geste="runter" data-t-aria="knopfRunter"><img data-z="runter" alt="" /></button>
+          <button type="button" class="steuer" data-geste="hoch" data-t-aria="knopfHoch"><img data-z="hoch" alt="" /></button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Titel -->
+    <section id="titel" class="ansicht versteckt">
+      <div class="titel-bild" id="titel-bild"></div>
+      <div class="titel-kopf">
+        <h1 class="schriftzug" data-t="spielname"></h1>
+        <p class="leitsatz" data-t="leitsatz"></p>
+      </div>
+      <div class="titel-fuss">
+        <button type="button" id="k-spielstart" data-klang="bestaetigen" class="knopf haupt breit" data-t="spielStarten"></button>
+        <div class="titel-zeile">
+          <span class="version" id="titel-version"></span>
+          <button type="button" id="k-titel-einstellungen" class="rund klein" data-t-aria="einstellungen"><img class="zeichen-knopf" data-z="einstellungen" alt="" /></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tierwahl -->
+    <section id="tierwahl" class="ansicht mitte versteckt">
+      <div class="tafel">
+        <h2 class="tafel-titel" data-t="tierwahlTitel"></h2>
+        <div class="karten">
+          <button type="button" class="karte" data-tier="hund"><img class="karte-bild" data-bild="hund" alt="" /><span class="karte-text"><span class="karte-name"></span><span class="karte-zeile"></span></span></button>
+          <button type="button" class="karte" data-tier="katze"><img class="karte-bild" data-bild="katze" alt="" /><span class="karte-text"><span class="karte-name"></span><span class="karte-zeile"></span></span></button>
+        </div>
+        <div class="knopf-reihe">
+          <button type="button" id="k-tier-zurueck" data-klang="zurueck" class="knopf zweit" data-t="zurueck"></button>
+          <button type="button" id="k-loslaufen" data-klang="bestaetigen" class="knopf haupt" data-t="loslaufen"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Laden -->
+    <section id="laden" class="ansicht mitte versteckt">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-titel" data-t="ladenTitel"></h2>
+        <div class="laden-balken"><div id="laden-fortschritt"></div></div>
+        <p class="nebentext" id="laden-status"></p>
+      </div>
+    </section>
+
+    <!-- Pause -->
+    <section id="pause" class="ansicht mitte versteckt">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-titel" data-t="pause"></h2>
+        <div class="knopf-spalte">
+          <button type="button" id="k-weiter" data-klang="zurueck" class="knopf haupt" data-t="weiter"></button>
+          <button type="button" id="k-pause-einstellungen" class="knopf zweit" data-t="einstellungen"></button>
+          <button type="button" id="k-beenden" class="knopf zweit" data-t="beenden"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Einstellungen -->
+    <section id="einstellungen" class="ansicht mitte versteckt">
+      <div class="tafel">
+        <h2 class="tafel-titel" data-t="einstellungen"></h2>
+        <div class="zeilen">
+          <label class="zeile regler-zeile"><img class="zeichen-klein" data-z="musik" alt="" /><span class="zeile-name" data-t="musik"></span><input type="range" min="0" max="100" step="1" id="e-musik" /><span class="zeile-wert" id="e-musik-wert"></span></label>
+          <label class="zeile regler-zeile"><img class="zeichen-klein" data-z="geraeusche" alt="" /><span class="zeile-name" data-t="geraeusche"></span><input type="range" min="0" max="100" step="1" id="e-geraeusche" /><span class="zeile-wert" id="e-geraeusche-wert"></span></label>
+          <div class="zeile schalter-zeile"><span class="zeile-name" data-t="ruhigeKamera"></span><button type="button" class="schalter" id="e-ruhig" role="switch" aria-checked="false" data-t-aria="ruhigeKamera"><span class="schalter-knopf"></span></button></div>
+          <div class="zeile schalter-zeile"><span class="zeile-name" data-t="knoepfe"></span><button type="button" class="schalter" id="e-knoepfe" role="switch" aria-checked="false" data-t-aria="knoepfe"><span class="schalter-knopf"></span></button></div>
+          <div class="zeile gangart-zeile" id="e-gangart-zeile">
+            <span class="zeile-name" data-t="gangart"></span>
+            <div class="wahl" id="e-gangart" role="radiogroup" data-t-aria="gangart"></div>
+            <span class="nebentext gangart-hinweis versteckt" id="e-gangart-hinweis" data-t="gangartSpaeter"></span>
+          </div>
+        </div>
+        <button type="button" id="k-fertig" data-klang="zurueck" class="knopf haupt" data-t="fertig"></button>
+      </div>
+    </section>
+
+    <!-- Ergebnis -->
+    <section id="ergebnis" class="ansicht mitte versteckt">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-titel" id="e-titel"></h2>
+        <p class="bestweite-neu versteckt" id="e-neu" data-t="neueBestweite"></p>
+        <dl class="werte">
+          <div class="wert-zeile"><dt data-t="strecke"></dt><dd id="e-strecke"></dd></div>
+          <div class="wert-zeile"><dt data-t="futter"></dt><dd id="e-futter"></dd></div>
+          <div class="wert-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
+        </dl>
+        <div class="knopf-spalte">
+          <button type="button" id="k-neuer-lauf" data-klang="bestaetigen" class="knopf haupt" data-t="neuerLauf"></button>
+          <button type="button" id="k-zum-titel" class="knopf zweit" data-t="zumTitel"></button>
+        </div>
+      </div>
+    </section>
+
+  <!-- prototypen-vollbild:anfang -->
+<style id="pv-stil">
+  #pv-start { position: fixed; inset: 0; z-index: 2147483647; display: flex; align-items: center; justify-content: center;
+    padding: 24px; box-sizing: border-box; background: rgba(13, 38, 31, 0.96); color: #fff; text-align: center;
+    font: 400 15px/1.5 Poppins, "Segoe UI", -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
+    -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+  #pv-start .pv-karte { width: 100%; max-width: 340px; padding: 26px 22px 22px; border-radius: 18px; background: #13372D;
+    border: 1px solid rgba(112, 204, 176, 0.45); box-shadow: 0 18px 50px rgba(0, 0, 0, 0.45); }
+  #pv-start .pv-titel { margin: 0 0 10px; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #70CCB0; }
+  #pv-start .pv-text { margin: 0 0 18px; color: #BAE0D0; font-size: 14px; }
+  #pv-start ol { margin: 0 0 16px; padding: 0 0 0 20px; text-align: left; color: #fff; font-size: 14px; }
+  #pv-start li { margin: 0 0 6px; }
+  #pv-start .pv-klein { margin: 0 0 18px; color: #9BBBAE; font-size: 12px; }
+  #pv-start button, #pv-chip { font: inherit; -webkit-tap-highlight-color: transparent; cursor: pointer; }
+  #pv-start button { display: block; width: 100%; margin: 0 0 10px; padding: 13px 16px; border-radius: 12px; font-size: 15px; font-weight: 600; }
+  #pv-start .pv-ja { border: 0; background: #70CCB0; color: #13372D; }
+  #pv-start .pv-nein { border: 1px solid rgba(255, 255, 255, 0.55); background: transparent; color: #fff; margin-bottom: 0; }
+  #pv-chip { position: fixed; z-index: 2147483646; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 6px); transform: translateX(-50%);
+    padding: 6px 14px; border-radius: 999px; border: 1px solid rgba(112, 204, 176, 0.6); background: rgba(13, 38, 31, 0.82);
+    color: #fff; font: 600 12px/1.2 Poppins, "Segoe UI", -apple-system, Helvetica, Arial, sans-serif; letter-spacing: 0.04em; }
+</style>
+<script id="pv-skript">
+(function () {
+  'use strict';
+  var AUSRICHTUNG = 'any';
+  var d = document;
+  var el = d.documentElement;
+  var alsApp = window.navigator.standalone === true
+    || window.matchMedia('(display-mode: standalone)').matches
+    || window.matchMedia('(display-mode: fullscreen)').matches;
+  var finger = window.matchMedia('(pointer: coarse)').matches;
+
+  // Nach dem Verlassen des Vollbilds oder der Rückkehr aus einer anderen App zeigt Chrome auf Android die Seite
+  // mitunter verkleinert (wie herausgezoomt), und das Spiel erfährt nichts von der endgültigen Größe.
+  // Deshalb: Seitenmaßstab neu festlegen und dem Spiel mehrmals eine Größenänderung melden.
+  if (finger) {
+    var richtenZeiten = [];
+    var richtenEinmal = function () {
+      try {
+        var m = d.querySelector('meta[name="viewport"]');
+        if (m) {
+          var inhalt = m.getAttribute('data-pv-inhalt') || m.getAttribute('content') || 'width=device-width, initial-scale=1';
+          m.setAttribute('data-pv-inhalt', inhalt);
+          m.setAttribute('content', inhalt + ', minimum-scale=1, maximum-scale=1');
+          requestAnimationFrame(function () { m.setAttribute('content', inhalt + ', minimum-scale=1'); });
+        }
+        if (window.scrollX || window.scrollY) window.scrollTo(0, 0);
+        window.dispatchEvent(new Event('resize'));
+      } catch (e) { /* nur eine Hilfe; das Spiel läuft auch ohne */ }
+    };
+    var richten = function () {
+      richtenZeiten.forEach(clearTimeout);
+      richtenZeiten = [0, 150, 400, 900, 1800].map(function (ms) { return setTimeout(richtenEinmal, ms); });
+    };
+    d.addEventListener('fullscreenchange', richten);
+    d.addEventListener('webkitfullscreenchange', richten);
+    d.addEventListener('visibilitychange', function () { if (!d.hidden) richten(); });
+    window.addEventListener('pageshow', richten);
+    window.addEventListener('focus', richten);
+    if (screen.orientation && screen.orientation.addEventListener) screen.orientation.addEventListener('change', richten);
+  }
+  // Vom Home-Bildschirm gestartet läuft das Spiel schon ohne Leisten; am Rechner stört der Hinweis nur.
+  if (alsApp || !finger) return;
+
+  var anfordern = el.requestFullscreen || el.webkitRequestFullscreen;
+  function istVoll() { return !!(d.fullscreenElement || d.webkitFullscreenElement); }
+  function drehen() {
+    try {
+      if (AUSRICHTUNG !== 'any' && screen.orientation && screen.orientation.lock) {
+        var p = screen.orientation.lock(AUSRICHTUNG);
+        if (p && p.catch) p.catch(function () {});
+      }
+    } catch (e) { /* nicht jedes Gerät erlaubt das Feststellen */ }
+  }
+  function vollbild() {
+    try {
+      var p = anfordern.call(el, { navigationUI: 'hide' });
+      if (p && p.then) p.then(drehen).catch(function () {});
+      else drehen();
+    } catch (e) { /* abgelehnt: das Spiel läuft im Fenster weiter */ }
+  }
+  function knopf(klasse, text, aktion) {
+    var b = d.createElement('button');
+    b.type = 'button';
+    b.className = klasse;
+    b.textContent = text;
+    b.addEventListener('click', function (e) { e.stopPropagation(); aktion(); });
+    return b;
+  }
+  function absatz(klasse, text) {
+    var p = d.createElement('p');
+    p.className = klasse;
+    p.textContent = text;
+    return p;
+  }
+
+  var chip = null;
+  function chipZeigen(an) {
+    if (!anfordern) return;
+    if (!chip) {
+      chip = d.createElement('button');
+      chip.type = 'button';
+      chip.id = 'pv-chip';
+      chip.textContent = 'Vollbild';
+      chip.addEventListener('click', function (e) { e.stopPropagation(); vollbild(); });
+      d.body.appendChild(chip);
+    }
+    chip.style.display = an ? 'block' : 'none';
+  }
+
+  function start() {
+    var huelle = d.createElement('div');
+    huelle.id = 'pv-start';
+    ['pointerdown', 'pointerup', 'touchstart', 'touchend', 'mousedown', 'mouseup', 'click'].forEach(function (n) {
+      huelle.addEventListener(n, function (e) { e.stopPropagation(); });
+    });
+    var karte = d.createElement('div');
+    karte.className = 'pv-karte';
+    function zu() { if (huelle.parentNode) huelle.parentNode.removeChild(huelle); }
+
+    if (anfordern) {
+      karte.appendChild(absatz('pv-titel', 'Vollbild'));
+      karte.appendChild(absatz('pv-text', 'Im Vollbild verschwinden die Leisten des Browsers, und das Spiel nutzt den ganzen Bildschirm.'));
+      karte.appendChild(knopf('pv-ja', 'Im Vollbild spielen', function () { vollbild(); zu(); }));
+      karte.appendChild(knopf('pv-nein', 'Ohne Vollbild weiter', zu));
+      var warVoll = false;
+      var wechsel = function () {
+        if (istVoll()) { warVoll = true; chipZeigen(false); }
+        else if (warVoll) chipZeigen(true);   // Vollbild verlassen: kleiner Knopf zum Zurückkehren
+      };
+      d.addEventListener('fullscreenchange', wechsel);
+      d.addEventListener('webkitfullscreenchange', wechsel);
+    } else {
+      // iPhone: Safari kennt Vollbild nur für Seiten, die vom Home-Bildschirm gestartet werden.
+      karte.appendChild(absatz('pv-titel', 'Vollbild auf dem iPhone'));
+      karte.appendChild(absatz('pv-text', 'Safari zeigt ein Spiel nur dann im Vollbild, wenn es vom Home-Bildschirm gestartet wird:'));
+      var liste = d.createElement('ol');
+      ['Im Browser auf „Teilen“ tippen', '„Zum Home-Bildschirm“ wählen', 'Das Spiel über das neue Symbol starten'].forEach(function (t) {
+        var li = d.createElement('li');
+        li.textContent = t;
+        liste.appendChild(li);
+      });
+      karte.appendChild(liste);
+      karte.appendChild(absatz('pv-klein', 'Der Spielstand beginnt dort neu.'));
+      karte.appendChild(knopf('pv-nein', 'Hier im Fenster weiterspielen', zu));
+    }
+    huelle.appendChild(karte);
+    d.body.appendChild(huelle);
+  }
+
+  if (d.body) start();
+  else d.addEventListener('DOMContentLoaded', start);
+})();
+</script>
+<!-- prototypen-vollbild:ende -->
+</body>
+</html>

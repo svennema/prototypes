@@ -1,0 +1,12 @@
+{
+  "name": "VETO-ESCAPE (Testfassung)",
+  "short_name": "VETO-ESCAPE",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "any",
+  "background_color": "#13372D",
+  "theme_color": "#13372D",
+  "icons": []
+}

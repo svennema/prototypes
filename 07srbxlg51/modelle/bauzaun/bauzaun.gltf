@@ -1,0 +1,196 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 7194,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5120,
+      "count": 2318,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2318,
+      "max": [
+        3064,
+        18926,
+        32767
+      ],
+      "min": [
+        -3064,
+        -18926,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 4
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 2318,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 2318,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 14388,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14388,
+      "byteLength": 55632,
+      "byteStride": 24,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "bauzaun_farbe",
+      "mimeType": "image/webp",
+      "uri": "bauzaun_farbe.webp"
+    },
+    {
+      "name": "bauzaun_rauheit",
+      "mimeType": "image/webp",
+      "uri": "bauzaun_rauheit.webp"
+    },
+    {
+      "name": "bauzaun_normale",
+      "mimeType": "image/webp",
+      "uri": "bauzaun_normale.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "bauzaun.bin",
+      "byteLength": 70020
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_1bf89863-72a9-4b6a-9129-fab41861e197",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_1bf89863-72a9-4b6a-9129-fab41861e197",
+      "extras": {
+        "name": "tripo_mesh_1bf89863-72a9-4b6a-9129-fab41861e197"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "TANGENT": 1,
+            "POSITION": 2,
+            "NORMAL": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_1bf89863-72a9-4b6a-9129-fab41861e197",
+      "translation": [
+        0.00025223009288311005,
+        -0.00008478760719299316,
+        -0.0007648617029190063
+      ],
+      "scale": [
+        0.499235138297081,
+        0.499235138297081,
+        0.499235138297081
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

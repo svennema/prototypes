@@ -1,0 +1,128 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 14952,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC4",
+      "componentType": 5120,
+      "count": 3680,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3680,
+      "max": [
+        32767,
+        23298,
+        21742
+      ],
+      "min": [
+        -32767,
+        -23298,
+        -21742
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 4
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3680,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 3680,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 20
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 29904,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29904,
+      "byteLength": 88320,
+      "byteStride": 24,
+      "target": 34962
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "betonrohr_nah.bin",
+      "byteLength": 118224
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_8d6f1fad-00c5-49ec-b87b-7a27dc3dd625",
+      "extras": {
+        "name": "tripo_mesh_8d6f1fad-00c5-49ec-b87b-7a27dc3dd625"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "TANGENT": 1,
+            "POSITION": 2,
+            "NORMAL": 3,
+            "TEXCOORD_0": 4
+          },
+          "mode": 4,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_8d6f1fad-00c5-49ec-b87b-7a27dc3dd625",
+      "translation": [
+        0.0003477931022644043,
+        0,
+        -0.00004503130912780762
+      ],
+      "scale": [
+        0.4996522068977356,
+        0.4996522068977356,
+        0.4996522068977356
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "KHR_mesh_quantization"
+  ]
+}

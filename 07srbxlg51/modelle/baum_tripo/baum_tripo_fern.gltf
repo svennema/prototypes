@@ -1,0 +1,151 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 4884,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 3353,
+      "max": [
+        14469,
+        32767,
+        29931
+      ],
+      "min": [
+        -14469,
+        -32767,
+        -29931
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5120,
+      "count": 3353,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 3353,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 12
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 9768,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9768,
+      "byteLength": 53648,
+      "byteStride": 16,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "source": 0,
+      "sampler": 0
+    }
+  ],
+  "images": [
+    {
+      "name": "baum_tripo_fern_farbe",
+      "mimeType": "image/webp",
+      "uri": "baum_tripo_fern_farbe.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "baum_tripo_fern.bin",
+      "byteLength": 63416
+    }
+  ],
+  "materials": [
+    {
+      "name": "baum_tripo_fern",
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.8746189832687378,
+        "metallicFactor": 0.029407389491212136,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_e9aea4f7-d1f1-4b06-b530-00e54cef6bdd.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "fern",
+      "translation": [
+        0.0027841106057167053,
+        -0.0046535879373550415,
+        -0.003155648708343506
+      ],
+      "scale": [
+        0.4851685017347336,
+        0.4851685017347336,
+        0.4851685017347336
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "KHR_mesh_quantization"
+  ]
+}
