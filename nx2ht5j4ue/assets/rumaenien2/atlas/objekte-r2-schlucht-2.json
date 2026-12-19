@@ -1,0 +1,62 @@
+{
+ "frames": {
+  "r2_stammende_bruch_buche": {
+   "frame": {
+    "x": 2,
+    "y": 436,
+    "w": 961,
+    "h": 375
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 961,
+    "h": 375
+   },
+   "sourceSize": {
+    "w": 961,
+    "h": 375
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_stammende_bruch_tanne": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 965,
+    "h": 430
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 965,
+    "h": 430
+   },
+   "sourceSize": {
+    "w": 965,
+    "h": 430
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-schlucht-2.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 972,
+   "h": 816
+  },
+  "scale": "1"
+ }
+}

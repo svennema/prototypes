@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "fliegen-00": {
+   "frame": {
+    "x": 95,
+    "y": 2,
+    "w": 88,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 6,
+    "y": 4,
+    "w": 88,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 98,
+    "h": 62
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.951613
+   }
+  },
+  "fliegen-01": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 89,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 6,
+    "w": 89,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 98,
+    "h": 62
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.951613
+   }
+  },
+  "sitzen-00": {
+   "frame": {
+    "x": 2,
+    "y": 62,
+    "w": 75,
+    "h": 62
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 6,
+    "y": 0,
+    "w": 75,
+    "h": 62
+   },
+   "sourceSize": {
+    "w": 98,
+    "h": 62
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.951613
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-eichelhaeher.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 188,
+   "h": 128
+  },
+  "scale": "1"
+ }
+}

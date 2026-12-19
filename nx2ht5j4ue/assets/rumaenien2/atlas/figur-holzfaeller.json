@@ -1,0 +1,206 @@
+{
+ "frames": {
+  "abweisend-00": {
+   "frame": {
+    "x": 329,
+    "y": 2,
+    "w": 125,
+    "h": 362
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 140,
+    "y": 18,
+    "w": 125,
+    "h": 362
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "erschrocken-00": {
+   "frame": {
+    "x": 206,
+    "y": 384,
+    "w": 213,
+    "h": 371
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 103,
+    "y": 9,
+    "w": 213,
+    "h": 371
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "hinstellen-00": {
+   "frame": {
+    "x": 595,
+    "y": 2,
+    "w": 293,
+    "h": 294
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 91,
+    "y": 86,
+    "w": 293,
+    "h": 294
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "stehen-00": {
+   "frame": {
+    "x": 191,
+    "y": 2,
+    "w": 134,
+    "h": 378
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 144,
+    "y": 2,
+    "w": 134,
+    "h": 378
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "streicheln-00": {
+   "frame": {
+    "x": 595,
+    "y": 300,
+    "w": 273,
+    "h": 278
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 99,
+    "y": 102,
+    "w": 273,
+    "h": 278
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "wegscheuchen-00": {
+   "frame": {
+    "x": 2,
+    "y": 386,
+    "w": 200,
+    "h": 378
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 135,
+    "y": 2,
+    "w": 200,
+    "h": 378
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "winken-00": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 185,
+    "h": 380
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 133,
+    "y": 0,
+    "w": 185,
+    "h": 380
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  },
+  "zugewandt-00": {
+   "frame": {
+    "x": 423,
+    "y": 368,
+    "w": 168,
+    "h": 361
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 139,
+    "y": 18,
+    "w": 168,
+    "h": 361
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.992105
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-holzfaeller.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 892,
+   "h": 768
+  },
+  "scale": "1"
+ }
+}

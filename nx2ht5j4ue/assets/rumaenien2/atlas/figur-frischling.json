@@ -1,0 +1,206 @@
+{
+ "frames": {
+  "trab-00": {
+   "frame": {
+    "x": 133,
+    "y": 289,
+    "w": 126,
+    "h": 93
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 16,
+    "y": 5,
+    "w": 126,
+    "h": 93
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "trab-01": {
+   "frame": {
+    "x": 2,
+    "y": 91,
+    "w": 130,
+    "h": 98
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 13,
+    "y": 0,
+    "w": 130,
+    "h": 98
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "trab-02": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 139,
+    "h": 85
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 13,
+    "w": 139,
+    "h": 85
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "trab-03": {
+   "frame": {
+    "x": 145,
+    "y": 2,
+    "w": 133,
+    "h": 95
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 5,
+    "y": 3,
+    "w": 133,
+    "h": 95
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "trab-04": {
+   "frame": {
+    "x": 2,
+    "y": 193,
+    "w": 128,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 11,
+    "y": 6,
+    "w": 128,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "trab-05": {
+   "frame": {
+    "x": 2,
+    "y": 289,
+    "w": 127,
+    "h": 91
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 14,
+    "y": 7,
+    "w": 127,
+    "h": 91
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "wuehlt-00": {
+   "frame": {
+    "x": 263,
+    "y": 101,
+    "w": 117,
+    "h": 91
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 13,
+    "y": 7,
+    "w": 117,
+    "h": 91
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  },
+  "wuehlt-01": {
+   "frame": {
+    "x": 134,
+    "y": 193,
+    "w": 125,
+    "h": 87
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 14,
+    "y": 11,
+    "w": 125,
+    "h": 87
+   },
+   "sourceSize": {
+    "w": 150,
+    "h": 98
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.969388
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-frischling.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 384,
+   "h": 384
+  },
+  "scale": "1"
+ }
+}

@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "r2_baumstumpf": {
+   "frame": {
+    "x": 2,
+    "y": 1820,
+    "w": 210,
+    "h": 168
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 210,
+    "h": 168
+   },
+   "sourceSize": {
+    "w": 210,
+    "h": 168
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_hirschzunge": {
+   "frame": {
+    "x": 192,
+    "y": 1655,
+    "w": 159,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 159,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 159,
+    "h": 108
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_jungwuchs": {
+   "frame": {
+    "x": 1377,
+    "y": 262,
+    "w": 226,
+    "h": 240
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 226,
+    "h": 240
+   },
+   "sourceSize": {
+    "w": 226,
+    "h": 240
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_moospolster": {
+   "frame": {
+    "x": 2,
+    "y": 1655,
+    "w": 186,
+    "h": 92
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 186,
+    "h": 92
+   },
+   "sourceSize": {
+    "w": 186,
+    "h": 92
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_stamm_buche": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 1701,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1701,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 1701,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_stamm_tanne": {
+   "frame": {
+    "x": 2,
+    "y": 262,
+    "w": 1371,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1371,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 1371,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_stammende_wurzel_buche": {
+   "frame": {
+    "x": 897,
+    "y": 522,
+    "w": 1039,
+    "h": 665
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1039,
+    "h": 665
+   },
+   "sourceSize": {
+    "w": 1039,
+    "h": 665
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_stammende_wurzel_tanne": {
+   "frame": {
+    "x": 897,
+    "y": 1191,
+    "w": 1023,
+    "h": 625
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1023,
+    "h": 625
+   },
+   "sourceSize": {
+    "w": 1023,
+    "h": 625
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_wurzelteller": {
+   "frame": {
+    "x": 2,
+    "y": 522,
+    "w": 891,
+    "h": 1129
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 891,
+    "h": 1129
+   },
+   "sourceSize": {
+    "w": 891,
+    "h": 1129
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-schlucht-1.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1940,
+   "h": 1992
+  },
+  "scale": "1"
+ }
+}

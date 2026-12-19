@@ -1,0 +1,110 @@
+{
+ "frames": {
+  "r2_laub_halb": {
+   "frame": {
+    "x": 2,
+    "y": 773,
+    "w": 215,
+    "h": 43
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 215,
+    "h": 43
+   },
+   "sourceSize": {
+    "w": 215,
+    "h": 43
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_laub_haufen": {
+   "frame": {
+    "x": 2,
+    "y": 820,
+    "w": 192,
+    "h": 61
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 192,
+    "h": 61
+   },
+   "sourceSize": {
+    "w": 192,
+    "h": 61
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_laub_offen": {
+   "frame": {
+    "x": 198,
+    "y": 820,
+    "w": 170,
+    "h": 29
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 29
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 29
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_wurzelwand": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 350,
+    "h": 767
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 350,
+    "h": 767
+   },
+   "sourceSize": {
+    "w": 350,
+    "h": 767
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-laub.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 372,
+   "h": 884
+  },
+  "scale": "1"
+ }
+}

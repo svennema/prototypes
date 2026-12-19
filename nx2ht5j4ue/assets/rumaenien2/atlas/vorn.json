@@ -1,0 +1,206 @@
+{
+ "frames": {
+  "farnhorst": {
+   "frame": {
+    "x": 691,
+    "y": 2,
+    "w": 663,
+    "h": 402
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 4,
+    "y": 4,
+    "w": 663,
+    "h": 402
+   },
+   "sourceSize": {
+    "w": 671,
+    "h": 406
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "felskante_moos": {
+   "frame": {
+    "x": 2,
+    "y": 1395,
+    "w": 605,
+    "h": 316
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 4,
+    "y": 4,
+    "w": 605,
+    "h": 316
+   },
+   "sourceSize": {
+    "w": 613,
+    "h": 320
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "felsueberhang_farn": {
+   "frame": {
+    "x": 691,
+    "y": 408,
+    "w": 648,
+    "h": 402
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 5,
+    "y": 0,
+    "w": 648,
+    "h": 402
+   },
+   "sourceSize": {
+    "w": 657,
+    "h": 406
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "fichtenast": {
+   "frame": {
+    "x": 620,
+    "y": 959,
+    "w": 602,
+    "h": 510
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 5,
+    "y": 0,
+    "w": 602,
+    "h": 510
+   },
+   "sourceSize": {
+    "w": 611,
+    "h": 514
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "flechtenast": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 685,
+    "h": 470
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 4,
+    "y": 0,
+    "w": 685,
+    "h": 470
+   },
+   "sourceSize": {
+    "w": 693,
+    "h": 475
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "pestwurz": {
+   "frame": {
+    "x": 2,
+    "y": 959,
+    "w": 614,
+    "h": 432
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 4,
+    "y": 4,
+    "w": 614,
+    "h": 432
+   },
+   "sourceSize": {
+    "w": 622,
+    "h": 436
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "stumpf_schoessling": {
+   "frame": {
+    "x": 2,
+    "y": 476,
+    "w": 646,
+    "h": 479
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 5,
+    "y": 4,
+    "w": 646,
+    "h": 479
+   },
+   "sourceSize": {
+    "w": 655,
+    "h": 483
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "wurzelgewirr": {
+   "frame": {
+    "x": 1226,
+    "y": 814,
+    "w": 546,
+    "h": 513
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 4,
+    "y": 0,
+    "w": 546,
+    "h": 513
+   },
+   "sourceSize": {
+    "w": 554,
+    "h": 518
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "vorn.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1776,
+   "h": 1716
+  },
+  "scale": "1"
+ }
+}

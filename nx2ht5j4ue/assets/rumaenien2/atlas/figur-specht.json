@@ -1,0 +1,158 @@
+{
+ "frames": {
+  "klopfen-00": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 38,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 21,
+    "y": 0,
+    "w": 38,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  },
+  "klopfen-01": {
+   "frame": {
+    "x": 44,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 19,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  },
+  "klopfen-02": {
+   "frame": {
+    "x": 2,
+    "y": 72,
+    "w": 38,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 21,
+    "y": 0,
+    "w": 38,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  },
+  "klopfen-03": {
+   "frame": {
+    "x": 101,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 19,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  },
+  "klopfen-04": {
+   "frame": {
+    "x": 2,
+    "y": 142,
+    "w": 38,
+    "h": 66
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 21,
+    "y": 0,
+    "w": 38,
+    "h": 66
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  },
+  "klopfen-05": {
+   "frame": {
+    "x": 158,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 19,
+    "y": 2,
+    "w": 53,
+    "h": 64
+   },
+   "sourceSize": {
+    "w": 72,
+    "h": 66
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.954545
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-specht.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 216,
+   "h": 212
+  },
+  "scale": "1"
+ }
+}

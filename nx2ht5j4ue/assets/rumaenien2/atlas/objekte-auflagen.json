@@ -1,0 +1,230 @@
+{
+ "frames": {
+  "auflage_geroell": {
+   "frame": {
+    "x": 2,
+    "y": 114,
+    "w": 1024,
+    "h": 41
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 41
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_geroell_links": {
+   "frame": {
+    "x": 118,
+    "y": 159,
+    "w": 112,
+    "h": 41
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 16,
+    "y": 0,
+    "w": 112,
+    "h": 41
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_geroell_rechts": {
+   "frame": {
+    "x": 234,
+    "y": 159,
+    "w": 112,
+    "h": 39
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 2,
+    "w": 112,
+    "h": 39
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 42
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_laub": {
+   "frame": {
+    "x": 2,
+    "y": 66,
+    "w": 1024,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 45
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_laub_links": {
+   "frame": {
+    "x": 1030,
+    "y": 119,
+    "w": 112,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 16,
+    "y": 0,
+    "w": 112,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 45
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_laub_rechts": {
+   "frame": {
+    "x": 2,
+    "y": 159,
+    "w": 112,
+    "h": 44
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 112,
+    "h": 44
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 45
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_reisig": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 1024,
+    "h": 60
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 60
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 60
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_reisig_links": {
+   "frame": {
+    "x": 1030,
+    "y": 2,
+    "w": 112,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 16,
+    "y": 3,
+    "w": 112,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 60
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "auflage_reisig_rechts": {
+   "frame": {
+    "x": 1030,
+    "y": 62,
+    "w": 112,
+    "h": 53
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 6,
+    "w": 112,
+    "h": 53
+   },
+   "sourceSize": {
+    "w": 128,
+    "h": 60
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-auflagen.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1144,
+   "h": 208
+  },
+  "scale": "1"
+ }
+}
