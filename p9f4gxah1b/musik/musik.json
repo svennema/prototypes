@@ -1,6 +1,159 @@
 {
-  "quelle": "VETO-GAMES/musik, Satz puls, Stil elektro-dunkel",
+  "quelle": "VETO-GAMES/musik (Stand ca66c44), Sätze puls (126 BPM), drop (140 BPM) und sprung (128 BPM), Stil elektro-dunkel",
   "stuecke": [
+    {
+      "kennung": "puls-aufbruch",
+      "titel": "Durchbruch",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "aufbruch",
+      "variante": "a",
+      "stimmung": "triumphierend, voll, dunkel gefärbt",
+      "energie": 5,
+      "eignung": [
+        "nach Fortschritt",
+        "Gegner besiegt",
+        "Finale"
+      ],
+      "tempo_bpm": 126.0,
+      "tempo_soll": 126,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 89.42,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -3.9,
+      "hoehen_ueber_4khz": 2.91,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-aufbruch.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-aufbruch.m4a"
+      },
+      "original": "original/puls-aufbruch.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "6e05b431-0bcf-489a-98df-47e17700e5ef",
+        "datum": "2026-12-15",
+        "prompt_kern": "Aufbruch: vollere, triumphierende Fassung; große Kick, Claps, rollender Wobble-Bass, gefilterte Supersaw-Akkorde, steigende Melodie, Aufbau und Drop; f-Moll mit As-Dur, 126 BPM",
+        "credits": 13.08,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 1382884,
+        "m4a": 1471177
+      }
+    },
+    {
+      "kennung": "puls-erleichterung",
+      "titel": "Ausrollen",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "erleichterung",
+      "variante": "a",
+      "stimmung": "warm, erleichtert",
+      "energie": 2,
+      "eignung": [
+        "Level geschafft"
+      ],
+      "tempo_bpm": 126.0,
+      "tempo_soll": 126,
+      "tonart": "D#-dur",
+      "grundton": "G",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 24.52,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -17.0,
+      "lufs_ziel": -17.0,
+      "spitze_dbtp": -6.4,
+      "hoehen_ueber_4khz": 0.19,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-erleichterung.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-erleichterung.m4a"
+      },
+      "original": "original/puls-erleichterung.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "e1dae7da-39f3-4701-b94a-766250f55f06",
+        "datum": "2026-12-15",
+        "prompt_kern": "Erleichterung: Deep House, warme Flächenakkorde, weicher Subbass, sanfte gefilterte Pluck-Melodie, Kick blendet aus; f-Moll nach As-Dur, 126 BPM",
+        "credits": 3.63,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 352747,
+        "m4a": 404104
+      }
+    },
+    {
+      "kennung": "puls-gefahr",
+      "titel": "Großeinsatz",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "gefahr",
+      "variante": "a",
+      "stimmung": "wuchtig, entschlossen, kindgerecht",
+      "energie": 5,
+      "eignung": [
+        "Großeinsatz",
+        "starker Gegner",
+        "Zeitdruck"
+      ],
+      "tempo_bpm": 84.0,
+      "tempo_soll": 126,
+      "tonart": "E-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 57.15,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 57.15,
+        "takte": 20,
+        "blende_s": 2.5
+      },
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -3.7,
+      "hoehen_ueber_4khz": 1.57,
+      "naht": {
+        "naht_abtastsprung": 0.0072,
+        "abtast_typisch": 0.1954,
+        "naht_pegel_db": 5.1,
+        "naht_klang": 7.2,
+        "takt_pegel_median": 3.5,
+        "takt_pegel_max": 5.1,
+        "takt_klang_median": 7.21,
+        "takt_klang_max": 9.13
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-gefahr.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-gefahr.m4a"
+      },
+      "original": "original/puls-gefahr.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "62080977-2ebe-4d68-bc9c-a3f83c45236f",
+        "datum": "2026-12-15",
+        "prompt_kern": "Gefahr/Großeinsatz: schwerer, freundlicher Dubstep-Drop im Halftime über 126er Puls; große Kick und Snare, knurrender Wobble-Bass, dicker Sub; kein Horror; f-Moll, Schleife",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 906148,
+        "m4a": 970856
+      }
+    },
     {
       "kennung": "puls-ruhe",
       "titel": "Leerlauf",
@@ -16,7 +169,7 @@
         "Lager",
         "Shop"
       ],
-      "tempo_bpm": 126,
+      "tempo_bpm": 126.0,
       "tempo_soll": 126,
       "tonart": "F-moll",
       "grundton": "F",
@@ -24,13 +177,13 @@
       "dauer_s": 55.24,
       "schleife": true,
       "schleifenpunkte": {
-        "start_s": 0,
+        "start_s": 0.0,
         "ende_s": 55.24,
         "takte": 29,
         "blende_s": 1.905
       },
-      "lufs": -20,
-      "lufs_ziel": -20,
+      "lufs": -20.0,
+      "lufs_ziel": -20.0,
       "spitze_dbtp": -8.2,
       "hoehen_ueber_4khz": 1.2,
       "naht": {
@@ -64,6 +217,157 @@
       }
     },
     {
+      "kennung": "puls-schluss-nicht",
+      "titel": "Nicht geschafft",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "schluss",
+      "variante": "nicht",
+      "stimmung": "sanft, ermutigend",
+      "energie": 2,
+      "eignung": [
+        "nicht geschafft",
+        "neuer Versuch"
+      ],
+      "tempo_bpm": 117.5,
+      "tempo_soll": 126,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 8.12,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.2,
+      "hoehen_ueber_4khz": 0.0,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-nicht.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-nicht.m4a"
+      },
+      "original": "original/puls-schluss-nicht.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "1e71546e-f995-40e8-827d-96cd187ec187",
+        "datum": "2026-12-15",
+        "prompt_kern": "Schlussakzent nicht geschafft: weiche fallende gefilterte Akkordfigur, tiefer Basston, endet in f-Moll; sanft, ermutigend, nicht hämisch",
+        "credits": 1.31,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 92337,
+        "m4a": 132599
+      }
+    },
+    {
+      "kennung": "puls-schluss-ziel",
+      "titel": "Geschafft",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "schluss",
+      "variante": "ziel",
+      "stimmung": "stolz, kurz, warm",
+      "energie": 3,
+      "eignung": [
+        "Level geschafft"
+      ],
+      "tempo_bpm": 126.1,
+      "tempo_soll": 126,
+      "tonart": "D#-dur",
+      "grundton": "D#",
+      "tonart_soll": "As-Dur",
+      "dauer_s": 8.11,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -4.5,
+      "hoehen_ueber_4khz": 3.17,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.m4a"
+      },
+      "original": "original/puls-schluss-ziel.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "e5746cda-4105-4461-96e9-462ec3a39e0c",
+        "datum": "2026-12-15",
+        "prompt_kern": "Schlussakzent geschafft: steigende Synth-Stab-Figur mit tiefem Bass-Schlag, löst hell in As-Dur auf; kurz, stolz, keine Fanfare",
+        "credits": 1.31,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 127385,
+        "m4a": 133934
+      }
+    },
+    {
+      "kennung": "puls-spannung",
+      "titel": "Wenige Züge",
+      "stil": "elektro-dunkel",
+      "satz": "puls",
+      "phase": "spannung",
+      "variante": "a",
+      "stimmung": "drängend, konzentriert, ohne Melodie",
+      "energie": 3,
+      "eignung": [
+        "wenige Züge",
+        "Gegner holt aus"
+      ],
+      "tempo_bpm": 126.0,
+      "tempo_soll": 126,
+      "tonart": "E-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 53.34,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 53.34,
+        "takte": 28,
+        "blende_s": 1.905
+      },
+      "lufs": -18.0,
+      "lufs_ziel": -18.0,
+      "spitze_dbtp": -6.9,
+      "hoehen_ueber_4khz": 0.01,
+      "naht": {
+        "naht_abtastsprung": 0.0034,
+        "abtast_typisch": 0.0387,
+        "naht_pegel_db": 4.4,
+        "naht_klang": 14.25,
+        "takt_pegel_median": 3.9,
+        "takt_pegel_max": 5.2,
+        "takt_klang_median": 12.98,
+        "takt_klang_max": 15.75
+      },
+      "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/puls/puls-spannung.ogg",
+        "m4a": "stuecke/elektro-dunkel/puls/puls-spannung.m4a"
+      },
+      "original": "original/puls-spannung.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "77e38460-2fd2-4df9-a087-8a166ebf72c0",
+        "datum": "2026-12-15",
+        "prompt_kern": "Spannung: dunkler Minimal House, zurückgehalten; pulsierender Subbass auf einem Ton, gedämpfte Kick, tickende tiefe Perkussion, steigendes gefiltertes Rauschen; keine Melodie; f-Moll, 126 BPM, Schleife",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Geliefert in g-Moll (Bass G, dazu D und Es), um zwei Halbtöne nach f-Moll verschoben. Gemessen, nicht gehört.",
+      "bytes": {
+        "ogg": 567469,
+        "m4a": 873335
+      }
+    },
+    {
       "kennung": "puls-unterwegs-a",
       "titel": "Unterwegs (Bass House)",
       "stil": "elektro-dunkel",
@@ -85,8 +389,8 @@
       "dauer_s": 120.03,
       "schleife": false,
       "schleifenpunkte": null,
-      "lufs": -16,
-      "lufs_ziel": -16,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
       "spitze_dbtp": -1.4,
       "hoehen_ueber_4khz": 0.49,
       "naht": null,
@@ -133,7 +437,7 @@
       "schleife": false,
       "schleifenpunkte": null,
       "lufs": -16.1,
-      "lufs_ziel": -16,
+      "lufs_ziel": -16.0,
       "spitze_dbtp": -3.2,
       "hoehen_ueber_4khz": 0.95,
       "naht": null,
@@ -171,7 +475,7 @@
         "Verbinde-3",
         "Rätseln mit Antrieb"
       ],
-      "tempo_bpm": 126,
+      "tempo_bpm": 126.0,
       "tempo_soll": 126,
       "tonart": "F-moll",
       "grundton": "G#",
@@ -179,8 +483,8 @@
       "dauer_s": 120.03,
       "schleife": false,
       "schleifenpunkte": null,
-      "lufs": -16,
-      "lufs_ziel": -16,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
       "spitze_dbtp": -3.1,
       "hoehen_ueber_4khz": 1.07,
       "naht": null,
@@ -205,117 +509,102 @@
       }
     },
     {
-      "kennung": "puls-aufbruch",
-      "titel": "Durchbruch",
+      "kennung": "drop-aufbruch",
+      "titel": "Großer Drop",
       "stil": "elektro-dunkel",
-      "satz": "puls",
+      "satz": "drop",
       "phase": "aufbruch",
       "variante": "a",
-      "stimmung": "triumphierend, voll, dunkel gefärbt",
+      "stimmung": "triumphierend, euphorisch, dunkel gefärbt",
       "energie": 5,
       "eignung": [
         "nach Fortschritt",
         "Gegner besiegt",
         "Finale"
       ],
-      "tempo_bpm": 126,
-      "tempo_soll": 126,
-      "tonart": "F-moll",
-      "grundton": "F",
+      "tempo_bpm": 140.0,
+      "tempo_soll": 140,
+      "tonart": "D#-dur",
+      "grundton": "A#",
       "tonart_soll": "F-Moll",
-      "dauer_s": 89.42,
+      "dauer_s": 89.12,
       "schleife": false,
       "schleifenpunkte": null,
-      "lufs": -16,
-      "lufs_ziel": -16,
-      "spitze_dbtp": -3.9,
-      "hoehen_ueber_4khz": 2.91,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -4.6,
+      "hoehen_ueber_4khz": 6.94,
       "naht": null,
       "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-aufbruch.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-aufbruch.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-aufbruch.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-aufbruch.m4a"
       },
-      "original": "original/puls-aufbruch.mp3",
+      "original": "original/drop-aufbruch.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "6e05b431-0bcf-489a-98df-47e17700e5ef",
-        "datum": "2026-12-15",
-        "prompt_kern": "Aufbruch: vollere, triumphierende Fassung; große Kick, Claps, rollender Wobble-Bass, gefilterte Supersaw-Akkorde, steigende Melodie, Aufbau und Drop; f-Moll mit As-Dur, 126 BPM",
+        "job": "6e1ee613-a979-4d07-b77b-c706b23c3501",
+        "datum": "2026-12-19",
+        "prompt_kern": "Aufbruch: triumphierender melodischer Dubstep, große Supersaw-Akkorde, f-Moll nach As-Dur, euphorischer Drop; f-Moll, 140 BPM",
         "credits": 13.08,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
-      "hinweis": null,
+      "hinweis": "Tonart unsicher: Profil Es-Dur, Grundton B, Bass A; viele Töne fast gleich stark (Supersaw-Akkorde). Nicht verschoben. Gemessen, nicht gehört.",
       "bytes": {
-        "ogg": 1382884,
-        "m4a": 1471177
+        "ogg": 1403924,
+        "m4a": 1449841
       }
     },
     {
-      "kennung": "puls-spannung",
-      "titel": "Wenige Züge",
+      "kennung": "drop-erleichterung",
+      "titel": "Durchatmen",
       "stil": "elektro-dunkel",
-      "satz": "puls",
-      "phase": "spannung",
+      "satz": "drop",
+      "phase": "erleichterung",
       "variante": "a",
-      "stimmung": "drängend, konzentriert, ohne Melodie",
-      "energie": 3,
+      "stimmung": "warm, erleichtert, weich",
+      "energie": 2,
       "eignung": [
-        "wenige Züge",
-        "Gegner holt aus"
+        "Level geschafft"
       ],
-      "tempo_bpm": 126,
-      "tempo_soll": 126,
-      "tonart": "E-moll",
-      "grundton": "F",
+      "tempo_bpm": 140.0,
+      "tempo_soll": 140,
+      "tonart": "C#-dur",
+      "grundton": "C#",
       "tonart_soll": "F-Moll",
-      "dauer_s": 53.34,
-      "schleife": true,
-      "schleifenpunkte": {
-        "start_s": 0,
-        "ende_s": 53.34,
-        "takte": 28,
-        "blende_s": 1.905
-      },
-      "lufs": -18,
-      "lufs_ziel": -18,
-      "spitze_dbtp": -6.9,
-      "hoehen_ueber_4khz": 0.01,
-      "naht": {
-        "naht_abtastsprung": 0.0034,
-        "abtast_typisch": 0.0387,
-        "naht_pegel_db": 4.4,
-        "naht_klang": 14.25,
-        "takt_pegel_median": 3.9,
-        "takt_pegel_max": 5.2,
-        "takt_klang_median": 12.98,
-        "takt_klang_max": 15.75
-      },
-      "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+      "dauer_s": 24.81,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -17.0,
+      "lufs_ziel": -17.0,
+      "spitze_dbtp": -3.8,
+      "hoehen_ueber_4khz": 0.06,
+      "naht": null,
+      "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-spannung.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-spannung.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-erleichterung.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-erleichterung.m4a"
       },
-      "original": "original/puls-spannung.mp3",
+      "original": "original/drop-erleichterung.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "77e38460-2fd2-4df9-a087-8a166ebf72c0",
-        "datum": "2026-12-15",
-        "prompt_kern": "Spannung: dunkler Minimal House, zurückgehalten; pulsierender Subbass auf einem Ton, gedämpfte Kick, tickende tiefe Perkussion, steigendes gefiltertes Rauschen; keine Melodie; f-Moll, 126 BPM, Schleife",
-        "credits": 8.72,
+        "job": "a73e3edc-8d2b-471c-b4dc-c8930b42fa01",
+        "datum": "2026-12-19",
+        "prompt_kern": "Erleichterung: melodischer Dubstep-Breakdown, warme Flächen, weicher Sub, sanftes Pluck, f-Moll nach As-Dur; f-Moll, 140 BPM",
+        "credits": 3.63,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
-      "hinweis": "Geliefert in g-Moll (Bass G, dazu D und Es), um zwei Halbtöne nach f-Moll verschoben. Gemessen, nicht gehört.",
+      "hinweis": "Gemessen Des-Dur (sechste Stufe von f-Moll), nicht verschoben.",
       "bytes": {
-        "ogg": 567469,
-        "m4a": 873335
+        "ogg": 304981,
+        "m4a": 403531
       }
     },
     {
-      "kennung": "puls-gefahr",
-      "titel": "Großeinsatz",
+      "kennung": "drop-gefahr-a",
+      "titel": "Großeinsatz (Knurren)",
       "stil": "elektro-dunkel",
-      "satz": "puls",
+      "satz": "drop",
       "phase": "gefahr",
       "variante": "a",
       "stimmung": "wuchtig, entschlossen, kindgerecht",
@@ -323,105 +612,182 @@
       "eignung": [
         "Großeinsatz",
         "starker Gegner",
-        "Zeitdruck"
+        "Superboss"
       ],
-      "tempo_bpm": 84,
-      "tempo_soll": 126,
-      "tonart": "E-moll",
+      "tempo_bpm": 140.0,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
       "grundton": "F",
       "tonart_soll": "F-Moll",
-      "dauer_s": 57.15,
+      "dauer_s": 53.14,
       "schleife": true,
       "schleifenpunkte": {
-        "start_s": 0,
-        "ende_s": 57.15,
-        "takte": 20,
-        "blende_s": 2.5
+        "start_s": 0.0,
+        "ende_s": 53.14,
+        "takte": 31,
+        "blende_s": 1.714
       },
-      "lufs": -16,
-      "lufs_ziel": -16,
-      "spitze_dbtp": -3.7,
-      "hoehen_ueber_4khz": 1.57,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.6,
+      "hoehen_ueber_4khz": 4.19,
       "naht": {
-        "naht_abtastsprung": 0.0072,
-        "abtast_typisch": 0.1954,
-        "naht_pegel_db": 5.1,
-        "naht_klang": 7.2,
-        "takt_pegel_median": 3.5,
-        "takt_pegel_max": 5.1,
-        "takt_klang_median": 7.21,
-        "takt_klang_max": 9.13
+        "naht_abtastsprung": 0.0211,
+        "abtast_typisch": 0.2361,
+        "naht_pegel_db": 2.5,
+        "naht_klang": 5.63,
+        "takt_pegel_median": 2.5,
+        "takt_pegel_max": 8.1,
+        "takt_klang_median": 5.68,
+        "takt_klang_max": 6.38
       },
       "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-gefahr.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-gefahr.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-gefahr-a.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-gefahr-a.m4a"
       },
-      "original": "original/puls-gefahr.mp3",
+      "original": "original/drop-gefahr-a.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "62080977-2ebe-4d68-bc9c-a3f83c45236f",
-        "datum": "2026-12-15",
-        "prompt_kern": "Gefahr/Großeinsatz: schwerer, freundlicher Dubstep-Drop im Halftime über 126er Puls; große Kick und Snare, knurrender Wobble-Bass, dicker Sub; kein Horror; f-Moll, Schleife",
+        "job": "21e39447-e513-47af-8061-ae7f0016836e",
+        "datum": "2026-12-19",
+        "prompt_kern": "Gefahr A: wuchtiger, freundlicher Dubstep-Drop für Großeinsätze, knurrender Wobble, dicker Sub; Schleife; f-Moll, 140 BPM",
         "credits": 8.72,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
       "hinweis": null,
       "bytes": {
-        "ogg": 906148,
-        "m4a": 970856
+        "ogg": 853417,
+        "m4a": 886338
       }
     },
     {
-      "kennung": "puls-erleichterung",
-      "titel": "Ausrollen",
+      "kennung": "drop-gefahr-b",
+      "titel": "Großeinsatz (zwei Bässe)",
       "stil": "elektro-dunkel",
-      "satz": "puls",
-      "phase": "erleichterung",
-      "variante": "a",
-      "stimmung": "warm, erleichtert",
-      "energie": 2,
+      "satz": "drop",
+      "phase": "gefahr",
+      "variante": "b",
+      "stimmung": "wuchtig, antwortend, kindgerecht",
+      "energie": 5,
       "eignung": [
-        "Level geschafft"
+        "Großeinsatz",
+        "starker Gegner",
+        "Superboss"
       ],
-      "tempo_bpm": 126,
-      "tempo_soll": 126,
-      "tonart": "D#-dur",
-      "grundton": "G",
+      "tempo_bpm": 140.0,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "F",
       "tonart_soll": "F-Moll",
-      "dauer_s": 24.52,
-      "schleife": false,
-      "schleifenpunkte": null,
-      "lufs": -17,
-      "lufs_ziel": -17,
-      "spitze_dbtp": -6.4,
-      "hoehen_ueber_4khz": 0.19,
-      "naht": null,
+      "dauer_s": 53.14,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 53.14,
+        "takte": 31,
+        "blende_s": 1.714
+      },
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.2,
+      "hoehen_ueber_4khz": 5.25,
+      "naht": {
+        "naht_abtastsprung": 0.0025,
+        "abtast_typisch": 0.2221,
+        "naht_pegel_db": 2.8,
+        "naht_klang": 6.28,
+        "takt_pegel_median": 2.1,
+        "takt_pegel_max": 3.2,
+        "takt_klang_median": 5.65,
+        "takt_klang_max": 6.5
+      },
       "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-erleichterung.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-erleichterung.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-gefahr-b.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-gefahr-b.m4a"
       },
-      "original": "original/puls-erleichterung.mp3",
+      "original": "original/drop-gefahr-b.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "e1dae7da-39f3-4701-b94a-766250f55f06",
-        "datum": "2026-12-15",
-        "prompt_kern": "Erleichterung: Deep House, warme Flächenakkorde, weicher Subbass, sanfte gefilterte Pluck-Melodie, Kick blendet aus; f-Moll nach As-Dur, 126 BPM",
-        "credits": 3.63,
+        "job": "7905d41e-d81c-4857-b96b-b2db7911664c",
+        "datum": "2026-12-19",
+        "prompt_kern": "Gefahr B: Dubstep-Drop mit Frage-und-Antwort zweier Bässe, metallische Stöße, große Claps; Schleife; f-Moll, 140 BPM",
+        "credits": 8.72,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
       "hinweis": null,
       "bytes": {
-        "ogg": 352747,
-        "m4a": 404104
+        "ogg": 851787,
+        "m4a": 875793
       }
     },
     {
-      "kennung": "puls-schluss-nicht",
+      "kennung": "drop-ruhe",
+      "titel": "Tiefer Atem",
+      "stil": "elektro-dunkel",
+      "satz": "drop",
+      "phase": "ruhe",
+      "variante": "a",
+      "stimmung": "dunkel, schwebend, ruhig",
+      "energie": 2,
+      "eignung": [
+        "Menü",
+        "Lager",
+        "Shop"
+      ],
+      "tempo_bpm": 93.9,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 53.14,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 53.14,
+        "takte": 31,
+        "blende_s": 1.714
+      },
+      "lufs": -20.0,
+      "lufs_ziel": -20.0,
+      "spitze_dbtp": -5.7,
+      "hoehen_ueber_4khz": 0.23,
+      "naht": {
+        "naht_abtastsprung": 0.0022,
+        "abtast_typisch": 0.065,
+        "naht_pegel_db": 2.4,
+        "naht_klang": 8.61,
+        "takt_pegel_median": 2.7,
+        "takt_pegel_max": 3.6,
+        "takt_klang_median": 9.67,
+        "takt_klang_max": 14.92
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/drop/drop-ruhe.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-ruhe.m4a"
+      },
+      "original": "original/drop-ruhe.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "ce14a983-d581-48a8-8127-5a3d1a322c62",
+        "datum": "2026-12-19",
+        "prompt_kern": "Menü/Ruhe: dunkle Dubstep-Atmosphäre, warme Sub-Pulse, ferner gefilterter Wobble, sparsame Halftime-Drums; Schleife; f-Moll, 140 BPM",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Tempo gemessen 93 BPM (2/3 von 140, Halftime-Eindruck der Messung), nicht verändert.",
+      "bytes": {
+        "ogg": 796854,
+        "m4a": 874377
+      }
+    },
+    {
+      "kennung": "drop-schluss-nicht",
       "titel": "Nicht geschafft",
       "stil": "elektro-dunkel",
-      "satz": "puls",
+      "satz": "drop",
       "phase": "schluss",
       "variante": "nicht",
       "stimmung": "sanft, ermutigend",
@@ -430,82 +796,848 @@
         "nicht geschafft",
         "neuer Versuch"
       ],
-      "tempo_bpm": 117.5,
-      "tempo_soll": 126,
+      "tempo_bpm": 143.6,
+      "tempo_soll": 140,
       "tonart": "F-moll",
       "grundton": "F",
       "tonart_soll": "F-Moll",
-      "dauer_s": 8.12,
+      "dauer_s": 8.21,
       "schleife": false,
       "schleifenpunkte": null,
-      "lufs": -16.1,
-      "lufs_ziel": -16,
-      "spitze_dbtp": -2.2,
-      "hoehen_ueber_4khz": 0,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.8,
+      "hoehen_ueber_4khz": 0.38,
       "naht": null,
       "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-nicht.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-nicht.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-schluss-nicht.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-schluss-nicht.m4a"
       },
-      "original": "original/puls-schluss-nicht.mp3",
+      "original": "original/drop-schluss-nicht.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "1e71546e-f995-40e8-827d-96cd187ec187",
-        "datum": "2026-12-15",
-        "prompt_kern": "Schlussakzent nicht geschafft: weiche fallende gefilterte Akkordfigur, tiefer Basston, endet in f-Moll; sanft, ermutigend, nicht hämisch",
+        "job": "2013c1a1-0ed3-4d15-bc4f-e55ccb8eeb16",
+        "datum": "2026-12-19",
+        "prompt_kern": "Schluss nicht: kurzer, tröstlicher Akzent, sanft fallender Wobble-Bass und weiche Fläche in f-Moll; f-Moll, 140 BPM",
         "credits": 1.31,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
       "hinweis": null,
       "bytes": {
-        "ogg": 92337,
-        "m4a": 132599
+        "ogg": 125778,
+        "m4a": 134142
       }
     },
     {
-      "kennung": "puls-schluss-ziel",
+      "kennung": "drop-schluss-ziel",
       "titel": "Geschafft",
       "stil": "elektro-dunkel",
-      "satz": "puls",
+      "satz": "drop",
       "phase": "schluss",
       "variante": "ziel",
-      "stimmung": "stolz, kurz, warm",
+      "stimmung": "stolz, kurz",
       "energie": 3,
       "eignung": [
         "Level geschafft"
       ],
-      "tempo_bpm": 126.1,
-      "tempo_soll": 126,
-      "tonart": "D#-dur",
-      "grundton": "D#",
+      "tempo_bpm": 152.0,
+      "tempo_soll": 140,
+      "tonart": "G-moll",
+      "grundton": "G",
       "tonart_soll": "As-Dur",
-      "dauer_s": 8.11,
+      "dauer_s": 8.3,
       "schleife": false,
       "schleifenpunkte": null,
-      "lufs": -16,
-      "lufs_ziel": -16,
-      "spitze_dbtp": -4.5,
-      "hoehen_ueber_4khz": 3.17,
+      "lufs": -16.2,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -4.1,
+      "hoehen_ueber_4khz": 0.3,
       "naht": null,
       "bearbeitung": null,
       "dateien": {
-        "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.ogg",
-        "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.m4a"
+        "ogg": "stuecke/elektro-dunkel/drop/drop-schluss-ziel.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-schluss-ziel.m4a"
       },
-      "original": "original/puls-schluss-ziel.mp3",
+      "original": "original/drop-schluss-ziel.mp3",
       "herkunft": {
         "modell": "elevenlabs_music_v2_5",
-        "job": "e5746cda-4105-4461-96e9-462ec3a39e0c",
-        "datum": "2026-12-15",
-        "prompt_kern": "Schlussakzent geschafft: steigende Synth-Stab-Figur mit tiefem Bass-Schlag, löst hell in As-Dur auf; kurz, stolz, keine Fanfare",
+        "job": "affa1681-1531-4b2d-bf04-d7c16f7c5aa2",
+        "datum": "2026-12-19",
+        "prompt_kern": "Schluss Ziel: kurzer Sieges-Akzent, Supersaw-Akkord, kurzer Riser, As-Dur mit Sub-Fall; f-Moll, 140 BPM",
+        "credits": 1.31,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Tonart unsicher: Profil g-Moll mit Bass G, harmonischer Anteil Des-Dur; widersprüchlich, daher nicht verschoben. Klingt nach rund 6,6 s aus. Gemessen, nicht gehört.",
+      "bytes": {
+        "ogg": 109939,
+        "m4a": 135890
+      }
+    },
+    {
+      "kennung": "drop-spannung",
+      "titel": "Ticken",
+      "stil": "elektro-dunkel",
+      "satz": "drop",
+      "phase": "spannung",
+      "variante": "a",
+      "stimmung": "gespannt, ohne Melodie, pulsierend",
+      "energie": 3,
+      "eignung": [
+        "wenige Züge",
+        "Gegner holt aus"
+      ],
+      "tempo_bpm": 92.7,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 53.14,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 53.14,
+        "takte": 31,
+        "blende_s": 1.714
+      },
+      "lufs": -18.1,
+      "lufs_ziel": -18.0,
+      "spitze_dbtp": -4.6,
+      "hoehen_ueber_4khz": 0.96,
+      "naht": {
+        "naht_abtastsprung": 0.0148,
+        "abtast_typisch": 0.1353,
+        "naht_pegel_db": 0.7,
+        "naht_klang": 9.43,
+        "takt_pegel_median": 0.4,
+        "takt_pegel_max": 1.1,
+        "takt_klang_median": 9.88,
+        "takt_klang_max": 11.67
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/drop/drop-spannung.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-spannung.m4a"
+      },
+      "original": "original/drop-spannung.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "f11de57a-d221-42ec-a8eb-d037bfa6c5f9",
+        "datum": "2026-12-19",
+        "prompt_kern": "Spannung: Dubstep-Spannung ohne Melodie, tickende gedämpfte Perkussion, pulsierender Sub, Growl-Andeutungen; Schleife; f-Moll, 140 BPM",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Tempo gemessen 93 BPM (2/3 von 140), für die Schleife auf 140 zurückgeführt.",
+      "bytes": {
+        "ogg": 824993,
+        "m4a": 885335
+      }
+    },
+    {
+      "kennung": "drop-unterwegs-a",
+      "titel": "Unterwegs (zwei Drops)",
+      "stil": "elektro-dunkel",
+      "satz": "drop",
+      "phase": "unterwegs",
+      "variante": "a",
+      "stimmung": "melodisch, wuchtig, dunkel",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 93.2,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "G#",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.03,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.6,
+      "hoehen_ueber_4khz": 0.93,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/drop/drop-unterwegs-a.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-unterwegs-a.m4a"
+      },
+      "original": "original/drop-unterwegs-a.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "974282cf-ffbb-42a5-af40-18c0395c98c3",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs A: melodischer Dubstep, großer Snare auf der Drei, Growl- und Wobble-Bass, dunkle Supersaw-Akkorde, gläsernes Pluck-Motiv; Aufbau, Drop, Breakdown, zweiter Drop; f-Moll, 140 BPM",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Tempo gemessen 93 BPM (2/3 von 140), nicht verändert. Profil f-Moll, Grundton As gemessen (Bass unruhig).",
+      "bytes": {
+        "ogg": 1710580,
+        "m4a": 1992103
+      }
+    },
+    {
+      "kennung": "drop-unterwegs-b",
+      "titel": "Unterwegs (sprechender Wobble)",
+      "stil": "elektro-dunkel",
+      "satz": "drop",
+      "phase": "unterwegs",
+      "variante": "b",
+      "stimmung": "federnd, verspielt, dunkel",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 69.9,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.02,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -1.8,
+      "hoehen_ueber_4khz": 2.77,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/drop/drop-unterwegs-b.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-unterwegs-b.m4a"
+      },
+      "original": "original/drop-unterwegs-b.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "849e7b00-a223-440c-85fb-0b20aa1485be",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs B: federnder, verspielter Dubstep mit Swing, sprechender Wobble-Bass, Triolen im Bass, dunkle Marimba-Plucks; f-Moll, 140 BPM (Nachbestellung: streng f-Moll, Grundton F)",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Zweite Bestellung (erste in falscher Tonart, verworfen; Original als drop-unterwegs-b-verworfen.mp3). Tempo gemessen 70 BPM (halb), nicht verändert.",
+      "bytes": {
+        "ogg": 1811077,
+        "m4a": 1966906
+      }
+    },
+    {
+      "kennung": "drop-unterwegs-c",
+      "titel": "Unterwegs (schwerer Groove)",
+      "stil": "elektro-dunkel",
+      "satz": "drop",
+      "phase": "unterwegs",
+      "variante": "c",
+      "stimmung": "schwer, groovend, dunkel",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 140.0,
+      "tempo_soll": 140,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.03,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -0.8,
+      "hoehen_ueber_4khz": 2.3,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/drop/drop-unterwegs-c.ogg",
+        "m4a": "stuecke/elektro-dunkel/drop/drop-unterwegs-c.m4a"
+      },
+      "original": "original/drop-unterwegs-c.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "15ff51e9-c6de-4bd2-816d-15b603c931fa",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs C: schwerer, groovender Dubstep mit kurzen Bass-Stößen, tiefer Sub, Atmosphäre zwischen den Drops; f-Moll, 140 BPM",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Echte Spitze nach dem Kodieren −0,8 dBTP (Ziel ≤ −1,5).",
+      "bytes": {
+        "ogg": 1684193,
+        "m4a": 1980439
+      }
+    },
+    {
+      "kennung": "sprung-aufbruch",
+      "titel": "Abheben",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "aufbruch",
+      "variante": "a",
+      "stimmung": "euphorisch, federnd, voll",
+      "energie": 5,
+      "eignung": [
+        "nach Fortschritt",
+        "Gegner besiegt",
+        "Finale"
+      ],
+      "tempo_bpm": 128.0,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 88.51,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.8,
+      "hoehen_ueber_4khz": 1.84,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-aufbruch.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-aufbruch.m4a"
+      },
+      "original": "original/sprung-aufbruch.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "0177c8c9-cbe0-4d57-8287-7811ee6654a9",
+        "datum": "2026-12-19",
+        "prompt_kern": "Aufbruch: euphorischer Bass-House-Drop, f-Moll nach As-Dur, große Akkorde, federnder Bass; f-Moll, 128 BPM",
+        "credits": 13.08,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 1400491,
+        "m4a": 1458603
+      }
+    },
+    {
+      "kennung": "sprung-erleichterung",
+      "titel": "Auslaufen",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "erleichterung",
+      "variante": "a",
+      "stimmung": "warm, erleichtert",
+      "energie": 2,
+      "eignung": [
+        "Level geschafft"
+      ],
+      "tempo_bpm": 128.0,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 24.05,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -17.0,
+      "lufs_ziel": -17.0,
+      "spitze_dbtp": -6.0,
+      "hoehen_ueber_4khz": 0.31,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-erleichterung.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-erleichterung.m4a"
+      },
+      "original": "original/sprung-erleichterung.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "6391b23a-30b6-4706-b51f-812605327dc9",
+        "datum": "2026-12-19",
+        "prompt_kern": "Erleichterung: Deep House, warme Akkorde, weicher Bass, Kick blendet aus, f-Moll nach As-Dur; f-Moll, 128 BPM",
+        "credits": 3.63,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 338461,
+        "m4a": 392921
+      }
+    },
+    {
+      "kennung": "sprung-gefahr-a",
+      "titel": "Großeinsatz (harter Drop)",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "gefahr",
+      "variante": "a",
+      "stimmung": "hart, treibend, kindgerecht",
+      "energie": 5,
+      "eignung": [
+        "Großeinsatz",
+        "starker Gegner"
+      ],
+      "tempo_bpm": 128.5,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 57.89,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 57.89,
+        "takte": 31,
+        "blende_s": 1.867
+      },
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.9,
+      "hoehen_ueber_4khz": 2.05,
+      "naht": {
+        "naht_abtastsprung": 0.0011,
+        "abtast_typisch": 0.2371,
+        "naht_pegel_db": 0.9,
+        "naht_klang": 6.52,
+        "takt_pegel_median": 0.7,
+        "takt_pegel_max": 15.4,
+        "takt_klang_median": 5.81,
+        "takt_klang_max": 10.45
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-gefahr-a.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-gefahr-a.m4a"
+      },
+      "original": "original/sprung-gefahr-a.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "75005f61-918e-4aea-8ec9-ca6d94fe060c",
+        "datum": "2026-12-19",
+        "prompt_kern": "Gefahr A: harter Bass-House-Drop mit knurrendem Bass, hohe Energie; Schleife; f-Moll, 128 BPM",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 853493,
+        "m4a": 980374
+      }
+    },
+    {
+      "kennung": "sprung-gefahr-b",
+      "titel": "Großeinsatz (Halftime-Wechsel)",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "gefahr",
+      "variante": "b",
+      "stimmung": "wuchtig, wechselnd, kindgerecht",
+      "energie": 5,
+      "eignung": [
+        "Großeinsatz",
+        "starker Gegner"
+      ],
+      "tempo_bpm": 128.2,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 58.05,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 58.05,
+        "takte": 31,
+        "blende_s": 1.873
+      },
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.6,
+      "hoehen_ueber_4khz": 2.39,
+      "naht": {
+        "naht_abtastsprung": 0.0328,
+        "abtast_typisch": 0.2109,
+        "naht_pegel_db": 0.6,
+        "naht_klang": 5.42,
+        "takt_pegel_median": 2.4,
+        "takt_pegel_max": 6.9,
+        "takt_klang_median": 6.2,
+        "takt_klang_max": 6.65
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-gefahr-b.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-gefahr-b.m4a"
+      },
+      "original": "original/sprung-gefahr-b.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "2efd85cc-8f19-4024-b333-293a349e2a94",
+        "datum": "2026-12-19",
+        "prompt_kern": "Gefahr B: Bass House trifft Dubstep, Wechsel zwischen geradem Kick und Halftime, Wobble; Schleife; f-Moll, 128 BPM",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 949931,
+        "m4a": 968813
+      }
+    },
+    {
+      "kennung": "sprung-ruhe",
+      "titel": "Lässig",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "ruhe",
+      "variante": "a",
+      "stimmung": "gelassen, federnd, warm",
+      "energie": 2,
+      "eignung": [
+        "Menü",
+        "Lager",
+        "Shop"
+      ],
+      "tempo_bpm": 128.0,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "G#",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 56.25,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 56.25,
+        "takte": 30,
+        "blende_s": 1.875
+      },
+      "lufs": -20.0,
+      "lufs_ziel": -20.0,
+      "spitze_dbtp": -6.3,
+      "hoehen_ueber_4khz": 1.32,
+      "naht": {
+        "naht_abtastsprung": 0.0028,
+        "abtast_typisch": 0.1211,
+        "naht_pegel_db": 12.9,
+        "naht_klang": 10.86,
+        "takt_pegel_median": 9.8,
+        "takt_pegel_max": 14.9,
+        "takt_klang_median": 10.76,
+        "takt_klang_max": 11.31
+      },
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-ruhe.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-ruhe.m4a"
+      },
+      "original": "original/sprung-ruhe.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "026c314e-03c2-47c1-93bd-58f67e29eff9",
+        "datum": "2026-12-19",
+        "prompt_kern": "Menü/Ruhe: lässiger Deep-Tech-House-Groove, weicher Kick, gedämpfte Hats, warmer federnder Bass; Schleife; f-Moll, 128 BPM (Nachbestellung: streng f-Moll, Grundton F)",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Zweite Bestellung (erste in falscher Tonart, verworfen; Original als sprung-ruhe-verworfen.mp3). Gemessen f-Moll mit Grundton As (Paralleltonart).",
+      "bytes": {
+        "ogg": 862164,
+        "m4a": 936121
+      }
+    },
+    {
+      "kennung": "sprung-schluss-nicht",
+      "titel": "Nicht geschafft",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "schluss",
+      "variante": "nicht",
+      "stimmung": "sanft, ermutigend",
+      "energie": 2,
+      "eignung": [
+        "nicht geschafft",
+        "neuer Versuch"
+      ],
+      "tempo_bpm": 129.2,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 8.44,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.9,
+      "hoehen_ueber_4khz": 1.45,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-schluss-nicht.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-schluss-nicht.m4a"
+      },
+      "original": "original/sprung-schluss-nicht.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "11c78d19-10ff-447a-8240-d171c8dd6c5e",
+        "datum": "2026-12-19",
+        "prompt_kern": "Schluss nicht: kurzer, tröstlicher House-Akzent, fallende Bassfigur, weicher Akkord in f-Moll; f-Moll, 128 BPM",
         "credits": 1.31,
         "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
       },
       "hinweis": null,
       "bytes": {
-        "ogg": 127385,
-        "m4a": 133934
+        "ogg": 130780,
+        "m4a": 137515
+      }
+    },
+    {
+      "kennung": "sprung-schluss-ziel",
+      "titel": "Geschafft",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "schluss",
+      "variante": "ziel",
+      "stimmung": "stolz, kurz, federnd",
+      "energie": 3,
+      "eignung": [
+        "Level geschafft"
+      ],
+      "tempo_bpm": 128.2,
+      "tempo_soll": 128,
+      "tonart": "F#-moll",
+      "grundton": "F#",
+      "tonart_soll": "As-Dur",
+      "dauer_s": 8.58,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.0,
+      "hoehen_ueber_4khz": 0.97,
+      "naht": null,
+      "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-schluss-ziel.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-schluss-ziel.m4a"
+      },
+      "original": "original/sprung-schluss-ziel.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "da5e70aa-a73d-496d-b9eb-5f2cc043647e",
+        "datum": "2026-12-19",
+        "prompt_kern": "Schluss Ziel: kurzer Sieges-Akzent im House-Stil, Akkord-Stöße nach As-Dur; f-Moll, 128 BPM",
+        "credits": 1.31,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Geliefert mit Grundton G (Profil g-Moll, Bass G; Gis gleich stark), um zwei Halbtöne nach unten verschoben; danach gemessen fis-Moll (F und Fis fast gleich stark), Tonart also unsicher. Gemessen, nicht gehört.",
+      "bytes": {
+        "ogg": 130028,
+        "m4a": 139756
+      }
+    },
+    {
+      "kennung": "sprung-spannung",
+      "titel": "Filterfahrt",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "spannung",
+      "variante": "a",
+      "stimmung": "gespannt, minimal, rollend",
+      "energie": 3,
+      "eignung": [
+        "wenige Züge",
+        "Gegner holt aus"
+      ],
+      "tempo_bpm": 128.0,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 56.25,
+      "schleife": true,
+      "schleifenpunkte": {
+        "start_s": 0.0,
+        "ende_s": 56.25,
+        "takte": 30,
+        "blende_s": 1.875
+      },
+      "lufs": -17.9,
+      "lufs_ziel": -18.0,
+      "spitze_dbtp": -4.4,
+      "hoehen_ueber_4khz": 0.03,
+      "naht": {
+        "naht_abtastsprung": 0.0036,
+        "abtast_typisch": 0.0482,
+        "naht_pegel_db": 3.1,
+        "naht_klang": 6.38,
+        "takt_pegel_median": 2.9,
+        "takt_pegel_max": 3.4,
+        "takt_klang_median": 7.36,
+        "takt_klang_max": 8.99
+      },
+      "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-spannung.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-spannung.m4a"
+      },
+      "original": "original/sprung-spannung.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "72a1ec3a-b284-4b81-9631-1008804366f4",
+        "datum": "2026-12-19",
+        "prompt_kern": "Spannung: minimaler, gespannter Tech-House-Loop ohne Melodie, rollender Bass, leise Filterfahrten; Schleife; f-Moll, 128 BPM",
+        "credits": 8.72,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Geliefert mit Grundton G (Profil g-Moll, Bass G; Gis fast gleich stark), um zwei Halbtöne nach unten verschoben. Gemessen, nicht gehört.",
+      "bytes": {
+        "ogg": 750884,
+        "m4a": 940971
+      }
+    },
+    {
+      "kennung": "sprung-unterwegs-a",
+      "titel": "Unterwegs (Gummibass)",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "unterwegs",
+      "variante": "a",
+      "stimmung": "federnd, funkig, selbstbewusst",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 128.3,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.03,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.7,
+      "hoehen_ueber_4khz": 3.72,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-a.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-a.m4a"
+      },
+      "original": "original/sprung-unterwegs-a.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "c1778bb1-daec-4f6a-a884-58d56c9347b0",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs A: federnder Bass House/Tech House, Kick auf allen Vieren, Swing-Hats, gummiartiger gleitender Bass, funkige Akkord-Stöße, gehacktes Synth-Motiv; f-Moll, 128 BPM",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 1869568,
+        "m4a": 1991307
+      }
+    },
+    {
+      "kennung": "sprung-unterwegs-b",
+      "titel": "Unterwegs (Reese-Bass)",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "unterwegs",
+      "variante": "b",
+      "stimmung": "dunkel, knurrend, groovend",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 128.6,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.03,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.0,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.5,
+      "hoehen_ueber_4khz": 3.07,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-b.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-b.m4a"
+      },
+      "original": "original/sprung-unterwegs-b.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "35af763f-d823-42ad-b410-971de5cf1edd",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs B: dunkler Bass House mit knurrendem Reese-Bass und kurzen Wobbles, Swing-Groove; f-Moll, 128 BPM",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": null,
+      "bytes": {
+        "ogg": 1725562,
+        "m4a": 1999728
+      }
+    },
+    {
+      "kennung": "sprung-unterwegs-c",
+      "titel": "Unterwegs (Orgel)",
+      "stil": "elektro-dunkel",
+      "satz": "sprung",
+      "phase": "unterwegs",
+      "variante": "c",
+      "stimmung": "funkig, perkussiv, hüpfend",
+      "energie": 4,
+      "eignung": [
+        "normales Level",
+        "Verbinde-3",
+        "Rätseln mit Antrieb"
+      ],
+      "tempo_bpm": 128.0,
+      "tempo_soll": 128,
+      "tonart": "F-moll",
+      "grundton": "F",
+      "tonart_soll": "F-Moll",
+      "dauer_s": 120.03,
+      "schleife": false,
+      "schleifenpunkte": null,
+      "lufs": -16.1,
+      "lufs_ziel": -16.0,
+      "spitze_dbtp": -2.6,
+      "hoehen_ueber_4khz": 2.08,
+      "naht": null,
+      "bearbeitung": null,
+      "dateien": {
+        "ogg": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-c.ogg",
+        "m4a": "stuecke/elektro-dunkel/sprung/sprung-unterwegs-c.m4a"
+      },
+      "original": "original/sprung-unterwegs-c.mp3",
+      "herkunft": {
+        "modell": "elevenlabs_music_v2_5",
+        "job": "64a5617e-feb0-4ca3-ab7e-3e6a8dbf01c0",
+        "datum": "2026-12-19",
+        "prompt_kern": "Unterwegs C: funkiger Tech House mit Orgel-Stößen, perkussivem Groove und hüpfendem Bass; f-Moll, 128 BPM (Nachbestellung: streng f-Moll, Grundton F)",
+        "credits": 17.44,
+        "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+      },
+      "hinweis": "Zweite Bestellung (erste in falscher Tonart, verworfen; Original als sprung-unterwegs-c-verworfen.mp3). Profil f-Moll, Grundton F; harmonischer Anteil sehr gleichmäßig (C-Dur knapp vorn), Tonart etwas unsicher.",
+      "bytes": {
+        "ogg": 1806156,
+        "m4a": 1984334
       }
     }
   ]
