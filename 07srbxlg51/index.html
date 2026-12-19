@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#15171B" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE</title>
-    <script type="module" crossorigin src="./assets/index-B8njDAMS.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-TMJy8NO4.css">
+    <script type="module" crossorigin src="./assets/index-DkXUzhSV.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Rw-OLe34.css">
   </head>
   <body>
     <!-- Schritt 1d, Oberfläche 2b (Stil VETO-FRIENDS): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t),
@@ -27,6 +27,11 @@
       <symbol id="i-rechts" viewBox="0 0 64 64"><path d="M24 8 48 32 24 56l-7-7 17-17-17-17z"/></symbol>
       <symbol id="i-tier" viewBox="0 0 64 64"><path d="M14 10 8 30c0 12 8 24 24 24s24-12 24-24l-6-20-12 10h-12zm9 22a4 4 0 1 1 0 .1zm18 0a4 4 0 1 1 0 .1zM27 42h10l-5 5z"/></symbol>
       <symbol id="i-taste" viewBox="0 0 64 64"><path d="M10 16h44a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6zm4 8v6h6v-6zm10 0v6h6v-6zm10 0v6h6v-6zm10 0v6h6v-6zM18 36v6h28v-6z"/></symbol>
+      <!-- 3c: Sprungkraft (Feder mit Pfeil), Doppelt (Pfote mit zwei Strichen), Haken, Liste der Aufgaben -->
+      <symbol id="i-sprungkraft" viewBox="0 0 64 64"><path d="M32 4 50 24H39v14H25V24H14z"/><path d="M14 44h36v5H14zm4 8h28v5H18z" opacity=".85"/></symbol>
+      <symbol id="i-doppelt" viewBox="0 0 64 64"><ellipse cx="24" cy="42" rx="11" ry="9"/><ellipse cx="10" cy="30" rx="4.5" ry="6" transform="rotate(-20 10 30)"/><ellipse cx="18" cy="20" rx="4.5" ry="6.5" transform="rotate(-6 18 20)"/><ellipse cx="30" cy="20" rx="4.5" ry="6.5" transform="rotate(6 30 20)"/><ellipse cx="38" cy="30" rx="4.5" ry="6" transform="rotate(20 38 30)"/><path d="m44 36 4-4 5 5 5-5 4 4-5 5 5 5-4 4-5-5-5 5-4-4 5-5z"/></symbol>
+      <symbol id="i-haken" viewBox="0 0 64 64"><path d="M25 52 6 33l7-7 12 12 26-26 7 7z"/></symbol>
+      <symbol id="i-liste" viewBox="0 0 64 64"><path d="M8 10h10v10H8zm16 2h32v6H24zM8 27h10v10H8zm16 2h32v6H24zM8 44h10v10H8zm16 2h32v6H24z"/></symbol>
       <symbol id="i-hand" viewBox="0 0 64 64"><path d="M26 6a5 5 0 0 1 5 5v20l2-1V19a5 5 0 0 1 10 0v13l2-1v-6a5 5 0 0 1 10 0v15c0 12-8 20-20 20-8 0-12-3-17-10L9 39a5 5 0 0 1 8-6l4 5V11a5 5 0 0 1 5-5z"/></symbol>
     </svg>
     <canvas id="buehne" aria-label="Ein Tier rennt über eine Straße am Stadtrand"></canvas>
@@ -39,16 +44,29 @@
         <div class="pille kraft" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
           <span class="pille-zeichen"><img data-z="kraft" alt="" /></span><span class="kraft-leiste" id="a-kraft-leiste"></span>
         </div>
+        <!-- 3c: Bestweite als Marke in der Anzeige -->
+        <span class="pille zahl bestmarke versteckt" id="a-bestmarke"><svg class="bestmarke-zeichen" aria-hidden="true"><use href="#i-pokal" /></svg><span id="a-bestmarke-text"></span></span>
+        <span class="fps versteckt" id="a-fps"></span>
+      </div>
+      <!-- 3c: Punktestand oben (groß), darunter Meter und PawPoints (klein), Faktor als Marke -->
+      <div class="punkte-block" id="a-punkte-block">
+        <div class="punkte-zeile">
+          <span class="faktor-marke" id="a-faktor" role="status" data-t-aria="faktorName">×1</span>
+          <span class="punkte-zahl" id="a-punkte" role="status" data-t-aria="punkte">0</span>
+        </div>
         <div class="zahlen-reihe">
           <span class="pille zahl"><span id="a-meter">0 m</span></span>
           <span class="pille zahl futter-zahl" role="group" data-t-aria="futter"><span class="pille-zeichen orange"><img data-z="pawpoint" alt="" /></span><span id="a-futter">0</span></span>
         </div>
-        <span class="fps versteckt" id="a-fps"></span>
       </div>
+      <div class="band versteckt" id="a-band" aria-live="polite"><svg class="band-zeichen versteckt" id="a-band-zeichen" aria-hidden="true"><use href="#i-haken" /></svg><span class="band-text"><span class="band-titel" id="a-band-titel"></span><span class="band-zeile" id="a-band-zeile"></span></span></div>
       <button type="button" id="k-pause" data-klang="tafel_auf" class="rund-knopf oben-rechts" data-t-aria="pause"><img class="zeichen-knopf" data-z="pause" alt="" /></button>
       <div class="wirkungen" id="a-wirkungen">
         <div class="wirkung versteckt" id="a-witterung"><img data-z="witterung" alt="" /></div>
         <div class="wirkung versteckt" id="a-spurt"><img data-z="spurt" alt="" /></div>
+        <!-- 3c: Sprungkraft und Doppelt (Zeichen aus dem Zeichensatz oben, keine neuen Bilder) -->
+        <div class="wirkung wirkung-zeichen versteckt" id="a-sprungkraft"><svg aria-hidden="true"><use href="#i-sprungkraft" /></svg></div>
+        <div class="wirkung wirkung-zeichen wirkung-orange versteckt" id="a-doppelt"><svg aria-hidden="true"><use href="#i-doppelt" /></svg></div>
       </div>
       <div class="napf-blitz versteckt" id="a-napf"><img data-z="napf" alt="" /></div>
       <button type="button" id="k-mut" class="mut versteckt" data-t-aria="mut"><img data-z="mut" alt="" /><span data-t="mut"></span></button>
@@ -77,6 +95,7 @@
         <div class="medaillen">
           <button type="button" id="k-titel-tierwahl" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-tier" /></svg></span><span class="medaille-name" data-t="tierWaehlen"></span></button>
           <button type="button" id="k-titel-bestweiten" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-pokal" /></svg></span><span class="medaille-name" data-t="bestweiten"></span></button>
+          <button type="button" id="k-titel-aufgaben" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-liste" /></svg></span><span class="medaille-name" data-t="aufgaben"></span></button><!-- 3c -->
           <button type="button" id="k-titel-anleitung" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-frage" /></svg></span><span class="medaille-name" data-t="anleitung"></span></button>
           <button type="button" id="k-titel-einstellungen" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><img data-z="einstellungen" alt="" /></span><span class="medaille-name" data-t="einstellungen"></span></button>
         </div>
@@ -127,6 +146,20 @@
       </div>
     </section>
 
+    <!-- 3c: Aufgaben -->
+    <section id="aufgaben" class="ansicht seite versteckt">
+      <header class="seiten-kopf">
+        <button type="button" id="k-aufgaben-zurueck" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
+        <h2 class="schild" data-t="aufgaben"></h2>
+      </header>
+      <div class="rollen">
+        <div class="seiten-inhalt">
+          <div class="platte aufgaben-liste" id="au-liste"></div>
+          <p class="nebentext aufgaben-satz" id="au-satz"></p>
+        </div>
+      </div>
+    </section>
+
     <!-- So wird gespielt -->
     <section id="anleitung" class="ansicht seite versteckt">
       <header class="seiten-kopf">
@@ -163,6 +196,10 @@
               <p class="anl-zeile"><img data-z="mut" alt="" /><span data-t="anl_mut"></span></p>
               <p class="anl-zeile"><img data-z="kescher" alt="" /><span data-t="anl_vorsprung"></span></p>
               <p class="anl-zeile"><img data-z="haus" alt="" /><span data-t="anl_versteck"></span></p>
+              <!-- 3c -->
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-pokal" /></svg><span data-t="anl_punkte"></span></p>
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-sprungkraft" /></svg><span data-t="anl_fundstuecke"></span></p>
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-liste" /></svg><span data-t="anl_aufgaben"></span></p>
             </div>
           </section>
         </div>
@@ -173,6 +210,11 @@
     <section id="pause" class="ansicht mitte versteckt">
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" data-t="pause"></h2>
+        <!-- 3c: offene Aufgaben -->
+        <div class="pause-aufgaben">
+          <h3 class="pause-aufgaben-titel" data-t="aufgabenOffen"></h3>
+          <div class="aufgaben-liste" id="p-aufgaben"></div>
+        </div>
         <div class="knopf-spalte">
           <button type="button" id="k-weiter" data-fokus data-klang="zurueck" class="knopf knopf-haupt" data-t="weiter"></button>
           <button type="button" id="k-pause-einstellungen" data-klang="tafel_auf" class="knopf knopf-zweit" data-t="einstellungen"></button>
@@ -272,15 +314,28 @@
     <section id="ergebnis" class="ansicht mitte versteckt">
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="e-titel"></h2>
-        <p class="plakette-gold versteckt" id="e-neu" data-t="neueBestweite"></p>
-        <dl class="werte">
-          <div class="platte platte-zeile"><dt data-t="strecke"></dt><dd id="e-strecke"></dd></div>
-          <div class="platte platte-zeile"><dt data-t="futter"></dt><dd class="wert-pawpoints"><img data-z="pawpoint" alt="" /><span id="e-futter"></span></dd></div>
-          <div class="platte platte-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
-        </dl>
+        <!-- 3c: Punkte groß mit „Neuer Bestwert“; Werte in zwei Spalten; Aufgaben mit Haken -->
+        <div class="e-links">
+          <div class="platte e-punkte-platte">
+            <span class="e-punkte-name" data-t="punkte"></span>
+            <strong class="e-punkte" id="e-punkte">0</strong>
+            <p class="plakette-gold e-plakette versteckt" id="e-neu-punkte" data-t="neuerBestwert"></p>
+          </div>
+          <p class="plakette-gold versteckt" id="e-neu" data-t="neueBestweite"></p>
+          <dl class="werte">
+            <div class="platte platte-zeile"><dt data-t="strecke"></dt><dd id="e-strecke"></dd></div>
+            <div class="platte platte-zeile"><dt data-t="futter"></dt><dd class="wert-pawpoints"><img data-z="pawpoint" alt="" /><span id="e-futter"></span></dd></div>
+            <div class="platte platte-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
+            <div class="platte platte-zeile"><dt data-t="faktorHoechst"></dt><dd id="e-faktor"></dd></div>
+            <div class="platte platte-zeile"><dt data-t="stufe"></dt><dd id="e-stufe"></dd></div>
+          </dl>
+        </div>
+        <div class="e-rechts">
+          <div class="platte aufgaben-liste e-aufgaben" id="e-aufgaben"></div>
         <div class="knopf-spalte">
           <button type="button" id="k-neuer-lauf" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="neuerLauf"></button>
           <button type="button" id="k-zum-titel" data-klang="zurueck" class="knopf knopf-zweit" data-t="zumTitel"></button>
+        </div>
         </div>
       </div>
     </section>

@@ -1,407 +1,625 @@
 {
  "hinweis": "Auszug aus der VETO-Musikbibliothek C:\\Dev\\GAME-MUSIC (werkzeuge/uebernehmen.py) – nicht von Hand bearbeiten, neu übernehmen. Felder: LIESMICH.md der Bibliothek.",
- "bibliothek_stand": "12e7b0a",
+ "bibliothek_stand": "f37d142",
  "stuecke": [
   {
-   "kennung": "puls-erleichterung",
-   "titel": "Ausrollen",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
+   "kennung": "snagov-aufbruch",
+   "titel": "Neue Stufe",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "aufbruch",
+   "variante": "a",
+   "stimmung": "zuversichtlich, voll",
+   "energie": 5,
+   "eignung": [
+    "Stufenwechsel",
+    "nach Fortschritt"
+   ],
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "D-moll",
+   "grundton": "D",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 73.29,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.0,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -1.9,
+   "hoehen_ueber_4khz": 5.11,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-duester/snagov/snagov-aufbruch.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-aufbruch.m4a"
+   },
+   "original": "original/snagov-aufbruch.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "f2c06825-650e-4e9a-a449-f3c32bf7c60b",
+    "datum": "2026-12-19",
+    "prompt_kern": "Aufbruch: Motiv nach Dur gewendet, zuversichtlich, voll (d-Moll, 138 BPM)",
+    "credits": 10.9,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1191903,
+    "m4a": 1187134
+   },
+   "name_im_spiel": "musik-snagov-aufbruch",
+   "dateien_im_spiel": {
+    "ogg": "musik-snagov-aufbruch.ogg",
+    "m4a": "musik-snagov-aufbruch.m4a"
+   }
+  },
+  {
+   "kennung": "snagov-erleichterung",
+   "titel": "Abgehängt",
+   "stil": "arcade-duester",
+   "satz": "snagov",
    "phase": "erleichterung",
    "variante": "a",
-   "stimmung": "warm, erleichtert",
+   "stimmung": "warm, auflösend",
    "energie": 2,
    "eignung": [
-    "Level geschafft"
+    "entkommen",
+    "Gefahr vorbei"
    ],
-   "tempo_bpm": 126.0,
-   "tempo_soll": 126,
-   "tonart": "D#-dur",
-   "grundton": "G",
-   "tonart_soll": "F-Moll",
-   "dauer_s": 24.52,
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "G-dur",
+   "grundton": "C",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 23.53,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -17.0,
    "lufs_ziel": -17.0,
-   "spitze_dbtp": -6.4,
-   "hoehen_ueber_4khz": 0.19,
+   "spitze_dbtp": -3.9,
+   "hoehen_ueber_4khz": 0.77,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-erleichterung.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-erleichterung.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-erleichterung.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-erleichterung.m4a"
    },
-   "original": "original/puls-erleichterung.mp3",
+   "original": "original/snagov-erleichterung.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "e1dae7da-39f3-4701-b94a-766250f55f06",
-    "datum": "2026-12-15",
-    "prompt_kern": "Erleichterung: Deep House, warme Flächenakkorde, weicher Subbass, sanfte gefilterte Pluck-Melodie, Kick blendet aus; f-Moll nach As-Dur, 126 BPM",
+    "job": "8e4ba1bb-215f-4037-ab46-1c759e25cdce",
+    "datum": "2026-12-19",
+    "prompt_kern": "Erleichterung: warm, auflösend (d-Moll, 138 BPM)",
     "credits": 3.63,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 352747,
-    "m4a": 404104
+    "ogg": 401258,
+    "m4a": 382653
    },
-   "name_im_spiel": "musik-puls-erleichterung",
+   "name_im_spiel": "musik-snagov-erleichterung",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-erleichterung.ogg",
-    "m4a": "musik-puls-erleichterung.m4a"
+    "ogg": "musik-snagov-erleichterung.ogg",
+    "m4a": "musik-snagov-erleichterung.m4a"
    }
   },
   {
-   "kennung": "puls-gefahr",
-   "titel": "Großeinsatz",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
+   "kennung": "snagov-gefahr",
+   "titel": "Verfolgung",
+   "stil": "arcade-duester",
+   "satz": "snagov",
    "phase": "gefahr",
    "variante": "a",
-   "stimmung": "wuchtig, entschlossen, kindgerecht",
+   "stimmung": "treibend, dringlich, kindgerecht",
    "energie": 5,
    "eignung": [
-    "Großeinsatz",
-    "starker Gegner",
-    "Zeitdruck"
+    "Tierfänger dicht dran",
+    "Verfolgung"
    ],
-   "tempo_bpm": 84.0,
-   "tempo_soll": 126,
-   "tonart": "E-moll",
-   "grundton": "F",
-   "tonart_soll": "F-Moll",
-   "dauer_s": 57.15,
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "G-dur",
+   "grundton": "D",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 55.65,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 57.15,
-    "takte": 20,
-    "blende_s": 2.5
+    "ende_s": 55.65,
+    "takte": 32,
+    "blende_s": 1.739
    },
-   "lufs": -16.0,
+   "lufs": -16.1,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -3.7,
-   "hoehen_ueber_4khz": 1.57,
+   "spitze_dbtp": -4.7,
+   "hoehen_ueber_4khz": 2.8,
    "naht": {
-    "naht_abtastsprung": 0.0072,
-    "abtast_typisch": 0.1954,
-    "naht_pegel_db": 5.1,
-    "naht_klang": 7.2,
-    "takt_pegel_median": 3.5,
-    "takt_pegel_max": 5.1,
-    "takt_klang_median": 7.21,
-    "takt_klang_max": 9.13
+    "naht_abtastsprung": 0.0209,
+    "abtast_typisch": 0.1434,
+    "naht_pegel_db": 3.9,
+    "naht_klang": 7.8,
+    "takt_pegel_median": 2.9,
+    "takt_pegel_max": 7.2,
+    "takt_klang_median": 5.77,
+    "takt_klang_max": 9.84
    },
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-gefahr.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-gefahr.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-gefahr.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-gefahr.m4a"
    },
-   "original": "original/puls-gefahr.mp3",
+   "original": "original/snagov-gefahr.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "62080977-2ebe-4d68-bc9c-a3f83c45236f",
-    "datum": "2026-12-15",
-    "prompt_kern": "Gefahr/Großeinsatz: schwerer, freundlicher Dubstep-Drop im Halftime über 126er Puls; große Kick und Snare, knurrender Wobble-Bass, dicker Sub; kein Horror; f-Moll, Schleife",
+    "job": "2e882332-4cb5-4234-ac03-f3da472d980d",
+    "datum": "2026-12-19",
+    "prompt_kern": "Gefahr: dringlich, Sechzehntel-Trommeln, Motiv hoch und abgehackt, Schleife (d-Moll, 138 BPM)",
     "credits": 8.72,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
-   "hinweis": null,
+   "hinweis": "Schleife auf 32 Takte gesetzt (die Suche fand 33, die Naht war dann lauter als jede Taktgrenze).",
    "bytes": {
-    "ogg": 906148,
-    "m4a": 970856
+    "ogg": 880544,
+    "m4a": 901753
    },
-   "name_im_spiel": "musik-puls-gefahr",
+   "name_im_spiel": "musik-snagov-gefahr",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-gefahr.ogg",
-    "m4a": "musik-puls-gefahr.m4a"
+    "ogg": "musik-snagov-gefahr.ogg",
+    "m4a": "musik-snagov-gefahr.m4a"
    }
   },
   {
-   "kennung": "puls-ruhe",
-   "titel": "Leerlauf",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
+   "kennung": "snagov-ruhe",
+   "titel": "Unterschlupf",
+   "stil": "arcade-duester",
+   "satz": "snagov",
    "phase": "ruhe",
    "variante": "a",
-   "stimmung": "kühl, gelassen, dunkel",
-   "energie": 2,
+   "stimmung": "still, wachsam, nächtlich",
+   "energie": 1,
    "eignung": [
-    "Menü",
-    "Startbild",
-    "Lager",
-    "Shop"
+    "Ergebnis",
+    "Pause",
+    "Versteck"
    ],
-   "tempo_bpm": 126.0,
-   "tempo_soll": 126,
-   "tonart": "F-moll",
-   "grundton": "F",
-   "tonart_soll": "F-Moll",
-   "dauer_s": 55.24,
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "G-moll",
+   "grundton": "G",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 57.39,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 55.24,
-    "takte": 29,
-    "blende_s": 1.905
+    "ende_s": 57.39,
+    "takte": 33,
+    "blende_s": 1.739
    },
    "lufs": -20.0,
    "lufs_ziel": -20.0,
-   "spitze_dbtp": -8.2,
-   "hoehen_ueber_4khz": 1.2,
+   "spitze_dbtp": -9.0,
+   "hoehen_ueber_4khz": 0.0,
    "naht": {
-    "naht_abtastsprung": 0.0119,
-    "abtast_typisch": 0.1176,
-    "naht_pegel_db": 3.3,
-    "naht_klang": 9.12,
-    "takt_pegel_median": 4.4,
-    "takt_pegel_max": 10.8,
-    "takt_klang_median": 9.66,
-    "takt_klang_max": 11.47
+    "naht_abtastsprung": 0.0075,
+    "abtast_typisch": 0.0196,
+    "naht_pegel_db": 2.8,
+    "naht_klang": 24.54,
+    "takt_pegel_median": 3.0,
+    "takt_pegel_max": 4.2,
+    "takt_klang_median": 25.78,
+    "takt_klang_max": 28.87
    },
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-ruhe.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-ruhe.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-ruhe.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-ruhe.m4a"
    },
-   "original": "original/puls-ruhe.mp3",
+   "original": "original/snagov-ruhe.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "dfed85ac-1aa6-4869-8767-5523016bd0e9",
-    "datum": "2026-12-15",
-    "prompt_kern": "Ruhe für Menüs: dunkler Deep House, zurückgenommen; runder Subbass, gefilterte Moll-Akkorde, dunkle Fläche, gedämpfte Kick, weiche Hi-Hats; f-Moll, 126 BPM, Schleife",
+    "job": "c58421d7-a349-4193-8fb4-565b84f45afb",
+    "datum": "2026-12-19",
+    "prompt_kern": "Ruhe: still, sparsam, wachsam, Schleife (d-Moll, 138 BPM)",
     "credits": 8.72,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 867269,
-    "m4a": 920034
+    "ogg": 808796,
+    "m4a": 931331
    },
-   "name_im_spiel": "musik-puls-ruhe",
+   "name_im_spiel": "musik-snagov-ruhe",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-ruhe.ogg",
-    "m4a": "musik-puls-ruhe.m4a"
+    "ogg": "musik-snagov-ruhe.ogg",
+    "m4a": "musik-snagov-ruhe.m4a"
    }
   },
   {
-   "kennung": "puls-schluss-ziel",
-   "titel": "Geschafft",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
+   "kennung": "snagov-schluss-nicht",
+   "titel": "Lauf beendet",
+   "stil": "arcade-duester",
+   "satz": "snagov",
    "phase": "schluss",
-   "variante": "ziel",
-   "stimmung": "stolz, kurz, warm",
-   "energie": 3,
+   "variante": "nicht",
+   "stimmung": "sanft, tröstlich",
+   "energie": 2,
    "eignung": [
-    "Level geschafft"
+    "nicht geschafft",
+    "neuer Versuch"
    ],
-   "tempo_bpm": 126.1,
-   "tempo_soll": 126,
-   "tonart": "D#-dur",
-   "grundton": "D#",
-   "tonart_soll": "As-Dur",
-   "dauer_s": 8.11,
+   "tempo_bpm": 137.5,
+   "tempo_soll": 138,
+   "tonart": "D-moll",
+   "grundton": "D",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 8.38,
    "schleife": false,
    "schleifenpunkte": null,
-   "lufs": -16.0,
+   "lufs": -16.1,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -4.5,
-   "hoehen_ueber_4khz": 3.17,
+   "spitze_dbtp": -3.5,
+   "hoehen_ueber_4khz": 0.03,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-schluss-ziel.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-schluss-nicht.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-schluss-nicht.m4a"
    },
-   "original": "original/puls-schluss-ziel.mp3",
+   "original": "original/snagov-schluss-nicht.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "e5746cda-4105-4461-96e9-462ec3a39e0c",
-    "datum": "2026-12-15",
-    "prompt_kern": "Schlussakzent geschafft: steigende Synth-Stab-Figur mit tiefem Bass-Schlag, löst hell in As-Dur auf; kurz, stolz, keine Fanfare",
+    "job": "3b0d0970-2a3f-4134-b866-4a6168b4e4a7",
+    "datum": "2026-12-19",
+    "prompt_kern": "Schluss nicht geschafft: kurz, weich, Moll (d-Moll, 138 BPM)",
     "credits": 1.31,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 127385,
-    "m4a": 133934
+    "ogg": 119333,
+    "m4a": 137818
    },
-   "name_im_spiel": "musik-puls-schluss-ziel",
+   "name_im_spiel": "musik-snagov-schluss-nicht",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-schluss-ziel.ogg",
-    "m4a": "musik-puls-schluss-ziel.m4a"
+    "ogg": "musik-snagov-schluss-nicht.ogg",
+    "m4a": "musik-snagov-schluss-nicht.m4a"
    }
   },
   {
-   "kennung": "puls-spannung",
-   "titel": "Wenige Züge",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
-   "phase": "spannung",
-   "variante": "a",
-   "stimmung": "drängend, konzentriert, ohne Melodie",
+   "kennung": "snagov-schluss-ziel",
+   "titel": "In Sicherheit",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "schluss",
+   "variante": "ziel",
+   "stimmung": "stolz, kurz, hell",
    "energie": 3,
    "eignung": [
-    "wenige Züge",
-    "Gegner holt aus"
+    "Ziel erreicht"
    ],
-   "tempo_bpm": 126.0,
-   "tempo_soll": 126,
-   "tonart": "E-moll",
+   "tempo_bpm": 138.2,
+   "tempo_soll": 138,
+   "tonart": "D-dur",
+   "grundton": "D",
+   "tonart_soll": "D-Dur",
+   "dauer_s": 8.29,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.1,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.5,
+   "hoehen_ueber_4khz": 2.38,
+   "naht": null,
+   "bearbeitung": "Tonhöhe +2 Halbtöne (rubberband, Formanten erhalten)",
+   "dateien": {
+    "ogg": "stuecke/arcade-duester/snagov/snagov-schluss-ziel.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-schluss-ziel.m4a"
+   },
+   "original": "original/snagov-schluss-ziel.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "f619cd33-da11-44bd-a2a5-cc787ef4e5e3",
+    "datum": "2026-12-19",
+    "prompt_kern": "Schluss Ziel: kurzer Abschluss in Dur (d-Moll, 138 BPM)",
+    "credits": 1.31,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
+   },
+   "hinweis": "Geliefert in C-Dur (Profil 0,80, Bass C), Ziel D-Dur: um zwei Halbtöne nach oben verschoben, weil das Stück im Spiel direkt aus unterwegs (Grundton D bzw. F-Dur/d-Moll) kommt und C-Dur dort mit H statt B quer steht. Gemessen, nicht gehört.",
+   "bytes": {
+    "ogg": 151386,
+    "m4a": 135687
+   },
+   "name_im_spiel": "musik-snagov-schluss-ziel",
+   "dateien_im_spiel": {
+    "ogg": "musik-snagov-schluss-ziel.ogg",
+    "m4a": "musik-snagov-schluss-ziel.m4a"
+   }
+  },
+  {
+   "kennung": "snagov-spannung",
+   "titel": "Sie suchen",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "spannung",
+   "variante": "a",
+   "stimmung": "verhalten, unruhig, ohne Melodie",
+   "energie": 3,
+   "eignung": [
+    "Tierfänger hörbar",
+    "jemand sucht"
+   ],
+   "tempo_bpm": 34.4,
+   "tempo_soll": 138,
+   "tonart": "D-moll",
    "grundton": "F",
-   "tonart_soll": "F-Moll",
-   "dauer_s": 53.34,
+   "tonart_soll": "D-Moll",
+   "dauer_s": 55.65,
    "schleife": true,
    "schleifenpunkte": {
     "start_s": 0.0,
-    "ende_s": 53.34,
-    "takte": 28,
-    "blende_s": 1.905
+    "ende_s": 55.65,
+    "takte": 32,
+    "blende_s": 1.739
    },
-   "lufs": -18.0,
+   "lufs": -18.1,
    "lufs_ziel": -18.0,
-   "spitze_dbtp": -6.9,
-   "hoehen_ueber_4khz": 0.01,
+   "spitze_dbtp": -2.0,
+   "hoehen_ueber_4khz": 0.0,
    "naht": {
-    "naht_abtastsprung": 0.0034,
-    "abtast_typisch": 0.0387,
-    "naht_pegel_db": 4.4,
-    "naht_klang": 14.25,
-    "takt_pegel_median": 3.9,
-    "takt_pegel_max": 5.2,
-    "takt_klang_median": 12.98,
-    "takt_klang_max": 15.75
+    "naht_abtastsprung": 0.0014,
+    "abtast_typisch": 0.0284,
+    "naht_pegel_db": -2.9,
+    "naht_klang": 17.31,
+    "takt_pegel_median": 1.1,
+    "takt_pegel_max": 33.1,
+    "takt_klang_median": 10.47,
+    "takt_klang_max": 21.99
    },
-   "bearbeitung": "Tonhöhe -2 Halbtöne (rubberband, Formanten erhalten)",
+   "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-spannung.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-spannung.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-spannung.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-spannung.m4a"
    },
-   "original": "original/puls-spannung.mp3",
+   "original": "original/snagov-spannung.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "77e38460-2fd2-4df9-a087-8a166ebf72c0",
-    "datum": "2026-12-15",
-    "prompt_kern": "Spannung: dunkler Minimal House, zurückgehalten; pulsierender Subbass auf einem Ton, gedämpfte Kick, tickende tiefe Perkussion, steigendes gefiltertes Rauschen; keine Melodie; f-Moll, 126 BPM, Schleife",
+    "job": "822c2248-c45c-4144-b917-a4a55320012d",
+    "datum": "2026-12-19",
+    "prompt_kern": "Spannung: minimal, Herzschlag, ohne Melodie, Schleife (d-Moll, 138 BPM)",
     "credits": 8.72,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
-   "hinweis": "Geliefert in g-Moll (Bass G, dazu D und Es), um zwei Halbtöne nach f-Moll verschoben. Gemessen, nicht gehört.",
+   "hinweis": "Kein klarer Schlag (Messung 34 BPM = ein Viertel): Schleife auf 32 Takte bei 138 BPM gesetzt statt gesucht.",
    "bytes": {
-    "ogg": 567469,
-    "m4a": 873335
+    "ogg": 654120,
+    "m4a": 902387
    },
-   "name_im_spiel": "musik-puls-spannung",
+   "name_im_spiel": "musik-snagov-spannung",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-spannung.ogg",
-    "m4a": "musik-puls-spannung.m4a"
+    "ogg": "musik-snagov-spannung.ogg",
+    "m4a": "musik-snagov-spannung.m4a"
    }
   },
   {
-   "kennung": "puls-unterwegs-a",
-   "titel": "Unterwegs (Bass House)",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
-   "phase": "unterwegs",
-   "variante": "a",
-   "stimmung": "treibend, selbstbewusst, dunkel",
-   "energie": 4,
+   "kennung": "snagov-titel",
+   "titel": "Nachtlauf (Titel)",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "menue",
+   "variante": "titel",
+   "stimmung": "nächtlich, gespannt, einladend",
+   "energie": 3,
    "eignung": [
-    "normales Level",
-    "Verbinde-3",
-    "Rätseln mit Antrieb"
+    "Titel",
+    "Vorspann"
    ],
-   "tempo_bpm": 84.1,
-   "tempo_soll": 126,
-   "tonart": "D#-dur",
-   "grundton": "F",
-   "tonart_soll": "F-Moll",
-   "dauer_s": 120.03,
-   "schleife": false,
-   "schleifenpunkte": null,
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "D-dur",
+   "grundton": "D",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 55.66,
+   "schleife": true,
+   "schleifenpunkte": {
+    "start_s": 0.0,
+    "ende_s": 55.66,
+    "takte": 32,
+    "blende_s": 1.739
+   },
    "lufs": -16.0,
    "lufs_ziel": -16.0,
-   "spitze_dbtp": -1.4,
-   "hoehen_ueber_4khz": 0.49,
-   "naht": null,
+   "spitze_dbtp": -5.1,
+   "hoehen_ueber_4khz": 2.5,
+   "naht": {
+    "naht_abtastsprung": 0.0097,
+    "abtast_typisch": 0.1309,
+    "naht_pegel_db": 2.6,
+    "naht_klang": 5.43,
+    "takt_pegel_median": 3.1,
+    "takt_pegel_max": 5.0,
+    "takt_klang_median": 5.41,
+    "takt_klang_max": 5.91
+   },
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-unterwegs-a.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-unterwegs-a.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-titel.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-titel.m4a"
    },
-   "original": "original/puls-unterwegs-a.mp3",
+   "original": "original/snagov-titel.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "5cdd6a51-e864-4755-b3c8-975937748596",
-    "datum": "2026-12-15",
-    "prompt_kern": "Unterwegs A: dunkler, energetischer Bass House mit Dubstep-Bass; Kick auf allen Vieren, Clap, rollender Subbass mit Wobble, dunkles Pluck-Motiv; f-Moll, 126 BPM",
-    "credits": 17.44,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "job": "98fff71c-334c-464b-92f8-3a61cc118123",
+    "datum": "2026-12-19",
+    "prompt_kern": "Titel: Motiv vorgestellt, einladend, nächtlich (d-Moll, 138 BPM)",
+    "credits": 8.72,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 1851168,
-    "m4a": 1978345
+    "ogg": 860778,
+    "m4a": 902620
    },
-   "name_im_spiel": "musik-puls-unterwegs-a",
+   "name_im_spiel": "musik-snagov-titel",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-unterwegs-a.ogg",
-    "m4a": "musik-puls-unterwegs-a.m4a"
+    "ogg": "musik-snagov-titel.ogg",
+    "m4a": "musik-snagov-titel.m4a"
    }
   },
   {
-   "kennung": "puls-unterwegs-c",
-   "titel": "Unterwegs (Arpeggio und Growl)",
-   "stil": "elektro-dunkel",
-   "satz": "puls",
+   "kennung": "snagov-unterwegs-a",
+   "titel": "Unterwegs (Hauptthema)",
+   "stil": "arcade-duester",
+   "satz": "snagov",
    "phase": "unterwegs",
-   "variante": "c",
-   "stimmung": "treibend, geheimnisvoll, hebt sich",
+   "variante": "a",
+   "stimmung": "treibend, entschlossen, düster",
    "energie": 4,
    "eignung": [
-    "normales Level",
-    "Verbinde-3",
-    "Rätseln mit Antrieb"
+    "Endloslauf",
+    "Flucht",
+    "normales Vorankommen"
    ],
-   "tempo_bpm": 126.0,
-   "tempo_soll": 126,
-   "tonart": "F-moll",
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "G-moll",
    "grundton": "G#",
-   "tonart_soll": "F-Moll",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 120.02,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.1,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -2.4,
+   "hoehen_ueber_4khz": 2.42,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-duester/snagov/snagov-unterwegs-a.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-unterwegs-a.m4a"
+   },
+   "original": "original/snagov-unterwegs-a.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "1b5dd7a3-af97-4930-afaa-f8031610ce33",
+    "datum": "2026-12-19",
+    "prompt_kern": "Unterwegs a: Hauptthema, treibend (d-Moll, 138 BPM)",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1857534,
+    "m4a": 1942448
+   },
+   "name_im_spiel": "musik-snagov-unterwegs-a",
+   "dateien_im_spiel": {
+    "ogg": "musik-snagov-unterwegs-a.ogg",
+    "m4a": "musik-snagov-unterwegs-a.m4a"
+   }
+  },
+  {
+   "kennung": "snagov-unterwegs-b",
+   "titel": "Unterwegs (Gegenmelodie)",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "unterwegs",
+   "variante": "b",
+   "stimmung": "federnd, düster",
+   "energie": 4,
+   "eignung": [
+    "Endloslauf",
+    "Flucht",
+    "normales Vorankommen"
+   ],
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "F-dur",
+   "grundton": "F",
+   "tonart_soll": "D-Moll",
    "dauer_s": 120.03,
    "schleife": false,
    "schleifenpunkte": null,
    "lufs": -16.0,
    "lufs_ziel": -16.0,
    "spitze_dbtp": -3.1,
-   "hoehen_ueber_4khz": 1.07,
+   "hoehen_ueber_4khz": 1.7,
    "naht": null,
    "bearbeitung": null,
    "dateien": {
-    "ogg": "stuecke/elektro-dunkel/puls/puls-unterwegs-c.ogg",
-    "m4a": "stuecke/elektro-dunkel/puls/puls-unterwegs-c.m4a"
+    "ogg": "stuecke/arcade-duester/snagov/snagov-unterwegs-b.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-unterwegs-b.m4a"
    },
-   "original": "original/puls-unterwegs-c.mp3",
+   "original": "original/snagov-unterwegs-b.mp3",
    "herkunft": {
     "modell": "elevenlabs_music_v2_5",
-    "job": "437106a0-1dc0-45bf-82a6-e4157d4faa95",
-    "datum": "2026-12-15",
-    "prompt_kern": "Unterwegs C: dunkler Melodic House, Dubstep-Growl-Bass als Antwort, Arpeggio mit sich öffnendem Filter, weite Moll-Flächen; f-Moll, 126 BPM",
+    "job": "e2c4271f-7787-4c1b-b812-b1cb20912cc3",
+    "datum": "2026-12-19",
+    "prompt_kern": "Unterwegs b: andere Fassung, Gegenmelodie (d-Moll, 138 BPM)",
     "credits": 17.44,
-    "quelle": "Higgsfield, zweites Konto, Projekt VETO-FRIENDS (Ordner d895dc21-74cb-48e7-9eed-ca08b30f8dc4)"
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
    },
    "hinweis": null,
    "bytes": {
-    "ogg": 1833790,
-    "m4a": 1981767
+    "ogg": 1780270,
+    "m4a": 1942960
    },
-   "name_im_spiel": "musik-puls-unterwegs-c",
+   "name_im_spiel": "musik-snagov-unterwegs-b",
    "dateien_im_spiel": {
-    "ogg": "musik-puls-unterwegs-c.ogg",
-    "m4a": "musik-puls-unterwegs-c.m4a"
+    "ogg": "musik-snagov-unterwegs-b.ogg",
+    "m4a": "musik-snagov-unterwegs-b.m4a"
+   }
+  },
+  {
+   "kennung": "snagov-unterwegs-c",
+   "titel": "Unterwegs (drängend)",
+   "stil": "arcade-duester",
+   "satz": "snagov",
+   "phase": "unterwegs",
+   "variante": "c",
+   "stimmung": "drängend, schnell, düster",
+   "energie": 5,
+   "eignung": [
+    "Endloslauf",
+    "Flucht",
+    "hohes Tempo"
+   ],
+   "tempo_bpm": 138.0,
+   "tempo_soll": 138,
+   "tonart": "D-dur",
+   "grundton": "D",
+   "tonart_soll": "D-Moll",
+   "dauer_s": 120.03,
+   "schleife": false,
+   "schleifenpunkte": null,
+   "lufs": -16.1,
+   "lufs_ziel": -16.0,
+   "spitze_dbtp": -3.9,
+   "hoehen_ueber_4khz": 1.32,
+   "naht": null,
+   "bearbeitung": null,
+   "dateien": {
+    "ogg": "stuecke/arcade-duester/snagov/snagov-unterwegs-c.ogg",
+    "m4a": "stuecke/arcade-duester/snagov/snagov-unterwegs-c.m4a"
+   },
+   "original": "original/snagov-unterwegs-c.mp3",
+   "herkunft": {
+    "modell": "elevenlabs_music_v2_5",
+    "job": "720fc0d0-e1e5-4ea1-a180-e9b0736b2da2",
+    "datum": "2026-12-19",
+    "prompt_kern": "Unterwegs c: schneller, drängender (d-Moll, 138 BPM)",
+    "credits": 17.44,
+    "quelle": "Higgsfield, zweites Konto, Projekt VETO-ESCAPE (Ordner dc9ca1e9-855a-4709-8cb1-3fd01b7dfbdf), bestellt von der Planungssitzung (Fable) für VETO-ESCAPE Schritt 3e"
+   },
+   "hinweis": null,
+   "bytes": {
+    "ogg": 1788207,
+    "m4a": 1944112
+   },
+   "name_im_spiel": "musik-snagov-unterwegs-c",
+   "dateien_im_spiel": {
+    "ogg": "musik-snagov-unterwegs-c.ogg",
+    "m4a": "musik-snagov-unterwegs-c.m4a"
    }
   }
  ]
