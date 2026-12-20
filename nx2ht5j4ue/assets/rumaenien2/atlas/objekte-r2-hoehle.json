@@ -1,0 +1,182 @@
+{
+ "frames": {
+  "r2_hoehlenmaul": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 1024,
+    "h": 567
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 567
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 567
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_laublager": {
+   "frame": {
+    "x": 2,
+    "y": 573,
+    "w": 448,
+    "h": 79
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 448,
+    "h": 79
+   },
+   "sourceSize": {
+    "w": 448,
+    "h": 79
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_stalagmiten": {
+   "frame": {
+    "x": 319,
+    "y": 883,
+    "w": 242,
+    "h": 224
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 242,
+    "h": 224
+   },
+   "sourceSize": {
+    "w": 242,
+    "h": 224
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_tropfstein_einzeln": {
+   "frame": {
+    "x": 326,
+    "y": 656,
+    "w": 100,
+    "h": 213
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 100,
+    "h": 213
+   },
+   "sourceSize": {
+    "w": 100,
+    "h": 213
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_tropfsteine_a": {
+   "frame": {
+    "x": 2,
+    "y": 656,
+    "w": 320,
+    "h": 223
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 320,
+    "h": 223
+   },
+   "sourceSize": {
+    "w": 320,
+    "h": 223
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_tropfsteine_b": {
+   "frame": {
+    "x": 2,
+    "y": 958,
+    "w": 230,
+    "h": 117
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 230,
+    "h": 117
+   },
+   "sourceSize": {
+    "w": 230,
+    "h": 117
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_tropfsteine_c": {
+   "frame": {
+    "x": 2,
+    "y": 883,
+    "w": 313,
+    "h": 71
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 313,
+    "h": 71
+   },
+   "sourceSize": {
+    "w": 313,
+    "h": 71
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-hoehle.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1028,
+   "h": 1112
+  },
+  "scale": "1"
+ }
+}

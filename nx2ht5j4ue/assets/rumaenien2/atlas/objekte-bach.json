@@ -1,0 +1,470 @@
+{
+ "frames": {
+  "bach_koerper": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 1920,
+    "h": 257
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1920,
+    "h": 257
+   },
+   "sourceSize": {
+    "w": 1920,
+    "h": 257
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "bach_oberflaeche_1": {
+   "frame": {
+    "x": 2,
+    "y": 495,
+    "w": 1024,
+    "h": 71
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 71
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 75
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.28
+   }
+  },
+  "bach_oberflaeche_2": {
+   "frame": {
+    "x": 2,
+    "y": 419,
+    "w": 1024,
+    "h": 72
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 72
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 75
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.32
+   }
+  },
+  "bach_oberflaeche_3": {
+   "frame": {
+    "x": 2,
+    "y": 263,
+    "w": 1024,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 75
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.373333
+   }
+  },
+  "bach_oberflaeche_4": {
+   "frame": {
+    "x": 2,
+    "y": 341,
+    "w": 1024,
+    "h": 74
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1024,
+    "h": 74
+   },
+   "sourceSize": {
+    "w": 1024,
+    "h": 75
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.346667
+   }
+  },
+  "bach_schaum_krone": {
+   "frame": {
+    "x": 1926,
+    "y": 85,
+    "w": 91,
+    "h": 67
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 91,
+    "h": 67
+   },
+   "sourceSize": {
+    "w": 91,
+    "h": 67
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_schaum_ring": {
+   "frame": {
+    "x": 1905,
+    "y": 367,
+    "w": 141,
+    "h": 34
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 141,
+    "h": 34
+   },
+   "sourceSize": {
+    "w": 142,
+    "h": 34
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_schaum_saum": {
+   "frame": {
+    "x": 1910,
+    "y": 316,
+    "w": 129,
+    "h": 17
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 1,
+    "y": 0,
+    "w": 129,
+    "h": 17
+   },
+   "sourceSize": {
+    "w": 131,
+    "h": 17
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_schaum_spritzer": {
+   "frame": {
+    "x": 1926,
+    "y": 2,
+    "w": 116,
+    "h": 79
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 1,
+    "y": 0,
+    "w": 116,
+    "h": 79
+   },
+   "sourceSize": {
+    "w": 117,
+    "h": 79
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_schaum_wolke": {
+   "frame": {
+    "x": 1744,
+    "y": 316,
+    "w": 162,
+    "h": 47
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 1,
+    "y": 0,
+    "w": 162,
+    "h": 47
+   },
+   "sourceSize": {
+    "w": 164,
+    "h": 47
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_wasserfall_1": {
+   "frame": {
+    "x": 1030,
+    "y": 263,
+    "w": 176,
+    "h": 324
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 324
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 324
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_wasserfall_2": {
+   "frame": {
+    "x": 1210,
+    "y": 263,
+    "w": 176,
+    "h": 324
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 324
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 324
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "bach_wasserfall_3": {
+   "frame": {
+    "x": 1390,
+    "y": 263,
+    "w": 176,
+    "h": 324
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 324
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 324
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "trittstein_r2_a": {
+   "frame": {
+    "x": 1744,
+    "y": 367,
+    "w": 157,
+    "h": 47
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 157,
+    "h": 47
+   },
+   "sourceSize": {
+    "w": 157,
+    "h": 47
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "trittstein_r2_a_kipp1": {
+   "frame": {
+    "x": 1729,
+    "y": 418,
+    "w": 153,
+    "h": 58
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 153,
+    "h": 58
+   },
+   "sourceSize": {
+    "w": 153,
+    "h": 58
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "trittstein_r2_a_kipp2": {
+   "frame": {
+    "x": 1570,
+    "y": 370,
+    "w": 155,
+    "h": 56
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 155,
+    "h": 56
+   },
+   "sourceSize": {
+    "w": 155,
+    "h": 56
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "trittstein_r2_b": {
+   "frame": {
+    "x": 1570,
+    "y": 263,
+    "w": 171,
+    "h": 49
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 49
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 49
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "trittstein_r2_b_nass": {
+   "frame": {
+    "x": 1745,
+    "y": 263,
+    "w": 171,
+    "h": 49
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 171,
+    "h": 49
+   },
+   "sourceSize": {
+    "w": 171,
+    "h": 49
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "trittstein_r2_b_ueberspuelt": {
+   "frame": {
+    "x": 1570,
+    "y": 316,
+    "w": 170,
+    "h": 50
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 170,
+    "h": 50
+   },
+   "sourceSize": {
+    "w": 170,
+    "h": 50
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-bach.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 2048,
+   "h": 592
+  },
+  "scale": "1"
+ }
+}

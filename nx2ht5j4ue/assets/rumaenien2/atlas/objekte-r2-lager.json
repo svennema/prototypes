@@ -1,0 +1,302 @@
+{
+ "frames": {
+  "r2_hackstock": {
+   "frame": {
+    "x": 612,
+    "y": 486,
+    "w": 125,
+    "h": 140
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 125,
+    "h": 140
+   },
+   "sourceSize": {
+    "w": 125,
+    "h": 140
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_kanne": {
+   "frame": {
+    "x": 432,
+    "y": 666,
+    "w": 114,
+    "h": 104
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 114,
+    "h": 104
+   },
+   "sourceSize": {
+    "w": 114,
+    "h": 104
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_polter": {
+   "frame": {
+    "x": 2,
+    "y": 774,
+    "w": 476,
+    "h": 260
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 476,
+    "h": 260
+   },
+   "sourceSize": {
+    "w": 476,
+    "h": 260
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_saegebock": {
+   "frame": {
+    "x": 749,
+    "y": 416,
+    "w": 161,
+    "h": 124
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 161,
+    "h": 124
+   },
+   "sourceSize": {
+    "w": 161,
+    "h": 124
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_saegemehl": {
+   "frame": {
+    "x": 183,
+    "y": 1038,
+    "w": 107,
+    "h": 52
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 107,
+    "h": 52
+   },
+   "sourceSize": {
+    "w": 107,
+    "h": 52
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_scheitholz": {
+   "frame": {
+    "x": 2,
+    "y": 1038,
+    "w": 177,
+    "h": 108
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 177,
+    "h": 108
+   },
+   "sourceSize": {
+    "w": 177,
+    "h": 108
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_seilbahn_berg": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 426,
+    "h": 768
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 426,
+    "h": 768
+   },
+   "sourceSize": {
+    "w": 426,
+    "h": 768
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_seilbahn_gondel": {
+   "frame": {
+    "x": 749,
+    "y": 2,
+    "w": 384,
+    "h": 410
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 384,
+    "h": 410
+   },
+   "sourceSize": {
+    "w": 384,
+    "h": 410
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.0
+   }
+  },
+  "r2_seilbahn_mast": {
+   "frame": {
+    "x": 432,
+    "y": 2,
+    "w": 313,
+    "h": 480
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 313,
+    "h": 480
+   },
+   "sourceSize": {
+    "w": 313,
+    "h": 480
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_seilbahn_rad": {
+   "frame": {
+    "x": 404,
+    "y": 1038,
+    "w": 80,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 80,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 80,
+    "h": 80
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  },
+  "r2_seilrolle": {
+   "frame": {
+    "x": 294,
+    "y": 1038,
+    "w": 106,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 106,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 106,
+    "h": 80
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_stirnseite": {
+   "frame": {
+    "x": 432,
+    "y": 486,
+    "w": 176,
+    "h": 176
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 176,
+    "h": 176
+   },
+   "sourceSize": {
+    "w": 176,
+    "h": 176
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.5
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-lager.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1136,
+   "h": 1148
+  },
+  "scale": "1"
+ }
+}

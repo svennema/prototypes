@@ -1,0 +1,158 @@
+{
+ "frames": {
+  "abweisend-00": {
+   "frame": {
+    "x": 2,
+    "y": 378,
+    "w": 152,
+    "h": 370
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 102,
+    "y": 2,
+    "w": 152,
+    "h": 370
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  },
+  "hinstellen-00": {
+   "frame": {
+    "x": 401,
+    "y": 310,
+    "w": 264,
+    "h": 295
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 64,
+    "y": 77,
+    "w": 264,
+    "h": 295
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  },
+  "stehen-00": {
+   "frame": {
+    "x": 158,
+    "y": 378,
+    "w": 145,
+    "h": 369
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 109,
+    "y": 3,
+    "w": 145,
+    "h": 369
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  },
+  "streicheln-00": {
+   "frame": {
+    "x": 401,
+    "y": 2,
+    "w": 280,
+    "h": 304
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 58,
+    "y": 67,
+    "w": 280,
+    "h": 304
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  },
+  "winken-00": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 177,
+    "h": 372
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 108,
+    "y": 0,
+    "w": 177,
+    "h": 372
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  },
+  "zugewandt-00": {
+   "frame": {
+    "x": 183,
+    "y": 2,
+    "w": 214,
+    "h": 357
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 89,
+    "y": 14,
+    "w": 214,
+    "h": 357
+   },
+   "sourceSize": {
+    "w": 338,
+    "h": 372
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.991935
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-schaeferin.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 684,
+   "h": 752
+  },
+  "scale": "1"
+ }
+}

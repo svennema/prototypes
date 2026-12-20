@@ -1,0 +1,254 @@
+{
+ "frames": {
+  "r2_eimer": {
+   "frame": {
+    "x": 1003,
+    "y": 950,
+    "w": 78,
+    "h": 96
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 78,
+    "h": 96
+   },
+   "sourceSize": {
+    "w": 78,
+    "h": 96
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_gatter": {
+   "frame": {
+    "x": 406,
+    "y": 983,
+    "w": 344,
+    "h": 256
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 344,
+    "h": 256
+   },
+   "sourceSize": {
+    "w": 344,
+    "h": 256
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_heutriste_breit": {
+   "frame": {
+    "x": 2,
+    "y": 774,
+    "w": 400,
+    "h": 429
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 400,
+    "h": 429
+   },
+   "sourceSize": {
+    "w": 400,
+    "h": 429
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_heutriste_gestell": {
+   "frame": {
+    "x": 1132,
+    "y": 518,
+    "w": 239,
+    "h": 461
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 239,
+    "h": 461
+   },
+   "sourceSize": {
+    "w": 239,
+    "h": 461
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_heutriste_hoch": {
+   "frame": {
+    "x": 1132,
+    "y": 2,
+    "w": 265,
+    "h": 512
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 265,
+    "h": 512
+   },
+   "sourceSize": {
+    "w": 265,
+    "h": 512
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_melkschemel": {
+   "frame": {
+    "x": 1003,
+    "y": 866,
+    "w": 101,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 101,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 101,
+    "h": 80
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_salzstein": {
+   "frame": {
+    "x": 1003,
+    "y": 774,
+    "w": 119,
+    "h": 88
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 119,
+    "h": 88
+   },
+   "sourceSize": {
+    "w": 119,
+    "h": 88
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_schaeferhuette": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 1126,
+    "h": 768
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 1126,
+    "h": 768
+   },
+   "sourceSize": {
+    "w": 1126,
+    "h": 768
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_waescheleine": {
+   "frame": {
+    "x": 2,
+    "y": 1207,
+    "w": 245,
+    "h": 192
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 245,
+    "h": 192
+   },
+   "sourceSize": {
+    "w": 245,
+    "h": 192
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_weidezaun": {
+   "frame": {
+    "x": 754,
+    "y": 774,
+    "w": 245,
+    "h": 236
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 245,
+    "h": 236
+   },
+   "sourceSize": {
+    "w": 245,
+    "h": 236
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-weide.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 1400,
+   "h": 1404
+  },
+  "scale": "1"
+ }
+}

@@ -1,0 +1,158 @@
+{
+ "frames": {
+  "offen-00": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 328,
+    "h": 338
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 0,
+    "w": 328,
+    "h": 338
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  },
+  "zu-00": {
+   "frame": {
+    "x": 2,
+    "y": 686,
+    "w": 328,
+    "h": 206
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 133,
+    "w": 328,
+    "h": 206
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  },
+  "zu_leer-00": {
+   "frame": {
+    "x": 333,
+    "y": 344,
+    "w": 328,
+    "h": 206
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 133,
+    "w": 328,
+    "h": 206
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  },
+  "zuschnappen-00": {
+   "frame": {
+    "x": 2,
+    "y": 344,
+    "w": 327,
+    "h": 338
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 0,
+    "w": 327,
+    "h": 338
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  },
+  "zuschnappen-01": {
+   "frame": {
+    "x": 334,
+    "y": 2,
+    "w": 328,
+    "h": 205
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 133,
+    "w": 328,
+    "h": 205
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  },
+  "zuschnappen-02": {
+   "frame": {
+    "x": 334,
+    "y": 554,
+    "w": 327,
+    "h": 205
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 322,
+    "y": 133,
+    "w": 327,
+    "h": 205
+   },
+   "sourceSize": {
+    "w": 650,
+    "h": 339
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.99115
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-lebendfalle.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 664,
+   "h": 896
+  },
+  "scale": "1"
+ }
+}

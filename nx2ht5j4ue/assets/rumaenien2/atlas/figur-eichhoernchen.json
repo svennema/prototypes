@@ -1,0 +1,86 @@
+{
+ "frames": {
+  "sitzen-00": {
+   "frame": {
+    "x": 99,
+    "y": 2,
+    "w": 58,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 28,
+    "y": 0,
+    "w": 58,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 110,
+    "h": 57
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.947368
+   }
+  },
+  "springen-00": {
+   "frame": {
+    "x": 2,
+    "y": 48,
+    "w": 58,
+    "h": 57
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 28,
+    "y": 0,
+    "w": 58,
+    "h": 57
+   },
+   "sourceSize": {
+    "w": 110,
+    "h": 57
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.947368
+   }
+  },
+  "springen-01": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 93,
+    "h": 42
+   },
+   "rotated": false,
+   "trimmed": true,
+   "spriteSourceSize": {
+    "x": 17,
+    "y": 15,
+    "w": 93,
+    "h": 42
+   },
+   "sourceSize": {
+    "w": 110,
+    "h": 57
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.947368
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "figur-eichhoernchen.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 160,
+   "h": 108
+  },
+  "scale": "1"
+ }
+}

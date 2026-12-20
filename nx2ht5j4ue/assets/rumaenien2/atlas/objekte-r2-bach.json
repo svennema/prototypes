@@ -1,0 +1,134 @@
+{
+ "frames": {
+  "r2_erle": {
+   "frame": {
+    "x": 2,
+    "y": 2,
+    "w": 304,
+    "h": 380
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 304,
+    "h": 380
+   },
+   "sourceSize": {
+    "w": 304,
+    "h": 380
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_pestwurz": {
+   "frame": {
+    "x": 2,
+    "y": 386,
+    "w": 147,
+    "h": 116
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 147,
+    "h": 116
+   },
+   "sourceSize": {
+    "w": 147,
+    "h": 116
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_schachtelhalm": {
+   "frame": {
+    "x": 431,
+    "y": 2,
+    "w": 77,
+    "h": 128
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 77,
+    "h": 128
+   },
+   "sourceSize": {
+    "w": 77,
+    "h": 128
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_treibholz": {
+   "frame": {
+    "x": 153,
+    "y": 386,
+    "w": 140,
+    "h": 80
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 140,
+    "h": 80
+   },
+   "sourceSize": {
+    "w": 140,
+    "h": 80
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  },
+  "r2_ufersteine": {
+   "frame": {
+    "x": 297,
+    "y": 386,
+    "w": 130,
+    "h": 76
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 130,
+    "h": 76
+   },
+   "sourceSize": {
+    "w": 130,
+    "h": 76
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 1.0
+   }
+  }
+ },
+ "meta": {
+  "app": "VETO-JNR tools/assets/spielassets.py",
+  "image": "objekte-r2-bach.webp",
+  "format": "RGBA8888",
+  "size": {
+   "w": 512,
+   "h": 504
+  },
+  "scale": "1"
+ }
+}
