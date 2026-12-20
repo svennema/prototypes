@@ -1,0 +1,12 @@
+{
+  "name": "VETO-RUN (Testfassung)",
+  "short_name": "VETO-RUN",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#13372D",
+  "theme_color": "#13372D",
+  "icons": []
+}
