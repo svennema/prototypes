@@ -1,0 +1,347 @@
+{
+ "hinweis": "Erzeugt von werkzeuge/tiere_bauen.mjs aus assets-quelle/tiere.json",
+ "tiere": [
+  {
+   "id": "galgo_gestromt",
+   "art": "hund",
+   "typ": "Galgo Español, gestromt",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.68,
+   "modell": true
+  },
+  {
+   "id": "galgo_senior",
+   "art": "hund",
+   "typ": "Galgo Español, hell, Senior",
+   "land": "Spanien",
+   "alter": "senior",
+   "hoehe_m": 0.66,
+   "modell": true
+  },
+  {
+   "id": "podenco_zimt",
+   "art": "hund",
+   "typ": "Podenco Andaluz, zimtfarben",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.52,
+   "modell": true
+  },
+  {
+   "id": "podenco_rauhaar",
+   "art": "hund",
+   "typ": "Podenco-Mischling, rauhaarig, klein",
+   "land": "Spanien",
+   "alter": "jung",
+   "hoehe_m": 0.38,
+   "modell": true
+  },
+  {
+   "id": "bodeguero",
+   "art": "hund",
+   "typ": "Bodeguero Andaluz",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.38,
+   "modell": true
+  },
+  {
+   "id": "mastin_mix",
+   "art": "hund",
+   "typ": "Mastín-Mischling",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.76,
+   "modell": true
+  },
+  {
+   "id": "wasserhund",
+   "art": "hund",
+   "typ": "Perro de Agua Español",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.46,
+   "modell": true
+  },
+  {
+   "id": "mischling_schwarzloh",
+   "art": "hund",
+   "typ": "Mischling, zottelig, schwarz-loh",
+   "land": "Rumänien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.5,
+   "modell": true
+  },
+  {
+   "id": "mischling_sand",
+   "art": "hund",
+   "typ": "Mischling, sandfarben, Ringelrute",
+   "land": "Rumänien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.48,
+   "modell": true
+  },
+  {
+   "id": "welpe_hirtenmix",
+   "art": "hund",
+   "typ": "Welpe, Hirtenhund-Mischling",
+   "land": "Rumänien",
+   "alter": "welpe",
+   "hoehe_m": 0.28,
+   "modell": true
+  },
+  {
+   "id": "hirtenmix_grau",
+   "art": "hund",
+   "typ": "Karpaten-Hirtenhund-Mischling",
+   "land": "Rumänien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.68,
+   "modell": true
+  },
+  {
+   "id": "senior_klein",
+   "art": "hund",
+   "typ": "kleiner Mischling, rauhaarig, Senior",
+   "land": "Rumänien",
+   "alter": "senior",
+   "hoehe_m": 0.32,
+   "modell": true
+  },
+  {
+   "id": "kokoni",
+   "art": "hund",
+   "typ": "Kokoni, dreifarbig",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.28,
+   "modell": true
+  },
+  {
+   "id": "bracke_schwarzloh",
+   "art": "hund",
+   "typ": "Griechische Bracke",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.5,
+   "modell": true
+  },
+  {
+   "id": "setter_mix",
+   "art": "hund",
+   "typ": "Setter-Mischling, weiß-orange",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.6,
+   "modell": true
+  },
+  {
+   "id": "maremmano_mix",
+   "art": "hund",
+   "typ": "Maremmano-Mischling",
+   "land": "Italien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.68,
+   "modell": true
+  },
+  {
+   "id": "segugio",
+   "art": "hund",
+   "typ": "Segugio Italiano",
+   "land": "Italien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.52,
+   "modell": true
+  },
+  {
+   "id": "kangal_mix",
+   "art": "hund",
+   "typ": "Kangal-Mischling",
+   "land": "Türkei",
+   "alter": "erwachsen",
+   "hoehe_m": 0.74,
+   "modell": true
+  },
+  {
+   "id": "mischling_gescheckt",
+   "art": "hund",
+   "typ": "Mischling, weiß-braun gescheckt",
+   "land": "Bulgarien",
+   "alter": "jung",
+   "hoehe_m": 0.46,
+   "modell": true
+  },
+  {
+   "id": "schwarz_gross",
+   "art": "hund",
+   "typ": "großer schwarzer Mischling",
+   "land": "Rumänien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.6,
+   "modell": true
+  },
+  {
+   "id": "mudi_mix",
+   "art": "hund",
+   "typ": "Mudi-Mischling",
+   "land": "Ungarn",
+   "alter": "jung",
+   "hoehe_m": 0.44,
+   "modell": true
+  },
+  {
+   "id": "podengo_klein",
+   "art": "hund",
+   "typ": "Podengo Português, klein",
+   "land": "Portugal",
+   "alter": "erwachsen",
+   "hoehe_m": 0.26,
+   "modell": true
+  },
+  {
+   "id": "welpe_podencomix",
+   "art": "hund",
+   "typ": "Welpe, Podenco-Mischling",
+   "land": "Spanien",
+   "alter": "welpe",
+   "hoehe_m": 0.26,
+   "modell": true
+  },
+  {
+   "id": "schaeferhund_mix",
+   "art": "hund",
+   "typ": "Schäferhund-Mischling",
+   "land": "Bulgarien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.6,
+   "modell": true
+  },
+  {
+   "id": "pointer_mix",
+   "art": "hund",
+   "typ": "Perdiguero-Mischling",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.58,
+   "modell": true
+  },
+  {
+   "id": "katze_tabby",
+   "art": "katze",
+   "typ": "getigert, Ohrspitze gekappt",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "katze_schwarz",
+   "art": "katze",
+   "typ": "schwarz",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "katze_schwarzweiss",
+   "art": "katze",
+   "typ": "schwarz-weiß",
+   "land": "Rumänien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "kater_rot",
+   "art": "katze",
+   "typ": "rot getigert",
+   "land": "Türkei",
+   "alter": "erwachsen",
+   "hoehe_m": 0.27,
+   "modell": true
+  },
+  {
+   "id": "katze_schildpatt",
+   "art": "katze",
+   "typ": "Schildpatt",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.24,
+   "modell": true
+  },
+  {
+   "id": "katze_dreifarbig",
+   "art": "katze",
+   "typ": "dreifarbig",
+   "land": "Italien",
+   "alter": "jung",
+   "hoehe_m": 0.24,
+   "modell": true
+  },
+  {
+   "id": "katze_grau",
+   "art": "katze",
+   "typ": "blaugrau",
+   "land": "Bulgarien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "katze_van",
+   "art": "katze",
+   "typ": "weiß mit roten Abzeichen",
+   "land": "Türkei",
+   "alter": "erwachsen",
+   "hoehe_m": 0.26,
+   "modell": true
+  },
+  {
+   "id": "katze_point",
+   "art": "katze",
+   "typ": "Point-Mischling",
+   "land": "Zypern",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "kitten_tabby",
+   "art": "katze",
+   "typ": "Kitten, grau getigert",
+   "land": "Spanien",
+   "alter": "jungtier",
+   "hoehe_m": 0.15,
+   "modell": true
+  },
+  {
+   "id": "katze_senior",
+   "art": "katze",
+   "typ": "Langhaar, grau-weiß, Seniorin",
+   "land": "Rumänien",
+   "alter": "senior",
+   "hoehe_m": 0.25,
+   "modell": true
+  },
+  {
+   "id": "kater_rotweiss",
+   "art": "katze",
+   "typ": "rot-weiß, Straßenkater",
+   "land": "Griechenland",
+   "alter": "erwachsen",
+   "hoehe_m": 0.28,
+   "modell": true
+  },
+  {
+   "id": "katze_einauge",
+   "art": "katze",
+   "typ": "silber getigert mit Weiß, ein Auge",
+   "land": "Spanien",
+   "alter": "erwachsen",
+   "hoehe_m": 0.25,
+   "modell": true
+  }
+ ]
+}

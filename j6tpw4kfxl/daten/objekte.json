@@ -1,0 +1,753 @@
+{
+ "hinweis": "Erzeugt von werkzeuge/objekte_bauen.mjs; mass = Breite × Höhe × Tiefe in m, Schauseite nach +Z",
+ "objekte": [
+  {
+   "id": "sofa",
+   "raum": "wohnzimmer",
+   "name": "Sofa (Zweisitzer, salbeigrün, mit Strickdecke)",
+   "mass": [
+    1.562,
+    0.85,
+    0.883
+   ],
+   "flach": false
+  },
+  {
+   "id": "sessel",
+   "raum": "wohnzimmer",
+   "name": "Sessel (cremefarbenes Leinen)",
+   "mass": [
+    0.862,
+    0.85,
+    0.737
+   ],
+   "flach": false
+  },
+  {
+   "id": "couchtisch",
+   "raum": "wohnzimmer",
+   "name": "Couchtisch (Eiche)",
+   "mass": [
+    1.1,
+    0.337,
+    0.956
+   ],
+   "flach": true
+  },
+  {
+   "id": "buecherregal",
+   "raum": "wohnzimmer",
+   "name": "Bücherregal (gefüllt)",
+   "mass": [
+    0.781,
+    1.9,
+    0.626
+   ],
+   "flach": false
+  },
+  {
+   "id": "stehlampe",
+   "raum": "wohnzimmer",
+   "name": "Stehlampe (Messing, Bogen)",
+   "mass": [
+    0.993,
+    1.65,
+    0.618
+   ],
+   "flach": false
+  },
+  {
+   "id": "pflanze_monstera",
+   "raum": "wohnzimmer",
+   "name": "Monstera im Topf",
+   "mass": [
+    0.809,
+    1.1,
+    0.661
+   ],
+   "flach": false
+  },
+  {
+   "id": "sideboard",
+   "raum": "wohnzimmer",
+   "name": "Sideboard (Eiche, mit Vase)",
+   "mass": [
+    1.178,
+    0.95,
+    0.45
+   ],
+   "flach": false
+  },
+  {
+   "id": "teppich_gewebt",
+   "raum": "wohnzimmer",
+   "name": "Teppich (Jute, gewebt)",
+   "mass": [
+    2,
+    0.015,
+    1.309
+   ],
+   "flach": true
+  },
+  {
+   "id": "bett",
+   "raum": "schlafzimmer",
+   "name": "Doppelbett (Eiche, Leinenbettwäsche)",
+   "mass": [
+    1.57,
+    1.049,
+    1.635
+   ],
+   "flach": false
+  },
+  {
+   "id": "nachttisch",
+   "raum": "schlafzimmer",
+   "name": "Nachttisch mit Lampe",
+   "mass": [
+    0.483,
+    0.95,
+    0.463
+   ],
+   "flach": false
+  },
+  {
+   "id": "kleiderschrank",
+   "raum": "schlafzimmer",
+   "name": "Kleiderschrank (zweitürig)",
+   "mass": [
+    1.093,
+    2,
+    0.62
+   ],
+   "flach": false
+  },
+  {
+   "id": "kommode",
+   "raum": "schlafzimmer",
+   "name": "Kommode (drei Schubladen)",
+   "mass": [
+    0.923,
+    1.099,
+    0.566
+   ],
+   "flach": false
+  },
+  {
+   "id": "schreibtisch",
+   "raum": "arbeitszimmer",
+   "name": "Schreibtisch (mit Laptop, Lampe, Becher)",
+   "mass": [
+    1.132,
+    1.15,
+    0.652
+   ],
+   "flach": false
+  },
+  {
+   "id": "buerostuhl",
+   "raum": "arbeitszimmer",
+   "name": "Bürostuhl (dunkelgrün, Holzarmlehnen)",
+   "mass": [
+    0.741,
+    0.999,
+    0.706
+   ],
+   "flach": false
+  },
+  {
+   "id": "aktenregal",
+   "raum": "arbeitszimmer",
+   "name": "Aktenregal (mit Ordnern und Kartons)",
+   "mass": [
+    0.796,
+    1.5,
+    0.553
+   ],
+   "flach": false
+  },
+  {
+   "id": "papierkorb",
+   "raum": "arbeitszimmer",
+   "name": "Papierkorb (Rattan, leer)",
+   "mass": [
+    0.317,
+    0.32,
+    0.317
+   ],
+   "flach": false
+  },
+  {
+   "id": "badewanne",
+   "raum": "bad",
+   "name": "Badewanne (freistehend, leer)",
+   "mass": [
+    1.274,
+    0.8,
+    0.776
+   ],
+   "flach": false
+  },
+  {
+   "id": "waschtisch",
+   "raum": "bad",
+   "name": "Waschtisch mit Spiegel",
+   "mass": [
+    0.909,
+    1.75,
+    0.683
+   ],
+   "flach": false
+  },
+  {
+   "id": "toilette",
+   "raum": "bad",
+   "name": "Toilette (Holzdeckel)",
+   "mass": [
+    0.399,
+    0.8,
+    0.666
+   ],
+   "flach": false
+  },
+  {
+   "id": "waeschekorb",
+   "raum": "bad",
+   "name": "Wäschekorb (Seegras, mit Deckel)",
+   "mass": [
+    0.484,
+    0.65,
+    0.426
+   ],
+   "flach": false
+  },
+  {
+   "id": "handtuchregal",
+   "raum": "bad",
+   "name": "Handtuchregal (mit Handtüchern)",
+   "mass": [
+    0.583,
+    1.2,
+    0.342
+   ],
+   "flach": false
+  },
+  {
+   "id": "kuechenzeile",
+   "raum": "kueche",
+   "name": "Küchenzeile (Unterschränke, Herd, Spüle)",
+   "mass": [
+    2.15,
+    1.1,
+    0.763
+   ],
+   "flach": false
+  },
+  {
+   "id": "kuehlschrank",
+   "raum": "kueche",
+   "name": "Kühlschrank (Retro, creme)",
+   "mass": [
+    0.718,
+    1.7,
+    0.843
+   ],
+   "flach": false
+  },
+  {
+   "id": "esstisch",
+   "raum": "kueche",
+   "name": "Esstisch mit zwei Stühlen",
+   "mass": [
+    1.589,
+    1,
+    0.879
+   ],
+   "flach": false
+  },
+  {
+   "id": "muelleimer",
+   "raum": "kueche",
+   "name": "Mülleimer (Treteimer)",
+   "mass": [
+    0.303,
+    0.45,
+    0.368
+   ],
+   "flach": false
+  },
+  {
+   "id": "kuechenregal",
+   "raum": "kueche",
+   "name": "Küchenregal (offen, mit Geschirr)",
+   "mass": [
+    0.922,
+    1.4,
+    0.382
+   ],
+   "flach": false
+  },
+  {
+   "id": "apfelbaum",
+   "raum": "garten",
+   "name": "Apfelbaum",
+   "mass": [
+    3.164,
+    3.498,
+    2.716
+   ],
+   "flach": false
+  },
+  {
+   "id": "hochbeet",
+   "raum": "garten",
+   "name": "Hochbeet mit Kräutern",
+   "mass": [
+    1.119,
+    0.738,
+    0.708
+   ],
+   "flach": false
+  },
+  {
+   "id": "gartenbank",
+   "raum": "garten",
+   "name": "Gartenbank (mit Sitzkissen)",
+   "mass": [
+    1.264,
+    0.9,
+    0.688
+   ],
+   "flach": false
+  },
+  {
+   "id": "zaunstueck",
+   "raum": "garten",
+   "name": "Zaunstück (Holzlatten, gerade)",
+   "mass": [
+    1.922,
+    1,
+    0.288
+   ],
+   "flach": false
+  },
+  {
+   "id": "gartenhaus",
+   "raum": "garten",
+   "name": "Gartenhaus (Holzschuppen)",
+   "mass": [
+    1.925,
+    2.1,
+    1.805
+   ],
+   "flach": false
+  },
+  {
+   "id": "busch",
+   "raum": "garten",
+   "name": "Hortensienbusch",
+   "mass": [
+    1.209,
+    0.998,
+    0.849
+   ],
+   "flach": false
+  },
+  {
+   "id": "giesskanne",
+   "raum": "garten",
+   "name": "Gießkanne (dunkelgrün, Messing)",
+   "mass": [
+    0.425,
+    0.399,
+    0.24
+   ],
+   "flach": false
+  },
+  {
+   "id": "sonnenschirm",
+   "raum": "garten",
+   "name": "Sonnenschirm (offen, mit Ständer)",
+   "mass": [
+    2.217,
+    2.4,
+    2.209
+   ],
+   "flach": false
+  },
+  {
+   "id": "hundebett_rund",
+   "raum": "artikel",
+   "name": "Hundebett rund (Plüsch, beige)",
+   "mass": [
+    0.9,
+    0.247,
+    0.9
+   ],
+   "flach": true
+  },
+  {
+   "id": "hundebett_ortho",
+   "raum": "artikel",
+   "name": "Hundebett orthopädisch (grau, mit Rand)",
+   "mass": [
+    1,
+    0.28,
+    0.753
+   ],
+   "flach": true
+  },
+  {
+   "id": "hundekorb_weide",
+   "raum": "artikel",
+   "name": "Hundekorb (Weide, mit Kissen)",
+   "mass": [
+    0.8,
+    0.29,
+    0.751
+   ],
+   "flach": true
+  },
+  {
+   "id": "decke_gefaltet",
+   "raum": "artikel",
+   "name": "Decke (gefaltet, salbeigrün)",
+   "mass": [
+    0.5,
+    0.07,
+    0.459
+   ],
+   "flach": true
+  },
+  {
+   "id": "napf_futter",
+   "raum": "artikel",
+   "name": "Futternapf (Keramik, leer)",
+   "mass": [
+    0.2,
+    0.085,
+    0.2
+   ],
+   "flach": true
+  },
+  {
+   "id": "napf_wasser",
+   "raum": "artikel",
+   "name": "Wassernapf (Keramik, mit Wasser)",
+   "mass": [
+    0.2,
+    0.078,
+    0.2
+   ],
+   "flach": true
+  },
+  {
+   "id": "napfstaender",
+   "raum": "artikel",
+   "name": "Napfständer (erhöht, zwei Näpfe)",
+   "mass": [
+    0.469,
+    0.25,
+    0.295
+   ],
+   "flach": false
+  },
+  {
+   "id": "trinkbrunnen",
+   "raum": "artikel",
+   "name": "Katzen-Trinkbrunnen (Keramik)",
+   "mass": [
+    0.254,
+    0.16,
+    0.254
+   ],
+   "flach": false
+  },
+  {
+   "id": "kratzbaum_gross",
+   "raum": "artikel",
+   "name": "Kratzbaum groß (deckenhoch)",
+   "mass": [
+    0.928,
+    2.2,
+    0.696
+   ],
+   "flach": false
+  },
+  {
+   "id": "kratzbaum_klein",
+   "raum": "artikel",
+   "name": "Kratzbaum klein (ein Stamm, Liegemulde)",
+   "mass": [
+    0.467,
+    0.6,
+    0.461
+   ],
+   "flach": false
+  },
+  {
+   "id": "kratzbrett",
+   "raum": "artikel",
+   "name": "Kratzbrett (Wellpappe, Welle)",
+   "mass": [
+    0.7,
+    0.182,
+    0.273
+   ],
+   "flach": true
+  },
+  {
+   "id": "katzentoilette_offen",
+   "raum": "artikel",
+   "name": "Katzentoilette offen (mit Streu und Schaufel)",
+   "mass": [
+    0.468,
+    0.199,
+    0.5
+   ],
+   "flach": true
+  },
+  {
+   "id": "katzentoilette_haube",
+   "raum": "artikel",
+   "name": "Katzentoilette mit Haube",
+   "mass": [
+    0.441,
+    0.45,
+    0.423
+   ],
+   "flach": false
+  },
+  {
+   "id": "katzenhoehle",
+   "raum": "artikel",
+   "name": "Katzenhöhle (Filz)",
+   "mass": [
+    0.421,
+    0.38,
+    0.393
+   ],
+   "flach": false
+  },
+  {
+   "id": "fensterliege",
+   "raum": "artikel",
+   "name": "Fensterliege für Katzen",
+   "mass": [
+    0.409,
+    0.25,
+    0.259
+   ],
+   "flach": false
+  },
+  {
+   "id": "transportbox",
+   "raum": "artikel",
+   "name": "Transportbox (Kunststoff, Gittertür)",
+   "mass": [
+    0.365,
+    0.42,
+    0.473
+   ],
+   "flach": false
+  },
+  {
+   "id": "spielzeug_ball",
+   "raum": "artikel",
+   "name": "Ball (Tennisball-Art)",
+   "mass": [
+    0.069,
+    0.069,
+    0.07
+   ],
+   "flach": true
+  },
+  {
+   "id": "spielzeug_tau",
+   "raum": "artikel",
+   "name": "Zerrtau (zwei Knoten)",
+   "mass": [
+    0.35,
+    0.089,
+    0.083
+   ],
+   "flach": true
+  },
+  {
+   "id": "spielzeug_kauknochen",
+   "raum": "artikel",
+   "name": "Kauknochen (Naturkautschuk)",
+   "mass": [
+    0.18,
+    0.054,
+    0.079
+   ],
+   "flach": true
+  },
+  {
+   "id": "spielzeug_pluesch",
+   "raum": "artikel",
+   "name": "Plüschente (Stoffspielzeug)",
+   "mass": [
+    0.153,
+    0.2,
+    0.143
+   ],
+   "flach": false
+  },
+  {
+   "id": "schnueffelteppich",
+   "raum": "artikel",
+   "name": "Schnüffelteppich",
+   "mass": [
+    0.6,
+    0.088,
+    0.447
+   ],
+   "flach": true
+  },
+  {
+   "id": "futterspiel",
+   "raum": "artikel",
+   "name": "Futterspiel (Holz, mit Schiebern)",
+   "mass": [
+    0.299,
+    0.079,
+    0.299
+   ],
+   "flach": true
+  },
+  {
+   "id": "katzenangel",
+   "raum": "artikel",
+   "name": "Katzenangel (Stab mit Federn)",
+   "mass": [
+    0.311,
+    0.167,
+    0.45
+   ],
+   "flach": true
+  },
+  {
+   "id": "spielmaus",
+   "raum": "artikel",
+   "name": "Spielmaus (Filz)",
+   "mass": [
+    0.1,
+    0.047,
+    0.07
+   ],
+   "flach": true
+  },
+  {
+   "id": "katzentunnel",
+   "raum": "artikel",
+   "name": "Katzentunnel (Raschelstoff)",
+   "mass": [
+    0.9,
+    0.373,
+    0.377
+   ],
+   "flach": true
+  },
+  {
+   "id": "futtersack",
+   "raum": "artikel",
+   "name": "Futtersack (Papier, ohne Aufdruck)",
+   "mass": [
+    0.404,
+    0.6,
+    0.301
+   ],
+   "flach": false
+  },
+  {
+   "id": "leckerlidose",
+   "raum": "artikel",
+   "name": "Leckerlidose (Blech, dunkelgrün)",
+   "mass": [
+    0.178,
+    0.12,
+    0.178
+   ],
+   "flach": false
+  },
+  {
+   "id": "buerste",
+   "raum": "artikel",
+   "name": "Fellbürste (Holz)",
+   "mass": [
+    0.22,
+    0.085,
+    0.094
+   ],
+   "flach": true
+  },
+  {
+   "id": "geschirr_leine",
+   "raum": "artikel",
+   "name": "Sicherheitsgeschirr und Leine am Wandhaken",
+   "mass": [
+    0.484,
+    0.6,
+    0.186
+   ],
+   "flach": false
+  },
+  {
+   "id": "hundepool",
+   "raum": "artikel",
+   "name": "Hundepool (Faltbecken mit Wasser)",
+   "mass": [
+    1.2,
+    0.288,
+    1.191
+   ],
+   "flach": true
+  },
+  {
+   "id": "kuehlmatte",
+   "raum": "artikel",
+   "name": "Kühlmatte",
+   "mass": [
+    0.9,
+    0.03,
+    0.611
+   ],
+   "flach": true
+  },
+  {
+   "id": "hunderampe",
+   "raum": "artikel",
+   "name": "Hundetreppe fürs Sofa (drei Stufen)",
+   "mass": [
+    0.537,
+    0.4,
+    0.709
+   ],
+   "flach": false
+  },
+  {
+   "id": "tuergitter",
+   "raum": "artikel",
+   "name": "Türgitter (Holz, freistehend)",
+   "mass": [
+    0.862,
+    0.75,
+    0.435
+   ],
+   "flach": false
+  },
+  {
+   "id": "korb_spielzeug",
+   "raum": "artikel",
+   "name": "Spielzeugkorb (Seegras, gefüllt)",
+   "mass": [
+    0.464,
+    0.349,
+    0.539
+   ],
+   "flach": false
+  }
+ ]
+}

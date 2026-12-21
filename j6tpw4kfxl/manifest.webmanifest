@@ -1,0 +1,12 @@
+{
+  "name": "VETO-CARE (Testfassung)",
+  "short_name": "VETO-CARE",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#13372D",
+  "theme_color": "#13372D",
+  "icons": []
+}

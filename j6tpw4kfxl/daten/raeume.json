@@ -1,0 +1,152 @@
+{
+ "hinweis": "Räume der Grafikdemo. Innenmaß 4,4 m (x) × 3,6 m (z), Rückwand bei z = -1,8, linke Wand bei x = -2,2, vorn und rechts offen (Diorama). Objekte: id aus public/daten/objekte.json, Lage der Mitte (x, z), Drehung um y in Grad (0 = Schauseite nach vorn, 90 = nach rechts), begehbar = Tier darf darauf (Betten, Teppiche). Ziele: Plätze, an die das Tier von selbst geht (art: liegen, sitzen, fenster, napf, wasser, kratzen, schnueffeln), blick = Richtung, in die es dort schaut (Grad, 0 = nach vorn), y = Höhe der Liegefläche, fuer = hund, katze oder beide. Fehlende Objekte werden übersprungen.",
+ "raeume": [
+  {
+   "id": "wohnzimmer", "titel": "Wohnzimmer", "kurz": "Wohnen",
+   "boden": "boden_eiche", "wand": "wand_putz", "wandFarbe": "#efe2cc",
+   "fenster": { "x": -0.95, "breite": 1.3, "unten": 0.95, "hoehe": 1.25 },
+   "tuer": { "z": -1.1 },
+   "lampen": [{ "x": -0.1, "y": 1.45, "z": -1.15, "staerke": 1.0 }],
+   "objekte": [
+    { "id": "teppich_gewebt", "x": 0.55, "z": 0.1, "dreh": 0, "begehbar": true },
+    { "id": "sofa", "x": 0.85, "z": -1.33, "dreh": 0 },
+    { "id": "couchtisch", "x": 0.75, "z": -0.1, "dreh": 0 },
+    { "id": "sessel", "x": 1.75, "z": 1.0, "dreh": -130 },
+    { "id": "stehlampe", "x": -0.3, "z": -1.45, "dreh": 0 },
+    { "id": "buecherregal", "x": -1.86, "z": -0.05, "dreh": 90 },
+    { "id": "sideboard", "x": -1.94, "z": 1.15, "dreh": 90 },
+    { "id": "pflanze_monstera", "x": 1.85, "z": -1.4, "dreh": 0 },
+    { "id": "hundebett_rund", "x": -1.0, "z": -1.15, "dreh": 0, "begehbar": true },
+    { "id": "kratzbaum_klein", "x": -1.3, "z": 1.35, "dreh": 0 },
+    { "id": "napf_futter", "x": 1.25, "z": 1.5, "dreh": 0, "napf": true },
+    { "id": "napf_wasser", "x": 1.55, "z": 1.55, "dreh": 0 },
+    { "id": "korb_spielzeug", "x": -0.5, "z": 1.4, "dreh": 20 }
+   ],
+   "ziele": [
+    { "name": "Körbchen", "art": "liegen", "x": -1.0, "z": -1.15, "y": 0.07, "blick": 35, "fuer": "beide" },
+    { "name": "Teppich", "art": "liegen", "x": 0.4, "z": 0.75, "blick": -60, "fuer": "beide" },
+    { "name": "Fenster", "art": "fenster", "x": -1.0, "z": -1.15, "y": 0.07, "blick": 180, "fuer": "katze" },
+    { "name": "Kratzbaum", "art": "kratzen", "x": -1.3, "z": 1.35, "blick": -90, "fuer": "katze" },
+    { "name": "Napf", "art": "napf", "x": 1.25, "z": 1.5, "blick": 0, "fuer": "beide" },
+    { "name": "Wasser", "art": "wasser", "x": 1.55, "z": 1.55, "blick": 0, "fuer": "beide" },
+    { "name": "Vor dem Sofa", "art": "sitzen", "x": 1.0, "z": 0.75, "blick": 160, "fuer": "hund" },
+    { "name": "Spielzeugkorb", "art": "schnueffeln", "x": -0.5, "z": 1.4, "blick": 90, "fuer": "hund" }
+   ]
+  },
+  {
+   "id": "schlafzimmer", "titel": "Schlafzimmer", "kurz": "Schlafen",
+   "boden": "boden_eiche", "wand": "wand_putz", "wandFarbe": "#e6dccd",
+   "fenster": { "x": 0.65, "breite": 1.0, "unten": 1.05, "hoehe": 1.15 },
+   "tuer": { "z": -0.05 },
+   "lampen": [{ "x": 0.3, "y": 0.85, "z": -1.55, "staerke": 0.7 }],
+   "objekte": [
+    { "id": "bett", "x": -0.85, "z": -0.95, "dreh": 0 },
+    { "id": "nachttisch", "x": 0.3, "z": -1.55, "dreh": 0 },
+    { "id": "kleiderschrank", "x": -1.86, "z": 1.05, "dreh": 90 },
+    { "id": "kommode", "x": 1.68, "z": -1.49, "dreh": 0 },
+    { "id": "hundekorb_weide", "x": 0.95, "z": 0.15, "dreh": -20, "begehbar": true },
+    { "id": "katzenhoehle", "x": 1.7, "z": 1.0, "dreh": -110 },
+    { "id": "decke_gefaltet", "x": -0.2, "z": 1.1, "dreh": 15, "begehbar": true }
+   ],
+   "ziele": [
+    { "name": "Korb", "art": "liegen", "x": 0.95, "z": 0.15, "y": 0.06, "blick": 20, "fuer": "beide" },
+    { "name": "Decke", "art": "liegen", "x": -0.2, "z": 1.1, "y": 0.06, "blick": -30, "fuer": "beide" },
+    { "name": "Vor der Höhle", "art": "liegen", "x": 1.2, "z": 0.95, "blick": -110, "fuer": "katze" },
+    { "name": "Am Bett", "art": "sitzen", "x": 0.2, "z": -0.6, "blick": 120, "fuer": "hund" }
+   ]
+  },
+  {
+   "id": "arbeitszimmer", "titel": "Arbeitszimmer", "kurz": "Arbeit",
+   "boden": "boden_eiche", "wand": "wand_putz", "wandFarbe": "#e9e0cf",
+   "fenster": { "x": -0.55, "breite": 1.2, "unten": 1.2, "hoehe": 1.0 },
+   "tuer": { "z": -0.95 },
+   "lampen": [{ "x": -0.9, "y": 1.05, "z": -1.45, "staerke": 0.8 }],
+   "objekte": [
+    { "id": "schreibtisch", "x": -0.55, "z": -1.44, "dreh": 0 },
+    { "id": "buerostuhl", "x": -0.55, "z": -0.75, "dreh": 180 },
+    { "id": "aktenregal", "x": -1.89, "z": 0.65, "dreh": 90 },
+    { "id": "papierkorb", "x": 0.3, "z": -1.55, "dreh": 0 },
+    { "id": "hundebett_ortho", "x": 1.15, "z": -0.9, "dreh": -15, "begehbar": true },
+    { "id": "kratzbrett", "x": 1.3, "z": 0.95, "dreh": 0, "begehbar": true },
+    { "id": "schnueffelteppich", "x": 0.05, "z": 0.75, "dreh": 10, "begehbar": true }
+   ],
+   "ziele": [
+    { "name": "Hundebett", "art": "liegen", "x": 1.15, "z": -0.9, "y": 0.09, "blick": 20, "fuer": "beide" },
+    { "name": "Kratzbrett", "art": "liegen", "x": 1.3, "z": 0.95, "y": 0.05, "blick": -90, "fuer": "katze" },
+    { "name": "Schnüffelteppich", "art": "schnueffeln", "x": 0.05, "z": 0.75, "blick": 0, "fuer": "beide" },
+    { "name": "Neben dem Stuhl", "art": "liegen", "x": 0.4, "z": -0.6, "blick": -150, "fuer": "hund" }
+   ]
+  },
+  {
+   "id": "bad", "titel": "Badezimmer", "kurz": "Bad",
+   "boden": "boden_fliese_bad", "wand": "wand_fliese", "wandFarbe": "#f3f1ec",
+   "fenster": { "x": 1.4, "breite": 0.8, "unten": 1.2, "hoehe": 0.9 },
+   "tuer": { "z": -0.55 },
+   "lampen": [{ "x": 0.4, "y": 2.0, "z": -1.2, "staerke": 0.6 }],
+   "objekte": [
+    { "id": "badewanne", "x": -1.4, "z": -1.38, "dreh": 0 },
+    { "id": "waschtisch", "x": 0.4, "z": -1.43, "dreh": 0 },
+    { "id": "toilette", "x": -1.84, "z": 0.35, "dreh": 90 },
+    { "id": "waeschekorb", "x": 1.85, "z": -1.5, "dreh": 0 },
+    { "id": "handtuchregal", "x": -2.0, "z": 1.3, "dreh": 90 },
+    { "id": "katzentoilette_haube", "x": 1.65, "z": 1.1, "dreh": -90 },
+    { "id": "kuehlmatte", "x": 0.25, "z": 0.45, "dreh": 80, "begehbar": true }
+   ],
+   "ziele": [
+    { "name": "Kühlmatte", "art": "liegen", "x": 0.25, "z": 0.45, "y": 0.02, "blick": -40, "fuer": "beide" },
+    { "name": "Wäschekorb", "art": "schnueffeln", "x": 1.85, "z": -1.5, "blick": 180, "fuer": "beide" },
+    { "name": "Badewanne", "art": "sitzen", "x": -0.4, "z": -0.6, "blick": -120, "fuer": "beide" }
+   ]
+  },
+  {
+   "id": "kueche", "titel": "Küche", "kurz": "Küche",
+   "boden": "boden_fliese_kueche", "wand": "wand_putz", "wandFarbe": "#f0e4cf",
+   "fenster": { "x": -0.4, "breite": 1.1, "unten": 1.2, "hoehe": 1.0 },
+   "tuer": { "z": -0.6 },
+   "lampen": [{ "x": 0.6, "y": 2.1, "z": 0.5, "staerke": 0.9 }],
+   "objekte": [
+    { "id": "kuechenzeile", "x": -0.42, "z": -1.39, "dreh": 0 },
+    { "id": "kuehlschrank", "x": 1.25, "z": -1.35, "dreh": 0 },
+    { "id": "muelleimer", "x": 1.9, "z": -1.55, "dreh": 0 },
+    { "id": "esstisch", "x": 0.65, "z": 0.55, "dreh": 0 },
+    { "id": "kuechenregal", "x": -1.98, "z": 0.55, "dreh": 90 },
+    { "id": "napfstaender", "x": -1.2, "z": 1.35, "dreh": 0, "napf": true },
+    { "id": "futtersack", "x": -1.95, "z": 1.5, "dreh": 60 },
+    { "id": "leckerlidose", "x": -1.55, "z": 1.62, "dreh": 0 },
+    { "id": "trinkbrunnen", "x": 1.85, "z": 1.3, "dreh": 0 }
+   ],
+   "ziele": [
+    { "name": "Napfständer", "art": "napf", "x": -1.2, "z": 1.35, "blick": 0, "fuer": "beide" },
+    { "name": "Trinkbrunnen", "art": "wasser", "x": 1.85, "z": 1.3, "blick": 0, "fuer": "beide" },
+    { "name": "Unter dem Tisch", "art": "liegen", "x": 0.6, "z": 0.55, "blick": 30, "fuer": "beide" },
+    { "name": "Am Kühlschrank", "art": "sitzen", "x": 1.2, "z": -0.6, "blick": 180, "fuer": "hund" }
+   ]
+  },
+  {
+   "id": "garten", "titel": "Garten", "kurz": "Garten", "draussen": true,
+   "boden": "boden_rasen",
+   "tuer": { "z": 1.2 },
+   "lampen": [],
+   "objekte": [
+    { "id": "zaunstueck", "x": -1.25, "z": -1.7, "dreh": 0 },
+    { "id": "zaunstueck", "x": 0.0, "z": -1.7, "dreh": 0 },
+    { "id": "zaunstueck", "x": 1.25, "z": -1.7, "dreh": 0 },
+    { "id": "zaunstueck", "x": -2.08, "z": -0.8, "dreh": 90 },
+    { "id": "zaunstueck", "x": -2.08, "z": 0.25, "dreh": 90 },
+    { "id": "apfelbaum", "x": -1.25, "z": -0.95, "dreh": 0 },
+    { "id": "gartenbank", "x": 0.75, "z": -1.25, "dreh": 0 },
+    { "id": "hochbeet", "x": -1.55, "z": 0.75, "dreh": 90 },
+    { "id": "busch", "x": 1.75, "z": -0.1, "dreh": 0 },
+    { "id": "giesskanne", "x": -0.95, "z": 1.45, "dreh": 30 },
+    { "id": "hundepool", "x": 0.85, "z": 1.05, "dreh": 0 }
+   ],
+   "ziele": [
+    { "name": "Unter dem Baum", "art": "liegen", "x": -0.7, "z": -0.35, "blick": 40, "fuer": "beide" },
+    { "name": "Rasen", "art": "liegen", "x": 0.3, "z": 0.1, "blick": -20, "fuer": "beide" },
+    { "name": "Hochbeet", "art": "schnueffeln", "x": -1.55, "z": 0.75, "blick": -90, "fuer": "beide" },
+    { "name": "Busch", "art": "schnueffeln", "x": 1.75, "z": -0.1, "blick": 90, "fuer": "beide" },
+    { "name": "Bank", "art": "sitzen", "x": 0.75, "z": -0.6, "blick": 170, "fuer": "hund" }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "hinweis": "Von Hand nach Sichtprüfung (21.12.2026). umkehren: Skeletterkennung hält vorn und hinten verkehrt. weggelassen: wird in der Demo nicht gezeigt (Grund).",
+ "tiere": {
+  "kokoni": { "umkehren": true },
+  "podengo_klein": { "umkehren": true },
+  "katze_grau": { "umkehren": true },
+  "katze_einauge": { "weggelassen": "Skelett nicht erkennbar: Modell steht im Ruhezustand senkrecht, Haut reißt an einer Vorderpfote." },
+  "katze_schwarz": { "weggelassen": "Skelett nicht erkennbar: Maßstab und Beine falsch zugeordnet, Tier liegt verdreht in der Luft." }
+ }
+}
