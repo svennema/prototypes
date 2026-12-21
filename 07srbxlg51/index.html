@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#15171B" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE</title>
-    <script type="module" crossorigin src="./assets/index-DLDG_hrq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Rw-OLe34.css">
+    <script type="module" crossorigin src="./assets/index-TiOLlAok.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C7iw6lgu.css">
   </head>
   <body>
     <!-- Schritt 1d, Oberfläche 2b (Stil VETO-FRIENDS): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t),
@@ -59,6 +59,12 @@
           <span class="pille zahl futter-zahl" role="group" data-t-aria="futter"><span class="pille-zeichen orange"><img data-z="pawpoint" alt="" /></span><span id="a-futter">0</span></span>
         </div>
       </div>
+      <!-- 5g: Fortschritt in einer Etappe (das Tier läuft zur Zielfahne), nicht im Freien Lauf -->
+      <div class="etappen-leiste versteckt" id="a-leiste" role="progressbar" data-t-aria="fortschrittEtappe" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <span class="leiste-rinne"><span class="leiste-fuellung" id="a-leiste-fuellung"></span></span>
+        <span class="leiste-tier" id="a-leiste-tier"><img id="a-leiste-tier-bild" alt="" draggable="false" /></span>
+        <span class="leiste-fahne"><img data-bild="k-zielfahne" alt="" draggable="false" /></span>
+      </div>
       <div class="band versteckt" id="a-band" aria-live="polite"><svg class="band-zeichen versteckt" id="a-band-zeichen" aria-hidden="true"><use href="#i-haken" /></svg><span class="band-text"><span class="band-titel" id="a-band-titel"></span><span class="band-zeile" id="a-band-zeile"></span></span></div>
       <button type="button" id="k-pause" data-klang="tafel_auf" class="rund-knopf oben-rechts" data-t-aria="pause"><img class="zeichen-knopf" data-z="pause" alt="" /></button>
       <div class="wirkungen" id="a-wirkungen">
@@ -69,6 +75,8 @@
         <div class="wirkung wirkung-zeichen wirkung-orange versteckt" id="a-doppelt"><svg aria-hidden="true"><use href="#i-doppelt" /></svg></div>
       </div>
       <div class="napf-blitz versteckt" id="a-napf"><img data-z="napf" alt="" /></div>
+      <!-- 5e: Phase ziel einer Etappe -->
+      <div class="geschafft-band versteckt" id="a-geschafft" role="status"><img data-bild="k-zielfahne" alt="" /><span data-t="geschafft"></span></div>
       <button type="button" id="k-mut" class="mut versteckt" data-t-aria="mut"><img data-z="mut" alt="" /><span data-t="mut"></span></button>
       <div class="hinweis versteckt" id="a-hinweis" aria-live="polite"><img class="zeichen-klein" id="a-hinweis-zeichen" alt="" /><span id="a-hinweis-text"></span></div>
       <div class="knoepfe versteckt" id="a-knoepfe">
@@ -91,7 +99,11 @@
         <p class="leitsatz" data-t="leitsatz"></p>
       </div>
       <nav class="titel-menue" data-t-aria="hauptmenue">
-        <button type="button" id="k-spielstart" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt knopf-gross" data-t="spielen"></button>
+        <!-- 5e: Fluchtweg (Karte der Etappen) und Freier Lauf, gleich breit -->
+        <div class="knopf-reihe titel-wahl">
+          <button type="button" id="k-fluchtweg" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt knopf-gross"><img class="titel-wahl-zeichen" data-bild="k-kartenknopf" alt="" /><span data-t="fluchtweg"></span></button>
+          <button type="button" id="k-spielstart" data-klang="bestaetigen" class="knopf knopf-zweit knopf-gross" data-t="freierLauf"></button>
+        </div>
         <div class="medaillen">
           <button type="button" id="k-titel-tierwahl" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-tier" /></svg></span><span class="medaille-name" data-t="tierWaehlen"></span></button>
           <button type="button" id="k-titel-bestweiten" data-klang="tafel_auf" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-pokal" /></svg></span><span class="medaille-name" data-t="bestweiten"></span></button>
@@ -336,6 +348,49 @@
           <button type="button" id="k-neuer-lauf" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="neuerLauf"></button>
           <button type="button" id="k-zum-titel" data-klang="zurueck" class="knopf knopf-zweit" data-t="zumTitel"></button>
         </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5e, 5f: Karte des Fluchtwegs (über der 3D-Szene der Karte): Kopf, Knöpfe der Stationen, Tafel der Etappe -->
+    <section id="karte" class="ansicht versteckt">
+      <div class="karte-kopf">
+        <button type="button" id="k-karte-zurueck" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
+        <h2 class="schild karte-schild" data-t="kapitelName_1"></h2>
+        <span class="karte-sterne"><img data-bild="k-stern-voll" alt="" /><span id="karte-sterne-zahl"></span></span>
+      </div>
+      <div class="karte-stationen" id="karte-stationen"></div>
+      <div class="karte-tafel versteckt" id="karte-tafel" role="dialog" aria-modal="true" aria-labelledby="kt-kopf">
+        <div class="tafel tafel-schmal">
+          <h2 class="tafel-kopf" id="kt-kopf"></h2>
+          <p class="kt-name" id="kt-name"></p>
+          <div class="platte kt-ziele" id="kt-ziele"></div>
+          <div class="platte platte-zeile kt-beste" id="kt-beste"><span data-t="besteWertung"></span><span class="kt-beste-wert" id="kt-beste-wert"></span></div>
+          <p class="tafel-text kt-gesperrt versteckt" id="kt-gesperrt"></p>
+          <div class="knopf-reihe">
+            <button type="button" id="k-kt-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
+            <button type="button" id="k-kt-los" data-klang="bestaetigen" class="knopf knopf-haupt" data-t="los"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5e: Ergebnis einer Etappe -->
+    <section id="etappe-ergebnis" class="ansicht mitte versteckt">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-kopf" id="ee-titel"></h2>
+        <p class="kt-name" id="ee-name"></p>
+        <div class="ee-sterne" id="ee-sterne" role="img"></div>
+        <p class="plakette-gold versteckt" id="ee-kapitel" data-t="kapitelGeschafft"></p>
+        <p class="plakette-gold versteckt" id="ee-neu" data-t="neueBestwertung"></p>
+        <div class="platte kt-ziele" id="ee-ziele"></div>
+        <dl class="werte">
+          <div class="platte platte-zeile"><dt data-t="futter"></dt><dd class="wert-pawpoints"><img data-z="pawpoint" alt="" /><span id="ee-pawpoints"></span></dd></div>
+          <div class="platte platte-zeile"><dt data-t="punkte"></dt><dd id="ee-punkte"></dd></div>
+        </dl>
+        <div class="knopf-reihe ee-knoepfe" id="ee-knoepfe">
+          <button type="button" id="k-ee-nochmal" class="knopf knopf-zweit" data-t="nochEinmal"></button>
+          <button type="button" id="k-ee-karte" data-fokus class="knopf knopf-haupt" data-t="weiter"></button>
         </div>
       </div>
     </section>
