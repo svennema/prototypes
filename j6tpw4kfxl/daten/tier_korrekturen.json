@@ -1,10 +1,215 @@
 {
- "hinweis": "Von Hand nach Sichtprüfung (21.12.2026). umkehren: Skeletterkennung hält vorn und hinten verkehrt. weggelassen: wird in der Demo nicht gezeigt (Grund).",
+ "hinweis": "Von Hand nach Sichtprüfung (21.12.2026). umkehren: Skeletterkennung hält vorn und hinten verkehrt. weggelassen: wird in der Demo nicht gezeigt (Grund). umbau: Skelett wird beim Laden repariert (src/umbau.ts). formenAus: Haltungen, die an diesem Skelett nicht sauber aussehen (Prüfbilder).",
  "tiere": {
-  "kokoni": { "umkehren": true },
-  "podengo_klein": { "umkehren": true },
-  "katze_grau": { "umkehren": true },
-  "katze_einauge": { "weggelassen": "Skelett nicht erkennbar: Modell steht im Ruhezustand senkrecht, Haut reißt an einer Vorderpfote." },
-  "katze_schwarz": { "weggelassen": "Skelett nicht erkennbar: Maßstab und Beine falsch zugeordnet, Tier liegt verdreht in der Luft." }
+  "kokoni": {
+   "umkehren": true
+  },
+  "podengo_klein": {
+   "umkehren": true
+  },
+  "katze_grau": {
+   "umkehren": true,
+   "formenAus": [
+    "brotlaib",
+    "schlafen_laib",
+    "liegen",
+    "schlafen_bauch"
+   ],
+   "formenAusGrund": "Vorderpfote 7 cm im Boden (Messung messen_liegen.mjs, 21.12.2026); Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -4.7 cm, schlafen_bauch -5.4 cm"
+  },
+  "katze_schwarz": {
+   "umbau": {
+    "verstecken": [
+     "bone_29"
+    ],
+    "spuren": {
+     "von": [
+      "bone_25",
+      "bone_26",
+      "bone_27",
+      "bone_28"
+     ],
+     "nach": [
+      "bone_17",
+      "bone_18",
+      "bone_19",
+      "bone_20"
+     ],
+     "vergleichVon": "bone_26",
+     "vergleichNach": "bone_30"
+    }
+   },
+   "formenAus": [
+    "brotlaib",
+    "schlafen_laib"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: brotlaib -1.1 cm, schlafen_laib -1.1 cm"
+  },
+  "katze_tabby": {
+   "formenAus": [
+    "brotlaib",
+    "schlafen_laib"
+   ],
+   "formenAusGrund": "Vorderpfoten unter der Brust reißen auf (Splitter, 7 cm im Boden) (Messung messen_liegen.mjs, 21.12.2026)"
+  },
+  "katze_van": {
+   "formenAus": [
+    "brotlaib",
+    "schlafen_laib",
+    "schlafen_bauch",
+    "liegen"
+   ],
+   "formenAusGrund": "Vorderpfoten 5 bis 8 cm im Boden (Messung messen_liegen.mjs, 21.12.2026); Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -6.3 cm"
+  },
+  "katze_schwarzweiss": {
+   "formenAus": [
+    "brotlaib",
+    "schlafen_laib",
+    "liegen",
+    "schlafen_bauch"
+   ],
+   "formenAusGrund": "Vorderpfoten 4 cm im Boden (Messung messen_liegen.mjs, 21.12.2026); Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -1.1 cm; Messung 21.12.2026 (dritter Lauf): schlafen_bauch -1.1 cm"
+  },
+  "katze_senior": {
+   "formenAus": [
+    "schlafen_bauch",
+    "liegen",
+    "brotlaib",
+    "schlafen_laib"
+   ],
+   "formenAusGrund": "Vorderpfote 7 cm im Boden (Messung messen_liegen.mjs, 21.12.2026); Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -2.1 cm, brotlaib -1.2 cm, schlafen_laib -1.5 cm"
+  },
+  "podenco_rauhaar": {
+   "formenAus": [
+    "schlafen_rund",
+    "seitenlage",
+    "schlafen_seite"
+   ],
+   "formenAusGrund": "Hinterbein bzw. Kopf 5 bis 17 cm im Boden (Messung messen_liegen.mjs, 21.12.2026)"
+  },
+  "setter_mix": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_seite",
+    "schlafen_bauch"
+   ],
+   "formenAusGrund": "untere Vorderpfote 8 bis 9 cm im Boden (Messung messen_liegen.mjs, 21.12.2026); Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: schlafen_bauch -1.1 cm"
+  },
+  "mischling_schwarzloh": {
+   "formenAus": [
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Teile 7 cm im Boden (Messung messen_liegen.mjs, 21.12.2026)"
+  },
+  "galgo_gestromt": {
+   "formenAus": [
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "lange Beine lassen sich nicht einrollen, stehen vom Körper ab (Prüfbild, 21.12.2026)"
+  },
+  "katze_einauge": {
+   "rollen": {
+    "kopf": "bone_13",
+    "hals": [
+     "bone_12"
+    ],
+    "ohren": [
+     [
+      "bone_14",
+      "bone_15"
+     ],
+     [
+      "bone_16",
+      "bone_17"
+     ]
+    ]
+   },
+   "kopfDrehung": -1.08
+  },
+  "podenco_zimt": {
+   "formenAus": [
+    "schlafen_bauch"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: schlafen_bauch -2.8 cm"
+  },
+  "bodeguero": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_seite"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -5.5 cm, schlafen_seite -3.3 cm"
+  },
+  "wasserhund": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_seite"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -6.8 cm, schlafen_seite -5.1 cm"
+  },
+  "hirtenmix_grau": {
+   "formenAus": [
+    "liegen",
+    "platz",
+    "schlafen_bauch",
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -4.4 cm, platz -3.4 cm, schlafen_bauch -4.5 cm, schlafen_rund -4.4 cm"
+  },
+  "kangal_mix": {
+   "formenAus": [
+    "seitenlage"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -3.3 cm"
+  },
+  "mischling_gescheckt": {
+   "formenAus": [
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: schlafen_rund -4.7 cm"
+  },
+  "schwarz_gross": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -4.9 cm, schlafen_rund -1.9 cm"
+  },
+  "mudi_mix": {
+   "formenAus": [
+    "liegen",
+    "platz",
+    "seitenlage",
+    "schlafen_bauch"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: liegen -4.4 cm, platz -4.4 cm, seitenlage -1.8 cm, schlafen_bauch -3.1 cm"
+  },
+  "welpe_podencomix": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_seite",
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -8.3 cm, schlafen_seite -5.5 cm, schlafen_rund -4.7 cm"
+  },
+  "schaeferhund_mix": {
+   "formenAus": [
+    "seitenlage",
+    "schlafen_seite",
+    "schlafen_rund"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -5.4 cm, schlafen_seite -4.5 cm; Messung 21.12.2026 (dritter Lauf): schlafen_rund -1.4 cm"
+  },
+  "katze_dreifarbig": {
+   "formenAus": [
+    "seitenlage"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -2.6 cm"
+  },
+  "kitten_tabby": {
+   "formenAus": [
+    "seitenlage"
+   ],
+   "formenAusGrund": "Messung 21.12.2026 (zweiter Lauf), tiefster Hautpunkt: seitenlage -6.6 cm"
+  }
  }
 }
