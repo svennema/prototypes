@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 19872,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10517,
+      "max": [
+        0.6137272119522095,
+        0.8341013789176941,
+        1
+      ],
+      "min": [
+        -0.6054261922836304,
+        -0.8341013789176941,
+        -0.9711905121803284
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10517,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 10517,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 39744,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 39744,
+      "byteLength": 336544,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "schuppen_tripo_farbe",
+      "mimeType": "image/webp",
+      "uri": "schuppen_0.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "schuppen.bin",
+      "byteLength": 376288
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_a15d4a73-1c4c-4779-964e-e3c151861794",
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_a15d4a73-1c4c-4779-964e-e3c151861794",
+      "extras": {
+        "name": "tripo_mesh_a15d4a73-1c4c-4779-964e-e3c151861794"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_a15d4a73-1c4c-4779-964e-e3c151861794",
+      "translation": [
+        0.0063215941190719604,
+        0.0006029456853866577,
+        0.01107737421989441
+      ],
+      "scale": [
+        0.48078975081443787,
+        0.48078975081443787,
+        0.48078975081443787
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp"
+  ]
+}
