@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#15171B" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <title>VETO-ESCAPE</title>
-    <script type="module" crossorigin src="./assets/index-TiOLlAok.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C7iw6lgu.css">
+    <script type="module" crossorigin src="./assets/index-WHMTDgx1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CRDxf58B.css">
   </head>
   <body>
     <!-- Schritt 1d, Oberfläche 2b (Stil VETO-FRIENDS): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t),
@@ -32,6 +32,9 @@
       <symbol id="i-doppelt" viewBox="0 0 64 64"><ellipse cx="24" cy="42" rx="11" ry="9"/><ellipse cx="10" cy="30" rx="4.5" ry="6" transform="rotate(-20 10 30)"/><ellipse cx="18" cy="20" rx="4.5" ry="6.5" transform="rotate(-6 18 20)"/><ellipse cx="30" cy="20" rx="4.5" ry="6.5" transform="rotate(6 30 20)"/><ellipse cx="38" cy="30" rx="4.5" ry="6" transform="rotate(20 38 30)"/><path d="m44 36 4-4 5 5 5-5 4 4-5 5 5 5-4 4-5-5-5 5-4-4 5-5z"/></symbol>
       <symbol id="i-haken" viewBox="0 0 64 64"><path d="M25 52 6 33l7-7 12 12 26-26 7 7z"/></symbol>
       <symbol id="i-liste" viewBox="0 0 64 64"><path d="M8 10h10v10H8zm16 2h32v6H24zM8 27h10v10H8zm16 2h32v6H24zM8 44h10v10H8zm16 2h32v6H24z"/></symbol>
+      <!-- 6i: Energie (Batterie, nicht der Blitz: der ist die Kraft), Karma (Herz) -->
+      <symbol id="i-energie" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M10 16h40a6 6 0 0 1 6 6v3h2a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3h-2v3a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V22a6 6 0 0 1 6-6zm0 6v20h40V22z"/><path d="M14 26h8v12h-8zm11 0h8v12h-8zm11 0h8v12h-8z"/></symbol>
+      <symbol id="i-karma" viewBox="0 0 64 64"><path d="M32 56 9 33C2 26 3 14 12 10c8-3 16 0 20 8 4-8 12-11 20-8 9 4 10 16 3 23z"/></symbol>
       <symbol id="i-hand" viewBox="0 0 64 64"><path d="M26 6a5 5 0 0 1 5 5v20l2-1V19a5 5 0 0 1 10 0v13l2-1v-6a5 5 0 0 1 10 0v15c0 12-8 20-20 20-8 0-12-3-17-10L9 39a5 5 0 0 1 8-6l4 5V11a5 5 0 0 1 5-5z"/></symbol>
     </svg>
     <canvas id="buehne" aria-label="Ein Tier rennt über eine Straße am Stadtrand"></canvas>
@@ -39,14 +42,17 @@
 
     <!-- Anzeigen im Lauf -->
     <div id="anzeigen" class="versteckt">
+      <!-- 6a: Bildrand der letzten Chance (hinter allen Anzeigen), Vorsprung in der Mitte oben -->
+      <div class="bildrand versteckt" id="a-bildrand"></div>
+      <!-- 6d: Pfeil unten: der Fangwagen kommt von hinten -->
+      <div class="von-hinten versteckt" id="a-hinten" aria-hidden="true"><i></i><i></i></div>
+      <div class="vorsprung-leiste" id="a-vorsprung" role="meter" data-t-aria="vorsprung" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1"></div>
       <div class="oben-links">
-        <div class="pille vorsprung" id="a-vorsprung" role="meter" data-t-aria="vorsprung" aria-valuemin="0" aria-valuemax="1" aria-valuenow="1"></div>
-        <div class="pille kraft" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0">
-          <span class="pille-zeichen"><img data-z="kraft" alt="" /></span><span class="kraft-leiste" id="a-kraft-leiste"></span>
-        </div>
         <!-- 3c: Bestweite als Marke in der Anzeige -->
         <span class="pille zahl bestmarke versteckt" id="a-bestmarke"><svg class="bestmarke-zeichen" aria-hidden="true"><use href="#i-pokal" /></svg><span id="a-bestmarke-text"></span></span>
         <span class="fps versteckt" id="a-fps"></span>
+        <!-- 6i: einmal an der Marke: „−5 Energie“ -->
+        <span class="pille energie-abzug versteckt" id="a-energie" role="status"><svg class="energie-zeichen" aria-hidden="true"><use href="#i-energie" /></svg><span id="a-energie-text"></span></span>
       </div>
       <!-- 3c: Punktestand oben (groß), darunter Meter und PawPoints (klein), Faktor als Marke -->
       <div class="punkte-block" id="a-punkte-block">
@@ -77,7 +83,11 @@
       <div class="napf-blitz versteckt" id="a-napf"><img data-z="napf" alt="" /></div>
       <!-- 5e: Phase ziel einer Etappe -->
       <div class="geschafft-band versteckt" id="a-geschafft" role="status"><img data-bild="k-zielfahne" alt="" /><span data-t="geschafft"></span></div>
-      <button type="button" id="k-mut" class="mut versteckt" data-t-aria="mut"><img data-z="mut" alt="" /><span data-t="mut"></span></button>
+      <!-- 6a: Kraft als Ring um den Mut-Knopf; voll: der Knopf leuchtet -->
+      <div class="mut-platz">
+        <div class="kraft-ring" id="a-kraft" role="meter" data-t-aria="kraft" aria-valuemin="0" aria-valuemax="1" aria-valuenow="0"><span id="a-kraft-leiste"></span></div>
+        <button type="button" id="k-mut" class="mut wartet" data-t-aria="mut"><img data-z="mut" alt="" /><span data-t="mut"></span></button>
+      </div>
       <div class="hinweis versteckt" id="a-hinweis" aria-live="polite"><img class="zeichen-klein" id="a-hinweis-zeichen" alt="" /><span id="a-hinweis-text"></span></div>
       <div class="knoepfe versteckt" id="a-knoepfe">
         <div class="knopf-gruppe">
@@ -97,12 +107,18 @@
       <div class="titel-kopf">
         <h1 class="schriftzug"><svg class="schriftzug-pfote" aria-hidden="true"><use href="#i-pfote" /></svg><span class="schriftzug-text" data-t="spielname"></span></h1>
         <p class="leitsatz" data-t="leitsatz"></p>
+        <!-- 6i: Napf, Erholung, Karma -->
+        <div class="stand-zeile" id="titel-stand">
+          <span class="erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span></span>
+          <span class="karma" data-karma><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span class="karma-text"></span></span>
+        </div>
       </div>
       <nav class="titel-menue" data-t-aria="hauptmenue">
-        <!-- 5e: Fluchtweg (Karte der Etappen) und Freier Lauf, gleich breit -->
+        <!-- 5e: Fluchtweg (Karte der Etappen) und Freier Lauf, gleich breit; 6i: untereinander -->
         <div class="knopf-reihe titel-wahl">
           <button type="button" id="k-fluchtweg" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt knopf-gross"><img class="titel-wahl-zeichen" data-bild="k-kartenknopf" alt="" /><span data-t="fluchtweg"></span></button>
-          <button type="button" id="k-spielstart" data-klang="bestaetigen" class="knopf knopf-zweit knopf-gross" data-t="freierLauf"></button>
+          <!-- 6i: Freier Lauf mit Zweck (Bestweite) und Kosten; gesperrt bis Etappe 3 -->
+          <button type="button" id="k-spielstart" data-klang="bestaetigen" class="knopf knopf-zweit knopf-gross freier-lauf"><img class="fl-schloss versteckt" id="fl-schloss" data-bild="k-schloss" alt="" /><span class="fl-text"><span class="fl-name" data-t="freierLauf"></span><span class="fl-zeile" id="fl-zeile"></span></span><span class="fl-kosten" id="fl-kosten" data-energie-kosten="freier_lauf"></span></button>
         </div>
         <div class="medaillen">
           <button type="button" id="k-titel-tierwahl" class="medaille"><span class="medaille-rund"><svg aria-hidden="true"><use href="#i-tier" /></svg></span><span class="medaille-name" data-t="tierWaehlen"></span></button>
@@ -113,6 +129,7 @@
         </div>
       </nav>
       <span class="version titel-version" id="titel-version"></span>
+      <span class="energie energie-titel versteckt" data-energie><svg class="energie-zeichen" aria-hidden="true"><use href="#i-energie" /></svg><span data-t="energie"></span><strong class="energie-zahl"></strong><span class="energie-zeit"></span></span>
     </section>
 
     <!-- Tierwahl -->
@@ -128,7 +145,10 @@
           <button type="button" class="segment-knopf karte" data-tier="hund" role="radio"><span class="karte-name"></span></button>
           <button type="button" class="segment-knopf karte" data-tier="katze" role="radio"><span class="karte-name"></span></button>
         </div>
-        <p class="tier-name" id="tw-name"></p>
+        <div class="tw-kopf">
+          <p class="tier-name" id="tw-name"></p>
+          <p class="erholung tw-erholung" id="tw-erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span></p><!-- 6i -->
+        </div>
         <p class="tier-zeile" id="tw-zeile"></p>
         <div class="knopf-reihe">
           <button type="button" id="k-tier-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
@@ -143,6 +163,10 @@
         <p class="schriftzug schriftzug-klein"><svg class="schriftzug-pfote" aria-hidden="true"><use href="#i-pfote" /></svg><span class="schriftzug-text" data-t="spielname"></span></p>
         <div class="laden-balken"><div id="laden-fortschritt"></div></div>
         <p class="nebentext" id="laden-status"></p>
+        <div class="knopf-reihe versteckt" id="laden-knoepfe">
+          <button type="button" id="k-laden-titel" data-klang="zurueck" class="knopf knopf-zweit" data-t="zumTitel"></button>
+          <button type="button" id="k-laden-nochmal" class="knopf knopf-haupt" data-t="nochEinmal"></button>
+        </div>
       </div>
     </section>
 
@@ -155,6 +179,7 @@
       <div class="rollen">
         <div class="seiten-inhalt" id="bw-liste"></div>
         <div class="platte platte-zeile bw-laeufe"><span data-t="laeufeGesamt"></span><strong id="bw-laeufe">0</strong></div>
+        <div class="platte platte-zeile bw-laeufe versteckt" id="bw-karma-zeile"><span data-t="karma"></span><strong id="bw-karma"></strong></div><!-- 6i -->
       </div>
     </section>
 
@@ -212,6 +237,16 @@
               <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-pokal" /></svg><span data-t="anl_punkte"></span></p>
               <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-sprungkraft" /></svg><span data-t="anl_fundstuecke"></span></p>
               <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-liste" /></svg><span data-t="anl_aufgaben"></span></p>
+            </div>
+          </section>
+          <!-- 6i -->
+          <section class="abschnitt">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-energie" /></svg><span data-t="anl_wirtschaft"></span></h3>
+            <div class="platte">
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-energie" /></svg><span id="anl-energie"></span></p>
+              <p class="anl-zeile"><img data-z="napf" alt="" /><span data-t="anl_napf"></span></p>
+              <p class="anl-zeile"><img data-z="haus" alt="" /><span data-t="anl_gegenden"></span></p>
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-karma" /></svg><span data-t="anl_karma"></span></p>
             </div>
           </section>
         </div>
@@ -306,10 +341,21 @@
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="rf-titel" data-t="spielstandZuruecksetzen"></h2>
         <p class="tafel-text" data-t="rueckfrageText"></p>
+        <p class="tafel-text" data-t="rueckfrageFortschritt"></p><!-- 6i -->
         <div class="knopf-spalte">
           <button type="button" id="k-rf-ja" class="knopf knopf-warnung" data-t="zuruecksetzen"></button>
           <button type="button" id="k-rf-nein" data-klang="zurueck" class="knopf knopf-haupt" data-t="abbrechen"></button>
         </div>
+      </div>
+    </section>
+
+    <!-- 6i: Energie leer (nur die Wartezeit) -->
+    <section id="energie-leer" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="el-titel" aria-describedby="el-satz">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-kopf" id="el-titel" data-t="energieLeer"></h2>
+        <p class="tafel-text" id="el-satz"></p>
+        <div class="platte el-warten" id="el-warten"><span data-t="energieWarten"></span><strong class="el-zeit" id="el-zeit"></strong></div>
+        <div class="knopf-spalte"><button type="button" id="k-el-zu" data-klang="zurueck" class="knopf knopf-haupt" data-t="verstanden"></button></div>
       </div>
     </section>
 
@@ -326,6 +372,7 @@
     <section id="ergebnis" class="ansicht mitte versteckt">
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="e-titel"></h2>
+        <div class="platte grund versteckt" id="e-grund"><p id="e-grund-satz"></p><p class="grund-tipp" id="e-grund-tipp"></p></div><!-- 6a -->
         <!-- 3c: Punkte groß mit „Neuer Bestwert“; Werte in zwei Spalten; Aufgaben mit Haken -->
         <div class="e-links">
           <div class="platte e-punkte-platte">
@@ -340,10 +387,16 @@
             <div class="platte platte-zeile"><dt data-t="bestweite"></dt><dd id="e-bestweite"></dd></div>
             <div class="platte platte-zeile"><dt data-t="faktorHoechst"></dt><dd id="e-faktor"></dd></div>
             <div class="platte platte-zeile"><dt data-t="stufe"></dt><dd id="e-stufe"></dd></div>
+            <div class="platte platte-zeile wert-energie" data-energie><dt data-t="energie"></dt><dd><span class="energie-zahl"></span><span class="energie-zeit"></span></dd></div><!-- 6i -->
           </dl>
         </div>
         <div class="e-rechts">
           <div class="platte aufgaben-liste e-aufgaben" id="e-aufgaben"></div>
+          <div class="platte napf-zeile" id="e-napf">
+            <p class="napf-plus"><img data-z="napf" alt="" /><strong id="e-napf-plus"></strong><strong class="karma-plus"><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span id="e-karma-plus"></span></strong></p>
+            <p class="erholung" data-erholung><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-rest"></span></p>
+            <p class="napf-nicht" id="e-napf-nicht"></p>
+          </div><!-- 6i -->
         <div class="knopf-spalte">
           <button type="button" id="k-neuer-lauf" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="neuerLauf"></button>
           <button type="button" id="k-zum-titel" data-klang="zurueck" class="knopf knopf-zweit" data-t="zumTitel"></button>
@@ -358,6 +411,7 @@
         <button type="button" id="k-karte-zurueck" data-klang="zurueck" class="rund-knopf" data-t-aria="zurueck"><svg aria-hidden="true"><use href="#i-zurueck" /></svg></button>
         <h2 class="schild karte-schild" data-t="kapitelName_1"></h2>
         <span class="karte-sterne"><img data-bild="k-stern-voll" alt="" /><span id="karte-sterne-zahl"></span></span>
+        <span class="energie energie-karte versteckt" data-energie><svg class="energie-zeichen" aria-hidden="true"><use href="#i-energie" /></svg><span data-t="energie"></span><strong class="energie-zahl"></strong><span class="energie-zeit"></span></span>
       </div>
       <div class="karte-stationen" id="karte-stationen"></div>
       <div class="karte-tafel versteckt" id="karte-tafel" role="dialog" aria-modal="true" aria-labelledby="kt-kopf">
@@ -366,6 +420,7 @@
           <p class="kt-name" id="kt-name"></p>
           <div class="platte kt-ziele" id="kt-ziele"></div>
           <div class="platte platte-zeile kt-beste" id="kt-beste"><span data-t="besteWertung"></span><span class="kt-beste-wert" id="kt-beste-wert"></span></div>
+          <div class="platte platte-zeile kt-energie" id="kt-energie"><span class="kt-kosten"><svg class="energie-zeichen" aria-hidden="true"><use href="#i-energie" /></svg><strong data-energie-kosten="etappe"></strong></span><span class="energie-vorrat" data-energie><strong class="energie-zahl"></strong><span class="energie-zeit"></span></span></div><!-- 6i -->
           <p class="tafel-text kt-gesperrt versteckt" id="kt-gesperrt"></p>
           <div class="knopf-reihe">
             <button type="button" id="k-kt-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
@@ -380,6 +435,7 @@
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="ee-titel"></h2>
         <p class="kt-name" id="ee-name"></p>
+        <div class="platte grund versteckt" id="ee-grund"><p id="ee-grund-satz"></p><p class="grund-tipp" id="ee-grund-tipp"></p></div><!-- 6a -->
         <div class="ee-sterne" id="ee-sterne" role="img"></div>
         <p class="plakette-gold versteckt" id="ee-kapitel" data-t="kapitelGeschafft"></p>
         <p class="plakette-gold versteckt" id="ee-neu" data-t="neueBestwertung"></p>
@@ -387,7 +443,13 @@
         <dl class="werte">
           <div class="platte platte-zeile"><dt data-t="futter"></dt><dd class="wert-pawpoints"><img data-z="pawpoint" alt="" /><span id="ee-pawpoints"></span></dd></div>
           <div class="platte platte-zeile"><dt data-t="punkte"></dt><dd id="ee-punkte"></dd></div>
+          <div class="platte platte-zeile wert-energie" data-energie><dt data-t="energie"></dt><dd><span class="energie-zahl"></span><span class="energie-zeit"></span></dd></div><!-- 6i -->
         </dl>
+        <div class="platte napf-zeile" id="ee-napf">
+          <p class="napf-plus"><img data-z="napf" alt="" /><strong id="ee-napf-plus"></strong><strong class="karma-plus"><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span id="ee-karma-plus"></span></strong></p>
+          <p class="erholung" data-erholung><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-rest"></span></p>
+          <p class="napf-nicht" id="ee-napf-nicht"></p>
+        </div><!-- 6i -->
         <div class="knopf-reihe ee-knoepfe" id="ee-knoepfe">
           <button type="button" id="k-ee-nochmal" class="knopf knopf-zweit" data-t="nochEinmal"></button>
           <button type="button" id="k-ee-karte" data-fokus class="knopf knopf-haupt" data-t="weiter"></button>
