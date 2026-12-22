@@ -9,16 +9,19 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="symbol-180.png">
     <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="theme-color" content="#10261f" />
     <link rel="icon" href="./bilder/zeichen.png" />
-    <title>VETO-RACE – Grafikdemo</title>
-    <script type="module" crossorigin src="./assets/index-DRe1wRJc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-dh6j64me.css">
+    <title>VETO-RACE</title>
+    <script type="module" crossorigin src="./assets/index-CO4CVs5x.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/bau-DN7A7Pno.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-vZm9CS5_.css">
   </head>
   <body>
     <canvas id="leinwand"></canvas>
     <div id="ui"></div>
+    <div class="drehen"><p>Dreh dein Gerät ins Querformat.<br>Dann geht es los.</p></div>
     <div id="laden">
       <picture><source media="(orientation: portrait)" srcset="./marke/splash_hoch.webp" /><img class="splash" data-ersatz src="./marke/splash.webp" alt="" /></picture>
       <div class="lade-oben"><img class="logo" data-ersatz src="./marke/logo.webp" alt="VETO-RACE" /><div class="ersatz"><img src="./bilder/veto-games.webp" alt="VETO-GAMES" /><b>VETO-RACE</b></div></div>
