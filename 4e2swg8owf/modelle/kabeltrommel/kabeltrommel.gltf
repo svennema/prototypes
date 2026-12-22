@@ -1,0 +1,152 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 6330,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3163,
+      "max": [
+        0.9989013075828552,
+        1,
+        0.5719779133796692
+      ],
+      "min": [
+        -0.9989013075828552,
+        -1,
+        -0.5852839946746826
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 3163,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 3163,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 12660,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12660,
+      "byteLength": 101216,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "kabeltrommel_tripo_farbe",
+      "mimeType": "image/webp",
+      "uri": "kabeltrommel_0.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "kabeltrommel.bin",
+      "byteLength": 113876
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_2a5e1984-6c9b-4083-86e8-9e3008c894a9",
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.9,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_2a5e1984-6c9b-4083-86e8-9e3008c894a9",
+      "extras": {
+        "name": "tripo_mesh_2a5e1984-6c9b-4083-86e8-9e3008c894a9"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_2a5e1984-6c9b-4083-86e8-9e3008c894a9",
+      "translation": [
+        0.00013209879398345947,
+        0.002132788300514221,
+        0.014050260186195374
+      ],
+      "scale": [
+        0.4872666150331497,
+        0.4872666150331497,
+        0.4872666150331497
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp"
+  ]
+}

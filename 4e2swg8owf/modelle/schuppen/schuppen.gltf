@@ -5,57 +5,57 @@
   },
   "accessors": [
     {
-      "type": "SCALAR",
-      "componentType": 5123,
-      "count": 19872,
-      "bufferView": 0,
-      "byteOffset": 0
-    },
-    {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 10517,
+      "count": 11546,
       "max": [
         0.6137272119522095,
         0.8341013789176941,
         1
       ],
       "min": [
-        -0.6054261922836304,
+        -0.6137272119522095,
         -0.8341013789176941,
-        -0.9711905121803284
+        -1
       ],
-      "bufferView": 1,
+      "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 10517,
-      "bufferView": 1,
+      "count": 11546,
+      "bufferView": 0,
       "byteOffset": 12
     },
     {
       "type": "VEC2",
       "componentType": 5126,
-      "count": 10517,
-      "bufferView": 1,
+      "count": 11546,
+      "bufferView": 0,
       "byteOffset": 24
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 7770,
+      "bufferView": 1,
+      "byteOffset": 0
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 39744,
-      "target": 34963
+      "byteLength": 369472,
+      "byteStride": 32,
+      "target": 34962
     },
     {
       "buffer": 0,
-      "byteOffset": 39744,
-      "byteLength": 336544,
-      "byteStride": 32,
-      "target": 34962
+      "byteOffset": 369472,
+      "byteLength": 31080,
+      "target": 34963
     }
   ],
   "samplers": [
@@ -84,7 +84,7 @@
   "buffers": [
     {
       "uri": "schuppen.bin",
-      "byteLength": 376288
+      "byteLength": 400552
     }
   ],
   "materials": [
@@ -108,13 +108,13 @@
       "primitives": [
         {
           "attributes": {
-            "POSITION": 1,
-            "NORMAL": 2,
-            "TEXCOORD_0": 3
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
           },
           "mode": 4,
           "material": 0,
-          "indices": 0
+          "indices": 3
         }
       ]
     }

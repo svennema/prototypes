@@ -5,83 +5,63 @@
   },
   "accessors": [
     {
-      "type": "SCALAR",
-      "componentType": 5123,
-      "count": 16482,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 15455,
+      "max": [
+        2.166731357574463,
+        4.004838466644287,
+        1.2292364835739136
+      ],
+      "min": [
+        -2.163020610809326,
+        -0.000027427235181676224,
+        -1.2255961894989014
+      ],
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 9645,
-      "max": [
-        2.1603329181671143,
-        4,
-        1.1901994943618774
-      ],
-      "min": [
-        -2.1603329181671143,
-        0,
-        -1.1901994943618774
-      ],
-      "bufferView": 1,
-      "byteOffset": 0
+      "count": 15455,
+      "bufferView": 0,
+      "byteOffset": 12
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 9645,
-      "bufferView": 1,
-      "byteOffset": 12
+      "count": 15455,
+      "bufferView": 0,
+      "byteOffset": 24
     },
     {
-      "type": "VEC2",
-      "componentType": 5126,
-      "count": 9645,
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 7764,
       "bufferView": 1,
-      "byteOffset": 24
+      "byteOffset": 0
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 32964,
-      "target": 34963
+      "byteLength": 556380,
+      "byteStride": 36,
+      "target": 34962
     },
     {
       "buffer": 0,
-      "byteOffset": 32964,
-      "byteLength": 308640,
-      "byteStride": 32,
-      "target": 34962
-    }
-  ],
-  "samplers": [
-    {
-      "magFilter": 9729,
-      "minFilter": 9987,
-      "wrapS": 10497,
-      "wrapT": 10497
-    }
-  ],
-  "textures": [
-    {
-      "source": 0,
-      "sampler": 0
-    }
-  ],
-  "images": [
-    {
-      "mimeType": "image/webp",
-      "uri": "olivenbaum_0.webp"
+      "byteOffset": 556380,
+      "byteLength": 31056,
+      "target": 34963
     }
   ],
   "buffers": [
     {
       "uri": "olivenbaum.bin",
-      "byteLength": 341604
+      "byteLength": 587436
     }
   ],
   "materials": [
@@ -89,10 +69,7 @@
       "doubleSided": true,
       "pbrMetallicRoughness": {
         "roughnessFactor": 0.9,
-        "metallicFactor": 0,
-        "baseColorTexture": {
-          "index": 0
-        }
+        "metallicFactor": 0
       }
     }
   ],
@@ -101,13 +78,13 @@
       "primitives": [
         {
           "attributes": {
-            "POSITION": 1,
-            "NORMAL": 2,
-            "TEXCOORD_0": 3
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2
           },
           "mode": 4,
           "material": 0,
-          "indices": 0
+          "indices": 3
         }
       ]
     }

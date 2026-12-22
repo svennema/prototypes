@@ -7,18 +7,23 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="VETO-RACE">
   <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="symbol-180.png">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
     <meta name="theme-color" content="#10261f" />
     <link rel="icon" href="./bilder/zeichen.png" />
-    <title>VETO-RACE – Grafikdemo</title>
-    <script type="module" crossorigin src="./assets/index-rQjCmXYa.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Q3HrjXh8.css">
+    <title>VETO-RACE – Grafikdemo</title>
+    <script type="module" crossorigin src="./assets/index-DRe1wRJc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-dh6j64me.css">
   </head>
   <body>
     <canvas id="leinwand"></canvas>
     <div id="ui"></div>
-    <div id="laden"><img src="./bilder/veto-games.webp" alt="VETO-GAMES" /><b>VETO-RACE</b><i><u></u></i><span>Die Racer rollen an …</span></div>
+    <div id="laden">
+      <picture><source media="(orientation: portrait)" srcset="./marke/splash_hoch.webp" /><img class="splash" data-ersatz src="./marke/splash.webp" alt="" /></picture>
+      <div class="lade-oben"><img class="logo" data-ersatz src="./marke/logo.webp" alt="VETO-RACE" /><div class="ersatz"><img src="./bilder/veto-games.webp" alt="VETO-GAMES" /><b>VETO-RACE</b></div></div>
+      <div class="lade-unten"><span>Die Racer rollen an …</span><i><u></u></i></div>
+    </div>
   <!-- prototypen-vollbild:anfang -->
 <style id="pv-stil">
   #pv-start { position: fixed; inset: 0; z-index: 2147483647; display: flex; align-items: center; justify-content: center;

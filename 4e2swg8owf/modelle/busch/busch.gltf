@@ -5,57 +5,57 @@
   },
   "accessors": [
     {
-      "type": "SCALAR",
-      "componentType": 5123,
-      "count": 17682,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 14284,
+      "max": [
+        0.547724187374115,
+        1.0110368728637695,
+        0.29030561447143555
+      ],
+      "min": [
+        -0.5460913181304932,
+        -0.0005402476526796818,
+        -0.2889823317527771
+      ],
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 11991,
-      "max": [
-        0.5406485795974731,
-        1,
-        0.27048927545547485
-      ],
-      "min": [
-        -0.5406485795974731,
-        0,
-        -0.27048927545547485
-      ],
-      "bufferView": 1,
-      "byteOffset": 0
-    },
-    {
-      "type": "VEC3",
-      "componentType": 5126,
-      "count": 11991,
-      "bufferView": 1,
+      "count": 14284,
+      "bufferView": 0,
       "byteOffset": 12
     },
     {
       "type": "VEC2",
       "componentType": 5126,
-      "count": 11991,
-      "bufferView": 1,
+      "count": 14284,
+      "bufferView": 0,
       "byteOffset": 24
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 3882,
+      "bufferView": 1,
+      "byteOffset": 0
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 35364,
-      "target": 34963
+      "byteLength": 457088,
+      "byteStride": 32,
+      "target": 34962
     },
     {
       "buffer": 0,
-      "byteOffset": 35364,
-      "byteLength": 383712,
-      "byteStride": 32,
-      "target": 34962
+      "byteOffset": 457088,
+      "byteLength": 15528,
+      "target": 34963
     }
   ],
   "samplers": [
@@ -81,7 +81,7 @@
   "buffers": [
     {
       "uri": "busch.bin",
-      "byteLength": 419076
+      "byteLength": 472616
     }
   ],
   "materials": [
@@ -101,13 +101,13 @@
       "primitives": [
         {
           "attributes": {
-            "POSITION": 1,
-            "NORMAL": 2,
-            "TEXCOORD_0": 3
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
           },
           "mode": 4,
           "material": 0,
-          "indices": 0
+          "indices": 3
         }
       ]
     }

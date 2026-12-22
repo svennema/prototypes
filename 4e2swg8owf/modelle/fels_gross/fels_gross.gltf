@@ -5,83 +5,63 @@
   },
   "accessors": [
     {
-      "type": "SCALAR",
-      "componentType": 5123,
-      "count": 7194,
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 7482,
+      "max": [
+        2.4808526039123535,
+        3.0040905475616455,
+        2.5997490882873535
+      ],
+      "min": [
+        -2.4888229370117188,
+        -0.00029013544553890824,
+        -2.6047208309173584
+      ],
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 4425,
-      "max": [
-        2.4813804626464844,
-        3,
-        2.60897159576416
-      ],
-      "min": [
-        -2.4813804626464844,
-        0,
-        -2.60897159576416
-      ],
-      "bufferView": 1,
-      "byteOffset": 0
+      "count": 7482,
+      "bufferView": 0,
+      "byteOffset": 12
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 4425,
-      "bufferView": 1,
-      "byteOffset": 12
+      "count": 7482,
+      "bufferView": 0,
+      "byteOffset": 24
     },
     {
-      "type": "VEC2",
-      "componentType": 5126,
-      "count": 4425,
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 6600,
       "bufferView": 1,
-      "byteOffset": 24
+      "byteOffset": 0
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 14388,
-      "target": 34963
+      "byteLength": 269352,
+      "byteStride": 36,
+      "target": 34962
     },
     {
       "buffer": 0,
-      "byteOffset": 14388,
-      "byteLength": 141600,
-      "byteStride": 32,
-      "target": 34962
-    }
-  ],
-  "samplers": [
-    {
-      "magFilter": 9729,
-      "minFilter": 9987,
-      "wrapS": 10497,
-      "wrapT": 10497
-    }
-  ],
-  "textures": [
-    {
-      "source": 0,
-      "sampler": 0
-    }
-  ],
-  "images": [
-    {
-      "mimeType": "image/webp",
-      "uri": "fels_gross_0.webp"
+      "byteOffset": 269352,
+      "byteLength": 26400,
+      "target": 34963
     }
   ],
   "buffers": [
     {
       "uri": "fels_gross.bin",
-      "byteLength": 155988
+      "byteLength": 295752
     }
   ],
   "materials": [
@@ -89,10 +69,7 @@
       "doubleSided": true,
       "pbrMetallicRoughness": {
         "roughnessFactor": 0.9,
-        "metallicFactor": 0,
-        "baseColorTexture": {
-          "index": 0
-        }
+        "metallicFactor": 0
       }
     }
   ],
@@ -101,13 +78,13 @@
       "primitives": [
         {
           "attributes": {
-            "POSITION": 1,
-            "NORMAL": 2,
-            "TEXCOORD_0": 3
+            "POSITION": 0,
+            "NORMAL": 1,
+            "COLOR_0": 2
           },
           "mode": 4,
           "material": 0,
-          "indices": 0
+          "indices": 3
         }
       ]
     }

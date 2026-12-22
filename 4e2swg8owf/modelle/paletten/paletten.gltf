@@ -5,16 +5,9 @@
   },
   "accessors": [
     {
-      "type": "SCALAR",
-      "componentType": 5123,
-      "count": 12330,
-      "bufferView": 0,
-      "byteOffset": 0
-    },
-    {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 5758,
+      "count": 5934,
       "max": [
         1,
         0.8558305501937866,
@@ -25,37 +18,44 @@
         -0.8558305501937866,
         -0.7943052649497986
       ],
-      "bufferView": 1,
+      "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5126,
-      "count": 5758,
-      "bufferView": 1,
+      "count": 5934,
+      "bufferView": 0,
       "byteOffset": 12
     },
     {
       "type": "VEC2",
       "componentType": 5126,
-      "count": 5758,
-      "bufferView": 1,
+      "count": 5934,
+      "bufferView": 0,
       "byteOffset": 24
+    },
+    {
+      "type": "SCALAR",
+      "componentType": 5125,
+      "count": 2634,
+      "bufferView": 1,
+      "byteOffset": 0
     }
   ],
   "bufferViews": [
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 24660,
-      "target": 34963
+      "byteLength": 189888,
+      "byteStride": 32,
+      "target": 34962
     },
     {
       "buffer": 0,
-      "byteOffset": 24660,
-      "byteLength": 184256,
-      "byteStride": 32,
-      "target": 34962
+      "byteOffset": 189888,
+      "byteLength": 10536,
+      "target": 34963
     }
   ],
   "samplers": [
@@ -86,7 +86,7 @@
   "buffers": [
     {
       "uri": "paletten.bin",
-      "byteLength": 208916
+      "byteLength": 200424
     }
   ],
   "materials": [
@@ -108,13 +108,13 @@
       "primitives": [
         {
           "attributes": {
-            "POSITION": 1,
-            "NORMAL": 2,
-            "TEXCOORD_0": 3
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
           },
           "mode": 4,
           "material": 0,
-          "indices": 0
+          "indices": 3
         }
       ]
     }
