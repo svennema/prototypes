@@ -7,23 +7,23 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 3168,
+      "count": 6360,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 2808,
+      "count": 4032,
       "max": [
-        29763,
+        25351,
         32767,
-        23894
+        22906
       ],
       "min": [
-        -29763,
+        -25351,
         -32767,
-        -23894
+        -22906
       ],
       "normalized": true,
       "bufferView": 1,
@@ -32,7 +32,7 @@
     {
       "type": "VEC3",
       "componentType": 5120,
-      "count": 2808,
+      "count": 4032,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,7 +40,7 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 2808,
+      "count": 4032,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 12
@@ -50,13 +50,13 @@
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 6336,
+      "byteLength": 12720,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 6336,
-      "byteLength": 44928,
+      "byteOffset": 12720,
+      "byteLength": 64512,
       "byteStride": 16,
       "target": 34962
     }
@@ -85,14 +85,15 @@
   "buffers": [
     {
       "uri": "ku_laubbaum_fern.bin",
-      "byteLength": 51264
+      "byteLength": 77232
     }
   ],
   "materials": [
     {
       "name": "ku_laubbaum_fern",
+      "doubleSided": true,
       "pbrMetallicRoughness": {
-        "roughnessFactor": 0.9,
+        "roughnessFactor": 0.8999999761581421,
         "metallicFactor": 0,
         "baseColorTexture": {
           "index": 0
@@ -102,7 +103,7 @@
   ],
   "meshes": [
     {
-      "name": "tripo_mesh_e4aafad8-5ad2-471b-ba03-6e194c3ce40b.001",
+      "name": "laubbaum.001",
       "primitives": [
         {
           "attributes": {
@@ -121,14 +122,14 @@
     {
       "name": "fern",
       "translation": [
-        0.022672653198242188,
-        4.006458282470703,
-        -0.06171059608459473
+        0.06719887256622314,
+        4.002174504566938,
+        0.013805627822875977
       ],
       "scale": [
-        3.993541717529297,
-        3.993541717529297,
-        3.993541717529297
+        4.000176302623004,
+        4.000176302623004,
+        4.000176302623004
       ],
       "mesh": 0
     }
