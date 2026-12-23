@@ -1,0 +1,175 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 28248,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6492,
+      "max": [
+        0.9570706486701965,
+        0.75,
+        0.45832109451293945
+      ],
+      "min": [
+        -0.9570706486701965,
+        0,
+        -0.45832109451293945
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6492,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 6492,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 56496,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 56496,
+      "byteLength": 207744,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Color_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "mimeType": "image/webp",
+      "uri": "neu_badewanne_0.webp"
+    },
+    {
+      "name": "ORM_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "mimeType": "image/webp",
+      "uri": "neu_badewanne_1.webp"
+    },
+    {
+      "name": "NormalGL_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "mimeType": "image/webp",
+      "uri": "neu_badewanne_2.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "neu_badewanne.bin",
+      "byteLength": 264240
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.15,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "extras": {
+        "name": "tripo_mesh_c9d4cddb-f699-440e-b101-5f1579b20c23"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_c9d4cddb-f699-440e-b101-5f1579b20c23",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

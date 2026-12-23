@@ -1,0 +1,175 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 31914,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10301,
+      "max": [
+        0.8964874148368835,
+        4.199999809265137,
+        1.3244364261627197
+      ],
+      "min": [
+        -0.8964874148368835,
+        0,
+        -1.3244364261627197
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10301,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 10301,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 63828,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 63828,
+      "byteLength": 329632,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Color_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "mimeType": "image/webp",
+      "uri": "neu_hochsitz_0.webp"
+    },
+    {
+      "name": "ORM_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "mimeType": "image/webp",
+      "uri": "neu_hochsitz_1.webp"
+    },
+    {
+      "name": "NormalGL_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "mimeType": "image/webp",
+      "uri": "neu_hochsitz_2.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "neu_hochsitz.bin",
+      "byteLength": 393460
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "extras": {
+        "name": "tripo_mesh_1d75a48b-bf36-41e1-88f5-065a4b399fa2"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_1d75a48b-bf36-41e1-88f5-065a4b399fa2",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

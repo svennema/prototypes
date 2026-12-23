@@ -1,0 +1,175 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 26622,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8074,
+      "max": [
+        3.876096725463867,
+        2.200000047683716,
+        1.6519720554351807
+      ],
+      "min": [
+        -3.876096725463867,
+        0,
+        -1.6519720554351807
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 8074,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 8074,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 53244,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 53244,
+      "byteLength": 258368,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Color_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "mimeType": "image/webp",
+      "uri": "neu_gueterwagen_offen_0.webp"
+    },
+    {
+      "name": "ORM_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "mimeType": "image/webp",
+      "uri": "neu_gueterwagen_offen_1.webp"
+    },
+    {
+      "name": "NormalGL_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "mimeType": "image/webp",
+      "uri": "neu_gueterwagen_offen_2.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "neu_gueterwagen_offen.bin",
+      "byteLength": 311612
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0.4,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "extras": {
+        "name": "tripo_mesh_65bde66c-f587-42e4-af48-f735392cdfc8"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_65bde66c-f587-42e4-af48-f735392cdfc8",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
