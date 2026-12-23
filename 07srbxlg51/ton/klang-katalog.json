@@ -466,5 +466,105 @@
     "dauer": 1.6
    }
   ]
+ },
+ "stimme-ankunft": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-ankunft",
+    "dauer": 6.53
+   }
+  ]
+ },
+ "stimme-e1-hund": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e1-hund",
+    "dauer": 8.67
+   }
+  ]
+ },
+ "stimme-e1-katze": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e1-katze",
+    "dauer": 7.55
+   }
+  ]
+ },
+ "stimme-e2": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e2",
+    "dauer": 6.27
+   }
+  ]
+ },
+ "stimme-e3": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e3",
+    "dauer": 7.71
+   }
+  ]
+ },
+ "stimme-e4": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e4",
+    "dauer": 5.25
+   }
+  ]
+ },
+ "stimme-e5": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e5",
+    "dauer": 6.27
+   }
+  ]
+ },
+ "stimme-e6": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e6",
+    "dauer": 5.72
+   }
+  ]
+ },
+ "stimme-e7": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e7",
+    "dauer": 5.88
+   }
+  ]
+ },
+ "stimme-e8": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e8",
+    "dauer": 6.69
+   }
+  ]
  }
 }

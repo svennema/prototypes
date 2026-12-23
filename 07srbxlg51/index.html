@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-_VT6nTJH.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CRC0GKut.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-B22x7Avz.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dcllke6T.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -311,6 +311,7 @@
             <div class="platte">
               <label class="zeile regler-zeile"><span class="zeile-name" data-t="musik"></span><input type="range" min="0" max="100" step="1" id="e-musik" /><span class="zeile-wert" id="e-musik-wert"></span></label>
               <label class="zeile regler-zeile"><span class="zeile-name" data-t="geraeusche"></span><input type="range" min="0" max="100" step="1" id="e-geraeusche" /><span class="zeile-wert" id="e-geraeusche-wert"></span></label>
+              <div class="zeile"><span class="zeile-name" data-t="erzaehlstimme"></span><button type="button" class="schalter" id="e-stimme" role="switch" aria-checked="false" data-t-aria="erzaehlstimme"><span class="schalter-an" data-t="an"></span><span class="schalter-aus" data-t="aus"></span><span class="schalter-knopf"></span></button></div>
             </div>
           </section>
           <section class="abschnitt">
@@ -375,6 +376,20 @@
           <button type="button" id="k-rf-nein" data-klang="zurueck" class="knopf knopf-haupt" data-t="abbrechen"></button>
         </div>
       </div>
+    </section>
+
+    <!-- 12: Name für das Tier, nach der Ankunft am Ende des Kapitels -->
+    <section id="namen" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="nm-titel">
+      <form class="tafel tafel-schmal" id="nm-form" autocomplete="off">
+        <h2 class="tafel-kopf" id="nm-titel" data-t="nameTitel"></h2>
+        <p class="tafel-text" id="nm-satz"></p>
+        <input type="text" id="nm-eingabe" class="nm-eingabe" enterkeyhint="done" autocapitalize="words" spellcheck="false" data-t-aria="nameFeld" />
+        <div class="nm-vorschlaege" id="nm-vorschlaege"></div>
+        <div class="knopf-reihe">
+          <button type="button" id="k-nm-spaeter" data-klang="zurueck" class="knopf knopf-zweit" data-t="spaeter"></button>
+          <button type="submit" id="k-nm-ja" data-klang="bestaetigen" class="knopf knopf-haupt" data-t="nameGeben"></button>
+        </div>
+      </form>
     </section>
 
     <!-- 6i: Energie leer (nur die Wartezeit) -->
@@ -446,6 +461,7 @@
         <div class="tafel tafel-schmal">
           <h2 class="tafel-kopf" id="kt-kopf"></h2>
           <p class="kt-name" id="kt-name"></p>
+          <p class="tafel-text kt-geschichte versteckt" id="kt-geschichte"></p><!-- 12 -->
           <div class="platte kt-ziele" id="kt-ziele"></div>
           <div class="platte platte-zeile kt-beste" id="kt-beste"><span data-t="besteWertung"></span><span class="kt-beste-wert" id="kt-beste-wert"></span></div>
           <div class="platte platte-zeile kt-energie" id="kt-energie"><span class="kt-vorrat-name"><img class="energie-zeichen" data-z="energie" alt="" /><span data-t="energie"></span></span><span class="energie-vorrat" data-energie><strong class="energie-zahl"></strong><span class="energie-zeit"></span></span></div><!-- 6i -->
