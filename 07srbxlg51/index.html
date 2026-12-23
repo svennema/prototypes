@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-B6aOwf4v.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DvLeFiCA.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-_VT6nTJH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CRC0GKut.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -92,6 +92,16 @@
         <button type="button" id="k-mut" class="mut wartet" data-t-aria="mut"><img data-z="spurt" alt="" /><span data-t="mut"></span></button>
       </div>
       <div class="hinweis versteckt" id="a-hinweis" aria-live="polite"><img class="zeichen-klein" id="a-hinweis-zeichen" alt="" /><span id="a-hinweis-text"></span></div>
+      <!-- 11: Einführung: das Spiel steht, eine Hand zeigt die Geste; nur der Knopf nimmt Tipps an -->
+      <div class="uebung versteckt" id="a-uebung" role="dialog" aria-live="assertive">
+        <div class="uebung-platte" id="ue-platte">
+          <span class="uebung-nr" id="ue-nr"></span>
+          <strong class="uebung-titel" id="ue-titel"></strong>
+          <span class="uebung-satz" id="ue-satz"></span>
+          <button type="button" id="k-uebung-weg" data-klang="zurueck" class="knopf knopf-zweit uebung-weg" data-t="einfuehrungWeg"></button>
+        </div>
+        <div class="uebung-hand" id="ue-hand" aria-hidden="true"><img class="uebung-pfeil" id="ue-pfeil" alt="" /><svg><use href="#i-hand" /></svg></div>
+      </div>
       <div class="knoepfe versteckt" id="a-knoepfe">
         <div class="knopf-gruppe">
           <button type="button" class="steuer" data-geste="links" data-t-aria="knopfLinks"><img data-z="links" alt="" /></button>
@@ -153,7 +163,7 @@
         </div>
         <div class="tw-kopf">
           <p class="tier-name" id="tw-name"></p>
-          <p class="erholung tw-erholung" id="tw-erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span></p><!-- 6i -->
+          <p class="erholung tw-erholung" id="tw-erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-satz"></span></p><!-- 6i; 11: Satz zum Aussehen -->
         </div>
         <p class="tier-zeile" id="tw-zeile"></p>
         <div class="knopf-reihe">
@@ -202,6 +212,12 @@
       </header>
       <div class="rollen">
         <div class="seiten-inhalt">
+          <!-- 11: Aufgabe des Tages, Ziel der Woche -->
+          <div class="au-kopf"><h3 data-t="aufgabeTag"></h3><span id="au-tag-rest"></span></div>
+          <div class="platte aufgaben-liste" id="au-tag"></div>
+          <div class="au-kopf"><h3 data-t="aufgabeWoche"></h3><span id="au-woche-rest"></span></div>
+          <div class="platte aufgaben-liste" id="au-woche"></div>
+          <div class="au-kopf"><h3 data-t="aufgabenLauf"></h3><span></span></div>
           <div class="platte aufgaben-liste" id="au-liste"></div>
           <p class="nebentext aufgaben-satz" id="au-satz"></p>
         </div>
@@ -216,6 +232,7 @@
       </header>
       <div class="rollen">
         <div class="seiten-inhalt">
+          <button type="button" id="k-einfuehrung" data-klang="bestaetigen" class="knopf knopf-haupt anl-einfuehrung" data-t="einfuehrungSpielen"></button><!-- 11 -->
           <section class="abschnitt">
             <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-hand" /></svg><span data-t="anl_handy"></span></h3>
             <div class="platte">
