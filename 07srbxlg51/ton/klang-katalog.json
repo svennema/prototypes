@@ -26,5 +26,445 @@
     "dauer": 9.0
    }
   ]
+ },
+ "sprung": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "sprung-1",
+    "dauer": 0.13
+   }
+  ]
+ },
+ "landung": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "landung-1",
+    "dauer": 0.11
+   }
+  ]
+ },
+ "rolle": {
+  "art": "einmal",
+  "zielLautheit": -26,
+  "dateien": [
+   {
+    "datei": "rolle-1",
+    "dauer": 0.26
+   }
+  ]
+ },
+ "ducken": {
+  "art": "einmal",
+  "zielLautheit": -31,
+  "dateien": [
+   {
+    "datei": "ducken-1",
+    "dauer": 0.18
+   }
+  ]
+ },
+ "bahnwechsel": {
+  "art": "einmal",
+  "zielLautheit": -37,
+  "dateien": [
+   {
+    "datei": "bahnwechsel-1",
+    "dauer": 0.09
+   }
+  ]
+ },
+ "ausweichsatz": {
+  "art": "einmal",
+  "zielLautheit": -28,
+  "dateien": [
+   {
+    "datei": "ausweichsatz-1",
+    "dauer": 0.1
+   }
+  ]
+ },
+ "futter": {
+  "art": "einmal",
+  "zielLautheit": -31,
+  "dateien": [
+   {
+    "datei": "futter-1",
+    "dauer": 0.14
+   }
+  ]
+ },
+ "fundstueck": {
+  "art": "einmal",
+  "zielLautheit": -28,
+  "dateien": [
+   {
+    "datei": "fundstueck-1",
+    "dauer": 0.32
+   }
+  ]
+ },
+ "fund_sprungkraft": {
+  "art": "einmal",
+  "zielLautheit": -28,
+  "dateien": [
+   {
+    "datei": "fund_sprungkraft-1",
+    "dauer": 0.32
+   }
+  ]
+ },
+ "fund_doppelt": {
+  "art": "einmal",
+  "zielLautheit": -28,
+  "dateien": [
+   {
+    "datei": "fund_doppelt-1",
+    "dauer": 0.32
+   }
+  ]
+ },
+ "napf": {
+  "art": "einmal",
+  "zielLautheit": -26,
+  "dateien": [
+   {
+    "datei": "napf-1",
+    "dauer": 0.21
+   }
+  ]
+ },
+ "faktor_hoch": {
+  "art": "einmal",
+  "zielLautheit": -32,
+  "dateien": [
+   {
+    "datei": "faktor_hoch-1",
+    "dauer": 0.16
+   }
+  ]
+ },
+ "faktor_verloren": {
+  "art": "einmal",
+  "zielLautheit": -33,
+  "dateien": [
+   {
+    "datei": "faktor_verloren-1",
+    "dauer": 0.3
+   }
+  ]
+ },
+ "mut_hund": {
+  "art": "einmal",
+  "zielLautheit": -22,
+  "dateien": [
+   {
+    "datei": "mut_hund-1",
+    "dauer": 0.3
+   }
+  ]
+ },
+ "mut_katze": {
+  "art": "einmal",
+  "zielLautheit": -22,
+  "dateien": [
+   {
+    "datei": "mut_katze-1",
+    "dauer": 0.38
+   }
+  ]
+ },
+ "tierfaenger_schritte": {
+  "art": "einmal",
+  "zielLautheit": -33,
+  "dateien": [
+   {
+    "datei": "tierfaenger_schritte-1",
+    "dauer": 0.44
+   }
+  ]
+ },
+ "tierfaenger_rufe": {
+  "art": "einmal",
+  "zielLautheit": -34,
+  "dateien": [
+   {
+    "datei": "tierfaenger_rufe-1",
+    "dauer": 0.56
+   }
+  ]
+ },
+ "kescher": {
+  "art": "einmal",
+  "zielLautheit": -26,
+  "dateien": [
+   {
+    "datei": "kescher-1",
+    "dauer": 0.28
+   }
+  ]
+ },
+ "tonne": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "tonne-1",
+    "dauer": 0.85
+   }
+  ]
+ },
+ "lieferwagen": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "lieferwagen-1",
+    "dauer": 0.9
+   }
+  ]
+ },
+ "boee": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "boee-1",
+    "dauer": 1.1
+   }
+  ]
+ },
+ "versteck_gebuesch": {
+  "art": "einmal",
+  "zielLautheit": -25,
+  "dateien": [
+   {
+    "datei": "versteck_gebuesch-1",
+    "dauer": 0.52
+   }
+  ]
+ },
+ "versteck_sonst": {
+  "art": "einmal",
+  "zielLautheit": -29,
+  "dateien": [
+   {
+    "datei": "versteck_sonst-1",
+    "dauer": 0.44
+   }
+  ]
+ },
+ "tippen": {
+  "art": "einmal",
+  "zielLautheit": -32,
+  "dateien": [
+   {
+    "datei": "tippen-1",
+    "dauer": 0.04
+   }
+  ]
+ },
+ "bestaetigen": {
+  "art": "einmal",
+  "zielLautheit": -32,
+  "dateien": [
+   {
+    "datei": "bestaetigen-1",
+    "dauer": 0.13
+   }
+  ]
+ },
+ "zurueck": {
+  "art": "einmal",
+  "zielLautheit": -33,
+  "dateien": [
+   {
+    "datei": "zurueck-1",
+    "dauer": 0.13
+   }
+  ]
+ },
+ "tafel_auf": {
+  "art": "einmal",
+  "zielLautheit": -33,
+  "dateien": [
+   {
+    "datei": "tafel_auf-1",
+    "dauer": 0.16
+   }
+  ]
+ },
+ "schalter": {
+  "art": "einmal",
+  "zielLautheit": -34,
+  "dateien": [
+   {
+    "datei": "schalter-1",
+    "dauer": 0.08
+   }
+  ]
+ },
+ "regler": {
+  "art": "einmal",
+  "zielLautheit": -39,
+  "dateien": [
+   {
+    "datei": "regler-1",
+    "dauer": 0.02
+   }
+  ]
+ },
+ "zaehlen": {
+  "art": "einmal",
+  "zielLautheit": -36,
+  "dateien": [
+   {
+    "datei": "zaehlen-1",
+    "dauer": 0.04
+   }
+  ]
+ },
+ "rutschen": {
+  "art": "einmal",
+  "zielLautheit": -23,
+  "dateien": [
+   {
+    "datei": "rutschen-1",
+    "dauer": 0.5
+   }
+  ]
+ },
+ "stolpern": {
+  "art": "einmal",
+  "zielLautheit": -24,
+  "dateien": [
+   {
+    "datei": "stolpern-1",
+    "dauer": 0.45
+   }
+  ]
+ },
+ "anstoss": {
+  "art": "einmal",
+  "zielLautheit": -23,
+  "dateien": [
+   {
+    "datei": "anstoss-1",
+    "dauer": 0.48
+   }
+  ]
+ },
+ "anstoss_holz": {
+  "art": "einmal",
+  "zielLautheit": -24,
+  "dateien": [
+   {
+    "datei": "anstoss_holz-1",
+    "dauer": 0.35
+   }
+  ]
+ },
+ "anstoss_blech": {
+  "art": "einmal",
+  "zielLautheit": -25,
+  "dateien": [
+   {
+    "datei": "anstoss_blech-1",
+    "dauer": 0.5
+   }
+  ]
+ },
+ "aufprall": {
+  "art": "einmal",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "aufprall-1",
+    "dauer": 0.6
+   }
+  ]
+ },
+ "megasprung": {
+  "art": "einmal",
+  "zielLautheit": -24,
+  "dateien": [
+   {
+    "datei": "megasprung-1",
+    "dauer": 1.0
+   }
+  ]
+ },
+ "mut_los": {
+  "art": "einmal",
+  "zielLautheit": -28,
+  "dateien": [
+   {
+    "datei": "mut_los-1",
+    "dauer": 0.5
+   }
+  ]
+ },
+ "kraft_voll": {
+  "art": "einmal",
+  "zielLautheit": -30,
+  "dateien": [
+   {
+    "datei": "kraft_voll-1",
+    "dauer": 0.64
+   }
+  ]
+ },
+ "meilenstein": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "meilenstein-1",
+    "dauer": 1.0
+   }
+  ]
+ },
+ "aufgabe_erledigt": {
+  "art": "einmal",
+  "zielLautheit": -27,
+  "dateien": [
+   {
+    "datei": "aufgabe_erledigt-1",
+    "dauer": 0.81
+   }
+  ]
+ },
+ "stufe": {
+  "art": "einmal",
+  "zielLautheit": -26,
+  "dateien": [
+   {
+    "datei": "stufe-1",
+    "dauer": 2.5
+   }
+  ]
+ },
+ "ergebnis": {
+  "art": "einmal",
+  "zielLautheit": -29,
+  "dateien": [
+   {
+    "datei": "ergebnis-1",
+    "dauer": 0.64
+   }
+  ]
+ },
+ "bestweite": {
+  "art": "einmal",
+  "zielLautheit": -25,
+  "dateien": [
+   {
+    "datei": "bestweite-1",
+    "dauer": 1.6
+   }
+  ]
  }
 }
