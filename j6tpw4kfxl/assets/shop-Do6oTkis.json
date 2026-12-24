@@ -1,0 +1,662 @@
+{
+ "fassung": 1,
+ "gruppen": {
+  "schlafplaetze": "Schlafplätze",
+  "naepfe_futter": "Näpfe und Futter",
+  "spielzeug": "Spielzeug",
+  "beschaeftigung": "Beschäftigung",
+  "kratzen_klettern": "Kratzen und Klettern",
+  "leinen_geschirre": "Leinen, Geschirre, Halsbänder",
+  "pflege": "Pflege",
+  "sicherheit": "Sicherheit",
+  "gesundheit": "Gesundheit",
+  "transport": "Transport",
+  "garten": "Garten",
+  "einrichtung": "Einrichtung und Gestaltung"
+ },
+ "artikel": [
+  {
+   "id": "hundebett_rund",
+   "name": "Rundes Hundebett mit Rand",
+   "gruppe": "schlafplaetze",
+   "fuer": "hund",
+   "gut": "Der Rand gibt Halt beim Einrollen und stützt den Kopf.",
+   "haken": "Zu klein für Hunde, die gestreckt auf der Seite schlafen.",
+   "passt_zu": [
+    "vorsichtig",
+    "klein"
+   ],
+   "passt_nicht_zu": [
+    "gross"
+   ],
+   "modell": "hundebett_rund",
+   "preis": 90,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 120
+  },
+  {
+   "id": "hundebett_ortho",
+   "name": "Orthopädisches Hundebett",
+   "gruppe": "schlafplaetze",
+   "fuer": "hund",
+   "gut": "Entlastet Gelenke; leichtes Aufstehen.",
+   "haken": "Teuer. Junge, gesunde Hunde merken keinen Unterschied zur Decke.",
+   "passt_zu": [
+    "senior",
+    "arthrose",
+    "gross",
+    "dreibeinig"
+   ],
+   "passt_nicht_zu": [
+    "kaufreudig",
+    "jungtier"
+   ],
+   "modell": "hundebett_ortho",
+   "preis": 260,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 200
+  },
+  {
+   "id": "hundekorb_weide",
+   "name": "Weidenkorb mit Kissen",
+   "gruppe": "schlafplaetze",
+   "fuer": "hund",
+   "gut": "Luftig und fest, mit hohem Rand.",
+   "haken": "Knarzt beim Hineinsteigen und wird gern angeknabbert.",
+   "passt_zu": [
+    "gelassen"
+   ],
+   "passt_nicht_zu": [
+    "kaufreudig",
+    "jungtier",
+    "geraeuschempfindlich"
+   ],
+   "modell": "hundekorb_weide",
+   "preis": 140,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 80
+  },
+  {
+   "id": "katzenhoehle",
+   "name": "Katzenhöhle aus Filz",
+   "gruppe": "schlafplaetze",
+   "fuer": "katze",
+   "gut": "Versteck mit Dach: sehen, ohne gesehen zu werden.",
+   "haken": "Katzen, die den Überblick von oben suchen, lassen sie links liegen.",
+   "passt_zu": [
+    "menschenscheu",
+    "vorsichtig"
+   ],
+   "passt_nicht_zu": [
+    "kletterfreudig",
+    "enge_meidend"
+   ],
+   "modell": "katzenhoehle",
+   "preis": 70,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "bad",
+    "kueche"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 150
+  },
+  {
+   "id": "fensterliege",
+   "name": "Fensterliege",
+   "gruppe": "schlafplaetze",
+   "fuer": "katze",
+   "gut": "Ausblick und Sonne; lange Beobachtungszeiten.",
+   "haken": "Braucht einen freien Fensterplatz. Ohne Aufstiegshilfe für alte Katzen kaum erreichbar.",
+   "passt_zu": [
+    "neugierig"
+   ],
+   "passt_nicht_zu": [
+    "senior",
+    "arthrose",
+    "blind"
+   ],
+   "modell": "fensterliege",
+   "preis": 110,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 200
+  },
+  {
+   "id": "kuehlmatte",
+   "name": "Kühlmatte",
+   "gruppe": "schlafplaetze",
+   "fuer": "beide",
+   "gut": "Angenehm an heißen Tagen.",
+   "haken": "Glatte Oberfläche, die nicht jedes Tier mag. Im Winter nutzlos.",
+   "passt_zu": [
+    "hitzeempfindlich",
+    "langes_fell",
+    "senior"
+   ],
+   "passt_nicht_zu": [
+    "kaelteempfindlich"
+   ],
+   "modell": "kuehlmatte",
+   "preis": 70,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche",
+    "garten"
+   ],
+   "nutzen": "liegen",
+   "haltbar": 90
+  },
+  {
+   "id": "napfstaender",
+   "name": "Napfständer",
+   "gruppe": "naepfe_futter",
+   "fuer": "hund",
+   "gut": "Bequemer für große und alte Hunde, die sich schwer bücken.",
+   "haken": "Für kleine Hunde zu hoch. Ob erhöhte Näpfe gesundheitlich sinnvoll sind, ist fachlich umstritten (noch tierärztlich gegenzulesen).",
+   "passt_zu": [
+    "senior",
+    "arthrose",
+    "gross"
+   ],
+   "passt_nicht_zu": [
+    "klein",
+    "jungtier"
+   ],
+   "modell": "napfstaender",
+   "preis": 60,
+   "raeume": [
+    "kueche",
+    "wohnzimmer"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "trinkbrunnen",
+   "name": "Trinkbrunnen",
+   "gruppe": "naepfe_futter",
+   "fuer": "katze",
+   "gut": "Fließendes Wasser regt viele Katzen zum Trinken an.",
+   "haken": "Brummt leise. Braucht alle 30 Spieltage einen Filter; ohne Filter läuft er als gewöhnlicher Napf weiter.",
+   "passt_zu": [
+    "senior",
+    "neugierig"
+   ],
+   "passt_nicht_zu": [
+    "geraeuschempfindlich"
+   ],
+   "modell": "trinkbrunnen",
+   "preis": 120,
+   "raeume": [
+    "kueche",
+    "wohnzimmer",
+    "arbeitszimmer",
+    "bad"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "belohnungsdose",
+   "name": "Belohnungsdose",
+   "gruppe": "naepfe_futter",
+   "fuer": "beide",
+   "gut": "Belohnungen stehen griffbereit; Training lässt sich in jedem Raum sofort beginnen.",
+   "haken": "Das Tier lernt das Geräusch des Deckels sehr schnell. Wer am Tisch nicht betteln lassen will, braucht klare Hausregeln.",
+   "passt_zu": [
+    "verfressen"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "leckerlidose",
+   "preis": 25,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "spielzeug_ball",
+   "name": "Ball aus Naturkautschuk",
+   "gruppe": "spielzeug",
+   "fuer": "hund",
+   "gut": "Rollen, tragen, suchen.",
+   "haken": "Bei jagdlich motivierten Hunden dreht Werfen und Hetzen schnell hoch. Das Spiel bietet dann „Suchen lassen“ an.",
+   "passt_zu": [
+    "verspielt"
+   ],
+   "passt_nicht_zu": [
+    "jagdlich_motiviert"
+   ],
+   "modell": "spielzeug_ball",
+   "preis": 15,
+   "raeume": [
+    "wohnzimmer",
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "spielzeug_tau",
+   "name": "Zergeltau",
+   "gruppe": "spielzeug",
+   "fuer": "hund",
+   "gut": "Gemeinsames Ziehen mit Regeln stärkt die Bindung.",
+   "haken": "Unsichere Hunde trauen sich anfangs nicht zu ziehen.",
+   "passt_zu": [
+    "verspielt"
+   ],
+   "passt_nicht_zu": [
+    "vorsichtig"
+   ],
+   "modell": "spielzeug_tau",
+   "preis": 20,
+   "raeume": [
+    "wohnzimmer",
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "spielzeug_pluesch",
+   "name": "Plüschtier ohne Quietscher",
+   "gruppe": "spielzeug",
+   "fuer": "hund",
+   "gut": "Zum Tragen und Danebenlegen.",
+   "haken": "Bei Hunden, die gern kauen, schnell zerlegt.",
+   "passt_zu": [
+    "gelassen",
+    "trennungsstress"
+   ],
+   "passt_nicht_zu": [
+    "kaufreudig"
+   ],
+   "modell": "spielzeug_pluesch",
+   "preis": 20,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "spielzeug_kauknochen",
+   "name": "Kauknochen aus Kautschuk",
+   "gruppe": "spielzeug",
+   "fuer": "hund",
+   "gut": "Haltbar; lenkt das Kauen auf etwas Erlaubtes.",
+   "haken": "Ohne Geschmack für manche Hunde uninteressant.",
+   "passt_zu": [
+    "kaufreudig",
+    "jungtier"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "spielzeug_kauknochen",
+   "preis": 25,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche",
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "spielmaus",
+   "name": "Spielmaus aus Filz",
+   "gruppe": "spielzeug",
+   "fuer": "katze",
+   "gut": "Beute zum Fangen und Tragen.",
+   "haken": "Verschwindet gern unter dem Sofa (kleiner Suchmoment).",
+   "passt_zu": [
+    "verspielt",
+    "jagdlich_motiviert"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "spielmaus",
+   "preis": 10,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "bad",
+    "kueche"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "katzenangel",
+   "name": "Federangel",
+   "gruppe": "spielzeug",
+   "fuer": "katze",
+   "gut": "Jagen, lauern, fangen, gemeinsam mit einem Menschen.",
+   "haken": "Nur zusammen spielen und danach wegräumen. Jede Runde endet mit einem Fang.",
+   "passt_zu": [
+    "verspielt",
+    "jagdlich_motiviert",
+    "jungtier"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "katzenangel",
+   "preis": 25,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "bad",
+    "kueche"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "katzentunnel",
+   "name": "Rascheltunnel",
+   "gruppe": "spielzeug",
+   "fuer": "katze",
+   "gut": "Verstecken, durchrennen, auflauern.",
+   "haken": "Das Rascheln schreckt sehr scheue Katzen in den ersten Tagen.",
+   "passt_zu": [
+    "verspielt",
+    "neugierig"
+   ],
+   "passt_nicht_zu": [
+    "geraeuschempfindlich"
+   ],
+   "modell": "katzentunnel",
+   "preis": 40,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": 100
+  },
+  {
+   "id": "korb_spielzeug",
+   "name": "Spielzeugkorb",
+   "gruppe": "spielzeug",
+   "fuer": "beide",
+   "gut": "Das Tier wählt selbst; so zeigt sich das Lieblingsspielzeug.",
+   "haken": "Manche räumen ihn jeden Tag vollständig aus.",
+   "passt_zu": [
+    "verspielt",
+    "neugierig"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "korb_spielzeug",
+   "preis": 30,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "kueche"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "schnueffelteppich",
+   "name": "Schnüffelteppich",
+   "gruppe": "beschaeftigung",
+   "fuer": "beide",
+   "gut": "Futter suchen mit der Nase; macht ruhig und zufrieden.",
+   "haken": "Muss gewaschen werden. Bei mehreren Tieren jedem seinen eigenen Platz geben.",
+   "passt_zu": [
+    "verfressen",
+    "vorsichtig",
+    "senior"
+   ],
+   "passt_nicht_zu": [
+    "ressourcen_verteidigend"
+   ],
+   "modell": "schnueffelteppich",
+   "preis": 45,
+   "raeume": [
+    "wohnzimmer",
+    "kueche",
+    "arbeitszimmer",
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "futterspiel",
+   "name": "Futterspiel mit Schiebern",
+   "gruppe": "beschaeftigung",
+   "fuer": "beide",
+   "gut": "Kleine Aufgaben mit Pfote und Nase.",
+   "haken": "Zu schwer eingestellt frustriert es. Die Stufe lässt sich wählen.",
+   "passt_zu": [
+    "verfressen",
+    "neugierig"
+   ],
+   "passt_nicht_zu": [
+    "vorsichtig"
+   ],
+   "modell": "futterspiel",
+   "preis": 55,
+   "raeume": [
+    "wohnzimmer",
+    "kueche",
+    "arbeitszimmer"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "kratzbrett",
+   "name": "Kratzbrett",
+   "gruppe": "kratzen_klettern",
+   "fuer": "katze",
+   "gut": "Kratzen an einer erlaubten Stelle; passt in jede Ecke.",
+   "haken": "Klein; ersetzt keinen Kratzbaum.",
+   "passt_zu": [],
+   "passt_nicht_zu": [],
+   "modell": "kratzbrett",
+   "preis": 25,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer",
+    "bad",
+    "kueche"
+   ],
+   "nutzen": "kratzen",
+   "haltbar": 60
+  },
+  {
+   "id": "kratzbaum_klein",
+   "name": "Kleiner Kratzbaum",
+   "gruppe": "kratzen_klettern",
+   "fuer": "katze",
+   "gut": "Kratzen, liegen, ein wenig Höhe.",
+   "haken": "Wackelt bei schweren Katzen und wird dann gemieden.",
+   "passt_zu": [
+    "jungtier",
+    "klein"
+   ],
+   "passt_nicht_zu": [
+    "gross"
+   ],
+   "modell": "kratzbaum_klein",
+   "preis": 90,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "kratzen",
+   "haltbar": 150
+  },
+  {
+   "id": "kratzbaum_gross",
+   "name": "Deckenhoher Kratzbaum",
+   "gruppe": "kratzen_klettern",
+   "fuer": "katze",
+   "gut": "Standfest, mehrere Ebenen, Überblick über den Raum.",
+   "haken": "Braucht Platz. Die oberen Ebenen sind für alte Katzen ohne Zwischenstufen kaum erreichbar.",
+   "passt_zu": [
+    "kletterfreudig",
+    "neugierig"
+   ],
+   "passt_nicht_zu": [
+    "blind"
+   ],
+   "modell": "kratzbaum_gross",
+   "preis": 320,
+   "raeume": [
+    "wohnzimmer",
+    "schlafzimmer",
+    "arbeitszimmer"
+   ],
+   "nutzen": "kratzen",
+   "haltbar": 300
+  },
+  {
+   "id": "hunderampe",
+   "name": "Rampe",
+   "gruppe": "kratzen_klettern",
+   "fuer": "hund",
+   "gut": "Fürs Auto und fürs Sofa; schont Gelenke.",
+   "haken": "Muss in kleinen Schritten geübt werden (eigene Aktivität), sonst wird sie gemieden.",
+   "passt_zu": [
+    "senior",
+    "arthrose",
+    "gross",
+    "dreibeinig"
+   ],
+   "passt_nicht_zu": [
+    "kennt_kein_haus"
+   ],
+   "modell": "hunderampe",
+   "preis": 110,
+   "raeume": [
+    "wohnzimmer"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "hundepool",
+   "name": "Planschbecken",
+   "gruppe": "garten",
+   "fuer": "hund",
+   "gut": "Abkühlung im Sommer.",
+   "haken": "Wasserscheue Hunde machen einen Bogen darum; niemand wird hineingesetzt.",
+   "passt_zu": [
+    "wasserfreudig",
+    "hitzeempfindlich"
+   ],
+   "passt_nicht_zu": [
+    "wasserscheu"
+   ],
+   "modell": "hundepool",
+   "preis": 90,
+   "raeume": [
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": 120
+  },
+  {
+   "id": "sonnenschirm",
+   "name": "Sonnenschirm",
+   "gruppe": "garten",
+   "fuer": "beide",
+   "gut": "Schatten, wo keiner ist.",
+   "haken": "Flattert bei Wind.",
+   "passt_zu": [
+    "hitzeempfindlich",
+    "langes_fell",
+    "senior"
+   ],
+   "passt_nicht_zu": [
+    "geraeuschempfindlich"
+   ],
+   "modell": "sonnenschirm",
+   "preis": 80,
+   "raeume": [
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": 200
+  },
+  {
+   "id": "busch_dicht",
+   "name": "Dichter Busch",
+   "gruppe": "garten",
+   "fuer": "beide",
+   "gut": "Schatten und Versteck zugleich; oft ein Lieblingsplatz.",
+   "haken": "Wächst erst über einige Spieltage zur vollen Größe.",
+   "passt_zu": [
+    "vorsichtig",
+    "menschenscheu",
+    "hitzeempfindlich"
+   ],
+   "passt_nicht_zu": [],
+   "modell": "busch",
+   "preis": 60,
+   "raeume": [
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": null
+  },
+  {
+   "id": "hochbeet_kraeuter",
+   "name": "Hochbeet mit Katzengras und Kräutern",
+   "gruppe": "garten",
+   "fuer": "beide",
+   "gut": "Frisches Grün zum Knabbern, außerhalb der Reichweite grabender Pfoten.",
+   "haken": "Muss gegossen werden (kleine Handlung).",
+   "passt_zu": [],
+   "passt_nicht_zu": [],
+   "modell": "hochbeet",
+   "preis": 70,
+   "raeume": [
+    "garten"
+   ],
+   "nutzen": "schnueffeln",
+   "haltbar": 200
+  }
+ ]
+}

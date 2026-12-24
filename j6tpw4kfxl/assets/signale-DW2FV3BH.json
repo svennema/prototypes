@@ -1,0 +1,887 @@
+{
+ "fassung": 1,
+ "signale": [
+  {
+   "id": "h_gaehnen",
+   "art": "hund",
+   "titel": "Gähnen",
+   "text": "Weites Öffnen des Mauls, oft mit abgewandtem Kopf, in einer Lage, die nichts mit Schlaf zu tun hat.",
+   "bedeutet": "Der Hund will eine Lage entschärfen oder Spannung abbauen.",
+   "irrtum": "„Er ist müde“ oder „ihm ist langweilig“.",
+   "antwort": "Druck herausnehmen: Abstand geben, wegsehen, warten."
+  },
+  {
+   "id": "h_zuengeln",
+   "art": "hund",
+   "titel": "Züngeln",
+   "text": "Die Zunge fährt kurz über Nase oder Maul, ohne dass Futter im Spiel ist.",
+   "bedeutet": "Der Hund fühlt sich unwohl.",
+   "irrtum": "„Er hat Appetit“ oder wird gar nicht bemerkt.",
+   "antwort": "Aufhören mit dem, was man gerade tut; Abstand geben."
+  },
+  {
+   "id": "h_kopf_abwenden",
+   "art": "hund",
+   "titel": "Kopf abwenden",
+   "text": "Der Kopf dreht sich deutlich zur Seite, weg von Mensch oder Tier.",
+   "bedeutet": "Der Hund entschärft und zeigt Unsicherheit.",
+   "irrtum": "„Er ist stur“ oder „er ignoriert mich“.",
+   "antwort": "Selbst den Blick abwenden, nicht nachfassen."
+  },
+  {
+   "id": "h_blinzeln_blick_weich",
+   "art": "hund",
+   "titel": "Blinzeln, Blick abwenden",
+   "text": "Die Augen werden schmal, der Blick gleitet weg.",
+   "bedeutet": "Der Hund will keinen Konflikt.",
+   "irrtum": "„Er hat ein schlechtes Gewissen.“",
+   "antwort": "Nicht anstarren; seitlich stehen."
+  },
+  {
+   "id": "h_koerper_abwenden",
+   "art": "hund",
+   "titel": "Körper abwenden",
+   "text": "Der Hund dreht die Seite oder das Hinterteil zu.",
+   "bedeutet": "Er nimmt Spannung aus der Begegnung.",
+   "irrtum": "„Er zeigt mir die kalte Schulter.“",
+   "antwort": "Annehmen; selbst die Seite zeigen."
+  },
+  {
+   "id": "h_bogen_gehen",
+   "art": "hund",
+   "titel": "Im Bogen gehen",
+   "text": "Der Hund nähert sich nicht geradeaus, sondern in einer Kurve.",
+   "bedeutet": "Höfliche, konfliktarme Annäherung.",
+   "irrtum": "„Er trödelt“ oder „er will nicht herkommen“.",
+   "antwort": "Selbst Bögen gehen; frontale Annäherung vermeiden."
+  },
+  {
+   "id": "h_schuetteln",
+   "art": "hund",
+   "titel": "Sich schütteln",
+   "text": "Schütteln des ganzen Körpers, obwohl das Fell trocken ist.",
+   "bedeutet": "Der Hund schüttelt Stress ab; die Spannung lässt nach.",
+   "irrtum": "„Er ist nass“ oder „er hat Flöhe“.",
+   "antwort": "Kurz innehalten, ruhig loben, weitergehen."
+  },
+  {
+   "id": "h_pfote_heben",
+   "art": "hund",
+   "titel": "Pfote heben",
+   "text": "Eine Vorderpfote wird angehoben und gehalten.",
+   "bedeutet": "Beschwichtigung, oft wenn der Hund nicht ausweichen kann.",
+   "irrtum": "„Er gibt Pfötchen.“",
+   "antwort": "Platz schaffen, Ausweg öffnen."
+  },
+  {
+   "id": "h_boden_schnueffeln",
+   "art": "hund",
+   "titel": "Am Boden schnüffeln",
+   "text": "Plötzliches, ausdauerndes Schnüffeln, wenn etwas Aufregendes näher kommt.",
+   "bedeutet": "Der Hund ist überfordert und verschafft sich Zeit.",
+   "irrtum": "„Er hört nicht“ oder „er ist abgelenkt“.",
+   "antwort": "Zeit lassen, Abstand zur Ursache vergrößern."
+  },
+  {
+   "id": "h_erstarren",
+   "art": "hund",
+   "titel": "Erstarren",
+   "text": "Der Körper wird für einen Moment ganz still, die Muskeln fest.",
+   "bedeutet": "Hohe Anspannung; der Hund entscheidet gerade, wie es weitergeht.",
+   "irrtum": "„Jetzt ist er brav.“",
+   "antwort": "Sofort innehalten, Hand weg, Raum geben."
+  },
+  {
+   "id": "h_langsam_werden",
+   "art": "hund",
+   "titel": "Langsam werden",
+   "text": "Bewegungen wie in Zeitlupe, zögernde Schritte.",
+   "bedeutet": "Der Hund will beruhigen oder ist unsicher.",
+   "irrtum": "„Er bummelt mit Absicht.“",
+   "antwort": "Tempo anpassen, nicht ziehen oder rufen."
+  },
+  {
+   "id": "h_sich_kratzen",
+   "art": "hund",
+   "titel": "Sich plötzlich kratzen",
+   "text": "Kratzen an Hals oder Flanke mitten in einer Übung oder Begegnung.",
+   "bedeutet": "Übersprungshandlung bei innerem Zwiespalt.",
+   "irrtum": "„Es juckt eben.“",
+   "antwort": "Übung leichter machen oder Pause einlegen."
+  },
+  {
+   "id": "h_hecheln_ohne_hitze",
+   "art": "hund",
+   "titel": "Hecheln ohne Hitze",
+   "text": "Schnelles Hecheln, obwohl es weder warm ist noch Bewegung vorausging.",
+   "bedeutet": "Stress oder Unwohlsein; kann auch Schmerz sein.",
+   "irrtum": "„Er lacht.“",
+   "antwort": "Ruhe schaffen; hält es an, die Tierärztin fragen."
+  },
+  {
+   "id": "h_walauge",
+   "art": "hund",
+   "titel": "Walauge",
+   "text": "Der Kopf ist abgewandt, die Augen schauen zur Seite, sodass das Weiße sichtbar wird.",
+   "bedeutet": "Deutliches Unbehagen; oft kurz vor dem Drohen.",
+   "irrtum": "Wird meist übersehen oder für einen „lustigen Blick“ gehalten.",
+   "antwort": "Sofort aufhören und Abstand geben."
+  },
+  {
+   "id": "h_ohren_zurueck",
+   "art": "hund",
+   "titel": "Ohren zurückgelegt",
+   "text": "Die Ohren liegen eng am Kopf nach hinten.",
+   "bedeutet": "Unsicherheit oder Angst; bei lockerem Körper auch freundliche Unterordnung bei der Begrüßung.",
+   "irrtum": "„Er hat die Ohren angelegt, also ist er böse.“",
+   "antwort": "Den Rest des Körpers lesen: locker heißt freundlich, geduckt heißt Abstand."
+  },
+  {
+   "id": "h_rute_eingeklemmt",
+   "art": "hund",
+   "titel": "Eingeklemmte Rute",
+   "text": "Die Rute liegt zwischen den Hinterbeinen am Bauch.",
+   "bedeutet": "Angst.",
+   "irrtum": "„Er schämt sich.“",
+   "antwort": "Abstand, Rückzugsort freigeben, nichts verlangen."
+  },
+  {
+   "id": "h_geduckt",
+   "art": "hund",
+   "titel": "Geduckte Haltung",
+   "text": "Der Körper ist tief, das Gewicht liegt hinten, Blick und Ohren gehen nach unten und hinten.",
+   "bedeutet": "Angst; der Hund macht sich klein.",
+   "irrtum": "„Er weiß, dass er etwas falsch gemacht hat.“",
+   "antwort": "Sich abwenden, in die Hocke gehen, warten oder gehen."
+  },
+  {
+   "id": "h_zittern",
+   "art": "hund",
+   "titel": "Zittern",
+   "text": "Feines Zittern am ganzen Körper oder an den Beinen.",
+   "bedeutet": "Starke Angst, Kälte oder Schmerz.",
+   "irrtum": "„Ihm ist nur kalt.“",
+   "antwort": "Ursache suchen; bei Angst Rückzug ermöglichen, bei Zweifel die Tierärztin fragen."
+  },
+  {
+   "id": "h_rueckzug",
+   "art": "hund",
+   "titel": "Rückzug",
+   "text": "Der Hund geht von selbst in seinen Rückzugsort oder hinter ein Möbelstück.",
+   "bedeutet": "Er braucht Ruhe und sorgt selbst dafür.",
+   "irrtum": "„Er mag uns nicht.“",
+   "antwort": "Dort nie stören. Das ist die wichtigste Regel im Spiel."
+  },
+  {
+   "id": "h_futter_ablehnen",
+   "art": "hund",
+   "titel": "Futter ablehnen",
+   "text": "Der Hund nimmt selbst gutes Futter nicht oder spuckt es aus.",
+   "bedeutet": "Die Lage ist ihm zu viel; Stress geht vor Hunger.",
+   "irrtum": "„Er ist verwöhnt.“",
+   "antwort": "Abstand zur Ursache vergrößern; Futter später in Ruhe anbieten."
+  },
+  {
+   "id": "h_rueckenhaare",
+   "art": "hund",
+   "titel": "Aufgestellte Rückenhaare",
+   "text": "Das Fell an Nacken, Rücken oder Rutenansatz stellt sich auf.",
+   "bedeutet": "Hohe Erregung: Unsicherheit, Schreck oder Aufregung.",
+   "irrtum": "„Er ist aggressiv.“",
+   "antwort": "Ruhig bleiben, Abstand zur Ursache schaffen."
+  },
+  {
+   "id": "h_fiepen",
+   "art": "hund",
+   "titel": "Fiepen",
+   "text": "Hohe, leise Töne.",
+   "bedeutet": "Erregung, Unsicherheit, Erwartung oder Unbehagen.",
+   "irrtum": "„Er jammert, um seinen Willen zu bekommen.“",
+   "antwort": "Lage prüfen: Muss er hinaus, ist etwas zu viel, wartet er auf etwas?"
+  },
+  {
+   "id": "h_ruecken_unterwerfung",
+   "art": "hund",
+   "titel": "Auf den Rücken drehen, steif",
+   "text": "Der Hund legt sich auf den Rücken, der Körper ist fest, die Rute eingeklemmt, der Blick abgewandt.",
+   "bedeutet": "Starke Beschwichtigung aus Angst.",
+   "irrtum": "„Er will am Bauch gekrault werden.“",
+   "antwort": "Nicht anfassen. Aufrichten, zurücktreten, warten."
+  },
+  {
+   "id": "h_wachsam",
+   "art": "hund",
+   "titel": "Wachsame Haltung",
+   "text": "Gewicht nach vorn, Kopf hoch, Ohren nach vorn, Rute angehoben und ruhig.",
+   "bedeutet": "Der Hund hat etwas bemerkt und sammelt Information.",
+   "irrtum": "„Gleich geht er los.“",
+   "antwort": "Mit ihm schauen, Abstand halten, Blick zu dir belohnen."
+  },
+  {
+   "id": "h_wedeln_hoch_steif",
+   "art": "hund",
+   "titel": "Hohes, schnelles Wedeln",
+   "text": "Die Rute steht hoch und schwingt in kleinen, schnellen Ausschlägen; der Körper ist fest.",
+   "bedeutet": "Hohe Erregung und oft Unsicherheit; keine Einladung.",
+   "irrtum": "„Er wedelt, also freut er sich.“",
+   "antwort": "Nicht anfassen; Abstand geben, Lage beruhigen."
+  },
+  {
+   "id": "h_wedeln_tief",
+   "art": "hund",
+   "titel": "Tiefes, langsames Wedeln",
+   "text": "Die Rute hängt tief und pendelt langsam, oft nur die Spitze.",
+   "bedeutet": "Der Hund beruhigt sich oder sein Gegenüber; vorsichtige Kontaktaufnahme.",
+   "irrtum": "„Er freut sich riesig.“",
+   "antwort": "Ruhig bleiben, seitlich hinhocken, den Hund kommen lassen."
+  },
+  {
+   "id": "h_fixieren",
+   "art": "hund",
+   "titel": "Fixieren",
+   "text": "Starrer Blick auf ein Ziel, der Körper ganz angespannt.",
+   "bedeutet": "Drohen oder jagdliches Fixieren.",
+   "irrtum": "„Er schaut nur interessiert.“",
+   "antwort": "Blick unterbrechen durch Abstand oder Sichtschutz; nie dazwischengreifen."
+  },
+  {
+   "id": "h_knurren",
+   "art": "hund",
+   "titel": "Knurren",
+   "text": "Tiefer, anhaltender Ton.",
+   "bedeutet": "Deutliche Bitte um Abstand.",
+   "irrtum": "„Das darf er nicht, das muss man ihm abgewöhnen.“",
+   "antwort": "Abstand geben und die Ursache merken. Knurren wird im Spiel nie getadelt."
+  },
+  {
+   "id": "h_zaehne_zeigen",
+   "art": "hund",
+   "titel": "Zähne zeigen",
+   "text": "Die Lefzen ziehen sich hoch, die Vorderzähne werden sichtbar.",
+   "bedeutet": "Ernste Warnung.",
+   "irrtum": "„Er grinst.“",
+   "antwort": "Sofort Abstand; später überlegen, was zu viel war."
+  },
+  {
+   "id": "h_ueber_futter_stehen",
+   "art": "hund",
+   "titel": "Über dem Futter erstarren",
+   "text": "Der Hund steht steif über Napf, Kauartikel oder Liegeplatz, der Kopf bleibt tief, das Fressen stockt.",
+   "bedeutet": "Er fürchtet, dass ihm etwas genommen wird.",
+   "irrtum": "„Er ist dominant.“",
+   "antwort": "Weggehen und in Ruhe fressen lassen. Nie den Napf wegnehmen, um zu „üben“."
+  },
+  {
+   "id": "h_abschnappen",
+   "art": "hund",
+   "titel": "In die Luft schnappen",
+   "text": "Ein schnelles Schnappen ohne Berührung.",
+   "bedeutet": "Letzte Warnung, wenn vorherige Signale übersehen wurden.",
+   "irrtum": "„Er hat gebissen.“",
+   "antwort": "Abstand und Ruhe. Die Hundetrainerin hilft, die Signale davor zu erkennen. Im Spiel wird dabei niemand verletzt."
+  },
+  {
+   "id": "h_vorstehen",
+   "art": "hund",
+   "titel": "Vorstehen",
+   "text": "Der Hund friert in der Bewegung ein, die Nase zeigt auf ein Ziel, oft ist eine Vorderpfote angewinkelt.",
+   "bedeutet": "Jagdliches Anzeigen; bei Jagdhundtypen angelegt.",
+   "irrtum": "„Er hat Angst“ oder „er will Pfote geben“.",
+   "antwort": "Ruhig warten; jeder Blick zu dir wird belohnt. Leine bleibt dran."
+  },
+  {
+   "id": "h_scharren",
+   "art": "hund",
+   "titel": "Scharren nach dem Lösen",
+   "text": "Die Hinterbeine werfen Erde oder Gras nach hinten.",
+   "bedeutet": "Markieren mit Duft und Spur.",
+   "irrtum": "„Er will es verbuddeln wie eine Katze.“",
+   "antwort": "Nichts; einen Schritt zur Seite gehen."
+  },
+  {
+   "id": "h_entspannt",
+   "art": "hund",
+   "titel": "Lockere Haltung",
+   "text": "Gewicht gleichmäßig verteilt, Rute waagrecht bis hängend, weiche Bewegungen.",
+   "bedeutet": "Der Hund fühlt sich sicher.",
+   "irrtum": "Wird für selbstverständlich gehalten und nicht bemerkt.",
+   "antwort": "Genau jetzt ist Raum für Angebote: Spiel, Übung, Nähe."
+  },
+  {
+   "id": "h_wedeln_locker",
+   "art": "hund",
+   "titel": "Lockeres, weites Wedeln",
+   "text": "Die Rute schwingt breit auf mittlerer Höhe, die Hüfte schwingt mit.",
+   "bedeutet": "Freundliche Erregung, Freude.",
+   "irrtum": "„Jedes Wedeln sieht so aus.“ Der Unterschied liegt im lockeren Körper.",
+   "antwort": "Freundlich begrüßen; Nähe anbieten."
+  },
+  {
+   "id": "h_vorderkoerpertief",
+   "art": "hund",
+   "titel": "Vorderkörpertiefstellung",
+   "text": "Vorderbeine gestreckt am Boden, Hinterteil oben, oft mit Hüpfern.",
+   "bedeutet": "Spielaufforderung.",
+   "irrtum": "„Er will angreifen“ oder „er verbeugt sich“.",
+   "antwort": "Mitspielen, wenn es passt; selbst kurz in die Knie gehen."
+  },
+  {
+   "id": "h_spielhuepfer",
+   "art": "hund",
+   "titel": "Spielhüpfer",
+   "text": "Kleine Sprünge mit gestreckten Vorderbeinen, übertriebene, federnde Bewegungen.",
+   "bedeutet": "Spielstimmung.",
+   "irrtum": "„Er dreht durch.“",
+   "antwort": "Spiel annehmen, nach kurzer Zeit eine Pause einbauen."
+  },
+  {
+   "id": "h_begruessungsstrecken",
+   "art": "hund",
+   "titel": "Begrüßungsstrecken",
+   "text": "Der Hund streckt sich lang nach vorn, wenn eine vertraute Person kommt.",
+   "bedeutet": "Entspannte, freundliche Begrüßung.",
+   "irrtum": "„Er ist gerade erst aufgewacht.“",
+   "antwort": "Ruhig begrüßen."
+  },
+  {
+   "id": "h_anlehnen",
+   "art": "hund",
+   "titel": "Anlehnen",
+   "text": "Der Hund lehnt Schulter oder Flanke an dein Bein.",
+   "bedeutet": "Nähe suchen, Sicherheit holen.",
+   "irrtum": "„Er will dominieren.“",
+   "antwort": "Stehen bleiben; eine ruhige Hand an der Schulter, wenn er bleibt."
+  },
+  {
+   "id": "h_kinn_ablegen",
+   "art": "hund",
+   "titel": "Kinn ablegen",
+   "text": "Der Hund legt das Kinn auf dein Knie, deinen Fuß oder die Sofakante.",
+   "bedeutet": "Vertrauen und Ruhe; Kontakt ohne Forderung.",
+   "irrtum": "„Er bettelt.“",
+   "antwort": "Ruhig bleiben, langsam streicheln oder einfach lassen."
+  },
+  {
+   "id": "h_anstupsen",
+   "art": "hund",
+   "titel": "Anstupsen",
+   "text": "Die Nase stupst Hand oder Bein.",
+   "bedeutet": "Kontaktaufnahme: Der Hund möchte etwas, oft Nähe oder Fortsetzung.",
+   "irrtum": "„Er ist aufdringlich.“",
+   "antwort": "Antworten; beim Streicheln ist es das „bitte weiter“."
+  },
+  {
+   "id": "h_pfote_auflegen",
+   "art": "hund",
+   "titel": "Pfote auflegen",
+   "text": "Eine Pfote liegt auf deinem Arm oder Bein.",
+   "bedeutet": "Kontaktaufnahme, Bitte um Aufmerksamkeit.",
+   "irrtum": "Wird mit dem beschwichtigenden Pfoteheben verwechselt.",
+   "antwort": "Antworten, wenn es passt; sonst ruhig ein anderes Angebot machen."
+  },
+  {
+   "id": "h_weicher_blick",
+   "art": "hund",
+   "titel": "Von sich aus ansehen",
+   "text": "Der Hund sucht mit weichem Blick und lockerem Körper deinen Blick.",
+   "bedeutet": "Kontakt und Rückfrage: „Was machen wir?“",
+   "irrtum": "Wird mit dem starren Fixieren verwechselt.",
+   "antwort": "Freundlich antworten, belohnen. Grundlage für jedes Training."
+  },
+  {
+   "id": "h_folgen",
+   "art": "hund",
+   "titel": "Von Raum zu Raum folgen",
+   "text": "Der Hund wechselt den Raum, wenn du ihn wechselst, und legt sich in Sichtweite.",
+   "bedeutet": "Bindung entsteht; bei Unruhe auch Unsicherheit beim Alleinsein.",
+   "irrtum": "„Er kontrolliert mich.“",
+   "antwort": "Annehmen; Alleinbleiben später in kleinen Schritten üben."
+  },
+  {
+   "id": "h_seufzen",
+   "art": "hund",
+   "titel": "Seufzen beim Hinlegen",
+   "text": "Ein tiefes Ausatmen, der Kopf sinkt auf die Pfoten.",
+   "bedeutet": "Der Hund lässt los und kommt zur Ruhe.",
+   "irrtum": "„Er ist enttäuscht.“",
+   "antwort": "Nichts tun."
+  },
+  {
+   "id": "h_seitenlage",
+   "art": "hund",
+   "titel": "Auf der Seite schlafen",
+   "text": "Der Hund liegt gestreckt auf der Seite, die Beine locker.",
+   "bedeutet": "Er fühlt sich sicher genug, um tief zu schlafen.",
+   "irrtum": "–",
+   "antwort": "Schlafen lassen."
+  },
+  {
+   "id": "h_bauch_oben_schlaf",
+   "art": "hund",
+   "titel": "Auf dem Rücken schlafen",
+   "text": "Der Hund schläft mit dem Bauch nach oben, die Beine fallen zur Seite.",
+   "bedeutet": "Tiefe Entspannung.",
+   "irrtum": "Wird mit der steifen Rückenlage aus Angst verwechselt.",
+   "antwort": "Schlafen lassen."
+  },
+  {
+   "id": "h_rennflitzen",
+   "art": "hund",
+   "titel": "Rennflitzen",
+   "text": "Der Hund rast plötzlich in Kreisen, mit rundem Rücken und tiefem Hinterteil.",
+   "bedeutet": "Überschäumende Energie oder Erleichterung, oft nach dem Baden oder am Abend.",
+   "irrtum": "„Er ist verrückt geworden.“",
+   "antwort": "Platz machen und zusehen."
+  },
+  {
+   "id": "h_kopf_schief",
+   "art": "hund",
+   "titel": "Kopf schief legen",
+   "text": "Der Kopf neigt sich bei einem Geräusch zur Seite.",
+   "bedeutet": "Der Hund hört genau hin.",
+   "irrtum": "„Er versteht jedes Wort.“",
+   "antwort": "Freuen."
+  },
+  {
+   "id": "h_hand_lecken",
+   "art": "hund",
+   "titel": "Hand lecken",
+   "text": "Ruhiges Lecken an Hand oder Arm.",
+   "bedeutet": "Kontaktpflege; manchmal auch Beschwichtigung.",
+   "irrtum": "„Küsschen.“",
+   "antwort": "Zulassen oder die Hand ruhig wegnehmen; auf den Rest des Körpers achten."
+  },
+  {
+   "id": "h_spielzeug_bringen",
+   "art": "hund",
+   "titel": "Etwas bringen",
+   "text": "Der Hund trägt ein Spielzeug oder einen Gegenstand zu dir und bleibt locker stehen.",
+   "bedeutet": "Kontaktangebot oder Spielangebot.",
+   "irrtum": "„Er will es mir schenken“ oder „er will es verteidigen“.",
+   "antwort": "Annehmen, kurz spielen oder tauschen."
+  },
+  {
+   "id": "k_schwanz_hoch",
+   "art": "katze",
+   "titel": "Schwanz senkrecht nach oben",
+   "text": "Die Katze kommt mit aufgestelltem Schwanz auf dich zu.",
+   "bedeutet": "Freundliche Begrüßung.",
+   "irrtum": "Wird mit dem gesträubten Schwanz verwechselt.",
+   "antwort": "Hand zum Beschnuppern anbieten, leise ansprechen."
+  },
+  {
+   "id": "k_schwanz_haken",
+   "art": "katze",
+   "titel": "Schwanz hoch mit Haken",
+   "text": "Der aufgestellte Schwanz ist an der Spitze leicht gebogen.",
+   "bedeutet": "Freundliche, entspannte Begrüßung.",
+   "irrtum": "–",
+   "antwort": "Begrüßen; sie hat den ersten Schritt gemacht."
+  },
+  {
+   "id": "k_schwanz_zittern",
+   "art": "katze",
+   "titel": "Hoher Schwanz, der zittert",
+   "text": "Der aufgestellte Schwanz vibriert kurz, oft bei der Begrüßung.",
+   "bedeutet": "Freudige Erregung.",
+   "irrtum": "„Sie markiert gerade.“",
+   "antwort": "Begrüßen."
+  },
+  {
+   "id": "k_schwanzspitze_zuckt",
+   "art": "katze",
+   "titel": "Schwanzspitze zuckt",
+   "text": "Nur das Ende des Schwanzes bewegt sich.",
+   "bedeutet": "Aufmerksamkeit oder beginnende Anspannung.",
+   "irrtum": "„Sie wedelt, also freut sie sich.“",
+   "antwort": "Lage prüfen: beim Lauern normal, beim Streicheln ein Zeichen zum Aufhören."
+  },
+  {
+   "id": "k_schwanz_peitscht",
+   "art": "katze",
+   "titel": "Schwanz peitscht",
+   "text": "Der ganze Schwanz schlägt hin und her.",
+   "bedeutet": "Deutliche Anspannung oder Unruhe.",
+   "irrtum": "„Wie beim Hund: Sie freut sich.“",
+   "antwort": "Aufhören, Abstand geben."
+  },
+  {
+   "id": "k_schwanz_gestraeubt",
+   "art": "katze",
+   "titel": "Gesträubter Schwanz",
+   "text": "Der Schwanz ist dick aufgeplustert.",
+   "bedeutet": "Schreck oder Bedrohung; die Katze macht sich groß.",
+   "irrtum": "„Sie ist angriffslustig.“",
+   "antwort": "Abstand, ruhig bleiben, Rückzugsweg freihalten."
+  },
+  {
+   "id": "k_schwanz_eingezogen",
+   "art": "katze",
+   "titel": "Schwanz tief oder eingezogen",
+   "text": "Der Schwanz liegt eng am Körper oder unter dem Bauch.",
+   "bedeutet": "Angst, Unsicherheit.",
+   "irrtum": "–",
+   "antwort": "Nichts verlangen; Raum und Versteck lassen."
+  },
+  {
+   "id": "k_schwanz_um_pfoten",
+   "art": "katze",
+   "titel": "Schwanz um die Pfoten gelegt",
+   "text": "Die Katze sitzt aufrecht, der Schwanz liegt ordentlich um die Vorderpfoten.",
+   "bedeutet": "Abwartende Ruhe: aufmerksam, aber zurückhaltend.",
+   "irrtum": "„Sie ist völlig entspannt.“",
+   "antwort": "Zeit lassen; langsam blinzeln."
+  },
+  {
+   "id": "k_schwanz_um_bein",
+   "art": "katze",
+   "titel": "Schwanz um dein Bein",
+   "text": "Im Vorbeigehen legt sich der Schwanz um dein Bein.",
+   "bedeutet": "Freundlicher Kontakt.",
+   "irrtum": "–",
+   "antwort": "Stehen bleiben, annehmen."
+  },
+  {
+   "id": "k_ohren_vorn",
+   "art": "katze",
+   "titel": "Ohren nach vorn, locker",
+   "text": "Die Ohren stehen aufrecht und zeigen leicht nach vorn.",
+   "bedeutet": "Die Katze ist entspannt und interessiert.",
+   "irrtum": "–",
+   "antwort": "Guter Moment für ein Angebot."
+  },
+  {
+   "id": "k_ohren_seitlich",
+   "art": "katze",
+   "titel": "Ohren seitlich",
+   "text": "Die Ohren drehen sich zur Seite und werden flach, wie Tragflächen.",
+   "bedeutet": "Unbehagen, Stress, beginnende Angst.",
+   "irrtum": "Wird übersehen, weil die Katze noch still sitzt.",
+   "antwort": "Aufhören, Abstand geben."
+  },
+  {
+   "id": "k_ohren_flach",
+   "art": "katze",
+   "titel": "Ohren flach nach hinten",
+   "text": "Die Ohren liegen eng am Kopf.",
+   "bedeutet": "Angst oder Abwehr.",
+   "irrtum": "„Sie ist böse.“",
+   "antwort": "Abstand und Rückzugsweg; nicht ansehen."
+  },
+  {
+   "id": "k_ohr_dreht",
+   "art": "katze",
+   "titel": "Ein Ohr dreht sich",
+   "text": "Ein Ohr schwenkt zu einem Geräusch, während die Katze scheinbar döst.",
+   "bedeutet": "Sie hört zu und behält die Umgebung im Blick.",
+   "irrtum": "„Sie schläft fest.“",
+   "antwort": "Nichts; leise bleiben."
+  },
+  {
+   "id": "k_blinzeln_langsam",
+   "art": "katze",
+   "titel": "Langsames Blinzeln",
+   "text": "Die Augen schließen und öffnen sich langsam, der Blick ist weich.",
+   "bedeutet": "Entspannung; ein freundliches Zeichen.",
+   "irrtum": "„Sie ist müde.“",
+   "antwort": "Langsam zurückblinzeln und den Blick abwenden."
+  },
+  {
+   "id": "k_pupillen_gross",
+   "art": "katze",
+   "titel": "Weit geöffnete Augen, große Pupillen",
+   "text": "Die Augen sind rund, die Pupillen groß, obwohl es hell ist.",
+   "bedeutet": "Stress oder starke Erregung; im Spiel auch Jagdfieber.",
+   "irrtum": "„Sie schaut so niedlich.“",
+   "antwort": "Lage lesen: beim Jagdspiel in Ordnung, sonst Abstand."
+  },
+  {
+   "id": "k_starren",
+   "art": "katze",
+   "titel": "Starren",
+   "text": "Unbewegter, harter Blick auf ein Gegenüber.",
+   "bedeutet": "Anspannung; unter Katzen eine Drohung.",
+   "irrtum": "„Sie ist neugierig.“",
+   "antwort": "Selbst nicht starren; blinzeln und wegsehen."
+  },
+  {
+   "id": "k_wegsehen",
+   "art": "katze",
+   "titel": "Wegsehen",
+   "text": "Die Katze wendet Blick und Kopf ab, bleibt aber sitzen.",
+   "bedeutet": "Sie vermeidet Konflikt und zeigt, dass sie nichts will.",
+   "irrtum": "„Sie ignoriert mich mit Absicht.“",
+   "antwort": "Ebenfalls wegsehen; nichts fordern."
+  },
+  {
+   "id": "k_ducken",
+   "art": "katze",
+   "titel": "Geduckt am Boden",
+   "text": "Der Körper ist flach, die Beine sind untergezogen, der Kopf tief.",
+   "bedeutet": "Angst; die Katze ist bereit zu fliehen.",
+   "irrtum": "„Sie lauert.“",
+   "antwort": "Abstand, Fluchtweg freihalten, Raum verlassen."
+  },
+  {
+   "id": "k_erstarren",
+   "art": "katze",
+   "titel": "Erstarren",
+   "text": "Die Katze hält mitten in der Bewegung an.",
+   "bedeutet": "Unsicherheit; sie prüft die Lage.",
+   "irrtum": "„Sie ist ruhig.“",
+   "antwort": "Selbst stillhalten und warten."
+  },
+  {
+   "id": "k_verstecken",
+   "art": "katze",
+   "titel": "Verstecken",
+   "text": "Die Katze bleibt unter dem Bett, im Schrank oder in der Höhle.",
+   "bedeutet": "Sie braucht Sicherheit und Zeit.",
+   "irrtum": "„Sie muss da raus, sonst gewöhnt sie sich nie.“",
+   "antwort": "Nie hervorholen. Futter, Wasser und Toilette in die Nähe, dann gehen."
+  },
+  {
+   "id": "k_buckel",
+   "art": "katze",
+   "titel": "Buckel mit gesträubtem Fell",
+   "text": "Runder Rücken, die Katze steht seitlich, Fell und Schwanz sind gesträubt.",
+   "bedeutet": "Sie fühlt sich bedroht und will Abstand.",
+   "irrtum": "„Sie greift gleich an.“",
+   "antwort": "Zurückweichen, Blick abwenden."
+  },
+  {
+   "id": "k_fauchen",
+   "art": "katze",
+   "titel": "Fauchen",
+   "text": "Zischender Laut mit offenem Maul.",
+   "bedeutet": "Deutliche Bitte um Abstand.",
+   "irrtum": "„Sie ist bösartig.“",
+   "antwort": "Abstand geben. Fauchen wird nie getadelt; bei einer Zusammenführung ist es am Anfang normal."
+  },
+  {
+   "id": "k_knurren",
+   "art": "katze",
+   "titel": "Knurren",
+   "text": "Tiefer, rollender Ton.",
+   "bedeutet": "Ernste Warnung.",
+   "irrtum": "–",
+   "antwort": "Abstand, Ursache merken."
+  },
+  {
+   "id": "k_pfotenhieb",
+   "art": "katze",
+   "titel": "Pfotenhieb",
+   "text": "Schneller Schlag mit der Vorderpfote, oft ohne Krallen.",
+   "bedeutet": "Warnung: bis hierher.",
+   "irrtum": "„Sie spielt.“",
+   "antwort": "Hand zurück, Pause. Im Spiel wird dabei niemand verletzt."
+  },
+  {
+   "id": "k_fell_zuckt",
+   "art": "katze",
+   "titel": "Rückenfell zuckt",
+   "text": "Beim Streicheln läuft ein Zucken über den Rücken.",
+   "bedeutet": "Es wird zu viel; die Katze ist überreizt.",
+   "irrtum": "Wird fast immer übersehen.",
+   "antwort": "Sofort aufhören."
+  },
+  {
+   "id": "k_kopf_zur_hand",
+   "art": "katze",
+   "titel": "Kopf dreht sich zur Hand",
+   "text": "Beim Streicheln dreht sich der Kopf schnell zur streichelnden Hand.",
+   "bedeutet": "Vorstufe zum Schnappen oder Pfotenhieb.",
+   "irrtum": "„Sie will schmusen.“",
+   "antwort": "Hand ruhig wegnehmen, Pause."
+  },
+  {
+   "id": "k_putzen_ploetzlich",
+   "art": "katze",
+   "titel": "Plötzliches kurzes Putzen",
+   "text": "Die Katze leckt sich mitten in einer unklaren Lage hastig über Flanke oder Schulter.",
+   "bedeutet": "Übersprungshandlung; sie sortiert sich.",
+   "irrtum": "„Sie ist eben reinlich.“",
+   "antwort": "Einen Moment Ruhe geben."
+  },
+  {
+   "id": "k_brotlaib",
+   "art": "katze",
+   "titel": "Pfoten untergeschlagen",
+   "text": "Die Katze liegt auf dem Bauch, alle Pfoten sind unter dem Körper verborgen.",
+   "bedeutet": "Ruhe; sie rechnet nicht damit, schnell aufspringen zu müssen. Bei steifem Körper und schmalen Augen kann es auch Unwohlsein sein.",
+   "irrtum": "„So liegt sie immer, das heißt nichts.“",
+   "antwort": "Ruhen lassen; fällt es zusammen mit wenig Fressen auf, die Tierärztin fragen."
+  },
+  {
+   "id": "k_seitenlage",
+   "art": "katze",
+   "titel": "Gestreckt auf der Seite",
+   "text": "Die Katze liegt lang ausgestreckt, die Beine von sich.",
+   "bedeutet": "Sie fühlt sich sicher.",
+   "irrtum": "–",
+   "antwort": "Schlafen lassen."
+  },
+  {
+   "id": "k_bauch_oben",
+   "art": "katze",
+   "titel": "Schlafen mit dem Bauch nach oben",
+   "text": "Die Katze schläft auf dem Rücken.",
+   "bedeutet": "Tiefe Entspannung.",
+   "irrtum": "„Jetzt darf ich den Bauch kraulen.“",
+   "antwort": "Ansehen, nicht anfassen."
+  },
+  {
+   "id": "k_rollen",
+   "art": "katze",
+   "titel": "Auf den Rücken rollen",
+   "text": "Die Katze wirft sich vor dir auf die Seite oder den Rücken und räkelt sich.",
+   "bedeutet": "Wohlbefinden und Begrüßung.",
+   "irrtum": "„Sie will am Bauch gekrault werden.“ Meist nicht.",
+   "antwort": "Freundlich ansprechen, höchstens Kopf oder Wange streicheln."
+  },
+  {
+   "id": "k_strecken",
+   "art": "katze",
+   "titel": "Strecken",
+   "text": "Langes Strecken der Vorderbeine, dann des Rückens.",
+   "bedeutet": "Entspannung nach dem Ruhen.",
+   "irrtum": "–",
+   "antwort": "Nichts; oft folgt eine Annäherung."
+  },
+  {
+   "id": "k_gaehnen",
+   "art": "katze",
+   "titel": "Gähnen",
+   "text": "Weites Öffnen des Mauls.",
+   "bedeutet": "Entspannung beim Aufwachen; in angespannter Lage auch Abbau von Spannung.",
+   "irrtum": "–",
+   "antwort": "Nichts."
+  },
+  {
+   "id": "k_lauern",
+   "art": "katze",
+   "titel": "Lauern mit wackelndem Hinterteil",
+   "text": "Tief geduckt, Blick auf die „Beute“, das Hinterteil wackelt kurz vor dem Sprung.",
+   "bedeutet": "Jagdspiel.",
+   "irrtum": "Wird mit ängstlichem Ducken verwechselt; der Unterschied: Ohren nach vorn, Körper gespannt nach vorn.",
+   "antwort": "Die Beute fangen lassen."
+  },
+  {
+   "id": "k_von_oben_beobachten",
+   "art": "katze",
+   "titel": "Von oben beobachten",
+   "text": "Die Katze sitzt erhöht und sieht dem Geschehen zu.",
+   "bedeutet": "Sie nimmt teil und fühlt sich dabei sicher.",
+   "irrtum": "„Sie will nichts mit uns zu tun haben.“",
+   "antwort": "Lassen; erhöhte Plätze anbieten."
+  },
+  {
+   "id": "k_schnurren",
+   "art": "katze",
+   "titel": "Schnurren",
+   "text": "Gleichmäßiges, tiefes Brummen.",
+   "bedeutet": "Meist Wohlbefinden, wenn der Körper locker ist.",
+   "irrtum": "„Schnurren heißt immer: Mir geht es gut.“ Katzen schnurren auch bei Stress, in der Praxis oder bei Schmerzen.",
+   "antwort": "Den Körper mitlesen. Locker: genießen. Angespannt: Ruhe geben, bei Zweifel die Tierärztin fragen."
+  },
+  {
+   "id": "k_treteln",
+   "art": "katze",
+   "titel": "Treteln",
+   "text": "Die Vorderpfoten treten abwechselnd auf eine weiche Unterlage.",
+   "bedeutet": "Zusammen mit Schnurren meist Behagen; ein Verhalten aus der Säugezeit.",
+   "irrtum": "„Sie knetet den Platz zurecht.“",
+   "antwort": "Zulassen."
+  },
+  {
+   "id": "k_koepfchen_geben",
+   "art": "katze",
+   "titel": "Köpfchen geben",
+   "text": "Die Katze stößt mit Stirn oder Wange an deine Hand, dein Bein oder dein Gesicht.",
+   "bedeutet": "Freundlicher Kontakt; sie hinterlässt dabei ihren Duft.",
+   "irrtum": "„Sie will nur Futter.“",
+   "antwort": "Hand hinhalten, Wange oder Stirn streicheln."
+  },
+  {
+   "id": "k_flanke_reiben",
+   "art": "katze",
+   "titel": "An den Beinen entlangstreichen",
+   "text": "Die Katze streicht mit Flanke und Schwanz an dir vorbei.",
+   "bedeutet": "Begrüßung und Duftaustausch.",
+   "irrtum": "„Sie bettelt.“",
+   "antwort": "Stehen bleiben, ansprechen."
+  },
+  {
+   "id": "k_wange_reiben",
+   "art": "katze",
+   "titel": "Wange an Gegenständen reiben",
+   "text": "Die Katze reibt die Wange an Türrahmen, Möbelkanten, der Transportbox.",
+   "bedeutet": "Sie markiert den Ort als vertraut.",
+   "irrtum": "„Es juckt sie.“",
+   "antwort": "Freuen: Das Revier wird ihres."
+  },
+  {
+   "id": "k_nasenkuss",
+   "art": "katze",
+   "titel": "Nase an den Finger",
+   "text": "Die Katze streckt den Hals und berührt mit der Nase deinen hingehaltenen Finger.",
+   "bedeutet": "Vorsichtige Begrüßung, Geruchsprüfung.",
+   "irrtum": "„Jetzt kann ich sie streicheln.“ Noch nicht unbedingt.",
+   "antwort": "Finger ruhig halten; die Katze entscheidet über den nächsten Schritt."
+  },
+  {
+   "id": "k_gurren",
+   "art": "katze",
+   "titel": "Gurren",
+   "text": "Kurzer, rollender, heller Laut bei der Begrüßung.",
+   "bedeutet": "Freundliche Ansprache.",
+   "irrtum": "–",
+   "antwort": "Antworten, begrüßen."
+  },
+  {
+   "id": "k_schnattern",
+   "art": "katze",
+   "titel": "Schnattern am Fenster",
+   "text": "Schnelles Klappern des Kiefers beim Anblick von Vögeln.",
+   "bedeutet": "Jagdliche Erregung.",
+   "irrtum": "„Sie friert“ oder „sie ist krank“.",
+   "antwort": "Zusehen; danach ein Jagdspiel anbieten."
+  },
+  {
+   "id": "k_kratzen_begruessung",
+   "art": "katze",
+   "titel": "Kratzen bei deiner Rückkehr",
+   "text": "Die Katze läuft zum Kratzbaum und kratzt ausgiebig, wenn du heimkommst.",
+   "bedeutet": "Erregung abbauen und Revier markieren.",
+   "irrtum": "„Sie macht das, um mich zu ärgern.“",
+   "antwort": "Nichts; ein Kratzangebot nahe der Tür hilft."
+  },
+  {
+   "id": "k_mensch_putzen",
+   "art": "katze",
+   "titel": "Dich putzen",
+   "text": "Die Katze leckt über deine Hand oder dein Haar.",
+   "bedeutet": "Soziale Fellpflege wie unter vertrauten Katzen.",
+   "irrtum": "–",
+   "antwort": "Zulassen, solange es angenehm ist."
+  },
+  {
+   "id": "k_spielzeug_bringen",
+   "art": "katze",
+   "titel": "Beute bringen",
+   "text": "Die Katze trägt ein Spielzeug herbei und legt es ab, oft mit einem Laut.",
+   "bedeutet": "Sie hat „Beute“ gemacht und bringt sie an einen sicheren Ort.",
+   "irrtum": "„Ein Geschenk für mich.“",
+   "antwort": "Ruhig anerkennen; vielleicht eine Spielrunde."
+  },
+  {
+   "id": "k_folgen",
+   "art": "katze",
+   "titel": "Von Raum zu Raum folgen",
+   "text": "Die Katze taucht dort auf, wo du bist, und legt sich in Sichtweite.",
+   "bedeutet": "Sie sucht deine Nähe auf ihre Art.",
+   "irrtum": "„Sie will nur Futter.“",
+   "antwort": "Annehmen, ohne sie zu bedrängen."
+  }
+ ]
+}

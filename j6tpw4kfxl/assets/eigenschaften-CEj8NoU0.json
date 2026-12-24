@@ -1,0 +1,557 @@
+{
+ "fassung": 1,
+ "eigenschaften": {
+  "vorsichtig": {
+   "titel": "Vorsichtig",
+   "text": "Prüft Neues erst aus der Entfernung und nähert sich in eigenem Tempo.",
+   "zeichen": "Gestreckter Hals bei zurückverlagertem Gewicht, Bogenlaufen, Schnüffeln aus Abstand. Katze: geduckter Gang, Blick aus dem Versteck."
+  },
+  "menschenscheu": {
+   "titel": "Scheu gegenüber Menschen",
+   "text": "Hatte wenig oder keinen guten Kontakt zu Menschen und hält Abstand.",
+   "zeichen": "Hund: Blick, Ohren und Gewicht nach hinten und unten, Rute tief oder eingeklemmt, Züngeln. Katze: Ohren seitlich, große Pupillen, bleibt im Versteck."
+  },
+  "neugierig": {
+   "titel": "Neugierig",
+   "text": "Untersucht Räume, Taschen und Geräusche von sich aus.",
+   "zeichen": "Ohren nach vorn, lockere Haltung, Nase voran. Katze: Schwanz aufrecht, Spitze leicht gebogen."
+  },
+  "verfressen": {
+   "titel": "Verfressen",
+   "text": "Futter ist sehr wichtig und ein starker Antrieb.",
+   "zeichen": "Folgt jeder Bewegung Richtung Küche, sucht den Boden ab, wartet am Napf lange vor der Futterzeit."
+  },
+  "anhaenglich": {
+   "titel": "Anhänglich",
+   "text": "Sucht von sich aus Nähe und bleibt gern im selben Raum.",
+   "zeichen": "Hund: folgt von Zimmer zu Zimmer, legt sich mit Körperkontakt ab. Katze: Köpfchengeben, Schwanz aufrecht bei der Begrüßung."
+  },
+  "eigenstaendig": {
+   "titel": "Eigenständig",
+   "text": "Trifft Entscheidungen selbst und fragt selten nach.",
+   "zeichen": "Geht eigene Wege, liegt gern mit Abstand, schaut bei Ansprache kurz hin und macht weiter."
+  },
+  "geraeuschempfindlich": {
+   "titel": "Geräuschempfindlich",
+   "text": "Reagiert stark auf laute oder plötzliche Geräusche.",
+   "zeichen": "Zusammenzucken, Ohren zurück, Hecheln ohne Anstrengung, Zittern, Rückzug an enge Orte. Katze: flach an den Boden, verschwindet."
+  },
+  "jagdlich_motiviert": {
+   "titel": "Jagdlich motiviert",
+   "text": "Bewegung, Wildgeruch oder Spuren lösen starkes Hetzen oder Stöbern aus.",
+   "zeichen": "Erstarren mit angehobener Pfote, fixierender Blick, Nase am Boden mit hoher Rute, plötzliches Losstarten."
+  },
+  "verspielt": {
+   "titel": "Verspielt",
+   "text": "Spielt gern, mit Menschen oder mit Dingen.",
+   "zeichen": "Hund: Vorderkörper tief, Hüpfen mit gestreckten Vorderbeinen. Katze: Lauern, Hinterteil wackelt, Sprung auf die Spielangel."
+  },
+  "gelassen": {
+   "titel": "Gelassen",
+   "text": "Lässt sich von Alltagslärm und Trubel wenig beeindrucken.",
+   "zeichen": "Entspanntes Gesicht, lockere Haltung, Rute waagrecht bis hängend, schläft auch bei Betrieb. Katze: Ohren locker nach vorn."
+  },
+  "wachsam": {
+   "titel": "Wachsam",
+   "text": "Meldet Geräusche und Bewegungen an Tür, Fenster oder Zaun.",
+   "zeichen": "Aufgerichtete Haltung, Ohren nach vorn, Bellen in kurzen Folgen, Blick zwischen Mensch und Reiz."
+  },
+  "territorial": {
+   "titel": "Territorial",
+   "text": "Betrachtet Haus und Grundstück als eigenen Bereich und nimmt Fremde dort ernst.",
+   "zeichen": "Stellt sich quer in den Weg, steife Haltung, starrer Blick, tiefes Bellen am Zaun."
+  },
+  "feinfuehlig": {
+   "titel": "Feinfühlig",
+   "text": "Reagiert deutlich auf Stimmung, Lautstärke und Hektik im Haushalt.",
+   "zeichen": "Beschwichtigungssignale schon bei kleinen Anlässen: Gähnen, Züngeln, Wegsehen, sich schütteln."
+  },
+  "beharrlich": {
+   "titel": "Beharrlich",
+   "text": "Bleibt lange an einer Sache dran, auch an einer unerwünschten.",
+   "zeichen": "Bleibt stehen oder sitzen, kehrt wieder an dieselbe Stelle zurück, wiederholt ein Verhalten nach kurzer Pause."
+  },
+  "lebhaft": {
+   "titel": "Lebhaft",
+   "text": "Hat viel Energie und kommt schwer von selbst zur Ruhe.",
+   "zeichen": "Schnelle Bewegungen, hohes Wedeln, Hochspringen. Katze: Rennrunden durch die Wohnung."
+  },
+  "beruehrungsempfindlich": {
+   "titel": "Berührungsempfindlich",
+   "text": "Mag Anfassen nur an bestimmten Stellen oder nur kurz.",
+   "zeichen": "Hund: versteift sich, dreht den Kopf zur Hand, Züngeln. Katze: Haut zuckt am Rücken, Schwanzspitze schlägt, Ohren drehen sich."
+  },
+  "menschenbezogen": {
+   "titel": "Menschenbezogen",
+   "text": "Orientiert sich gern an Menschen und sucht Blickkontakt.",
+   "zeichen": "Weicher Blick, lockeres Wedeln mit dem ganzen Hinterteil. Katze: kommt mit aufrechtem Schwanz entgegen, blinzelt langsam."
+  },
+  "ressourcen_verteidigend": {
+   "titel": "Verteidigt Futter oder Liegeplatz",
+   "text": "Sichert Napf, Kauartikel oder Liegeplatz gegen Annäherung.",
+   "zeichen": "Frisst schneller, wenn jemand kommt, Körper über dem Napf, Erstarren, starrer Blick, Knurren."
+  },
+  "kletterfreudig": {
+   "titel": "Kletterfreudig",
+   "text": "Nutzt Regale, Schränke und Türen als Wege.",
+   "zeichen": "Blick nach oben vor dem Sprung, sitzt auf dem höchsten Punkt im Raum."
+  },
+  "lautfreudig": {
+   "titel": "Meldet sich mit der Stimme",
+   "text": "Äußert sich häufig: Miauen, Gurren, Fiepen oder Jaulen.",
+   "zeichen": "Laute mit Blick zum Menschen, vor Futterzeiten und an geschlossenen Türen."
+  },
+  "nachtaktiv": {
+   "titel": "Nachtaktiv",
+   "text": "Ist abends und nachts am muntersten.",
+   "zeichen": "Rennrunden nach Einbruch der Dunkelheit, große Pupillen, Rufen im Flur."
+  },
+  "ausbruchskuenstler": {
+   "titel": "Findet jede Lücke",
+   "text": "Überwindet Zäune, öffnet Türen oder schlüpft aus dem Geschirr.",
+   "zeichen": "Prüft Zaunecken, stellt sich an Türen auf, zieht rückwärts aus dem Geschirr."
+  },
+  "schreckhaft": {
+   "titel": "Schreckhaft",
+   "text": "Erschrickt vor schnellen Bewegungen und plötzlich auftauchenden Dingen.",
+   "zeichen": "Zusammenzucken, Satz zur Seite, danach Schütteln oder Schnüffeln am Boden."
+  },
+  "lernfreudig": {
+   "titel": "Lernfreudig",
+   "text": "Bietet von sich aus Verhalten an und begreift schnell.",
+   "zeichen": "Aufmerksamer Blick, Kopf schräg, probiert Varianten aus."
+  },
+  "beobachter": {
+   "titel": "Schaut erst zu",
+   "text": "Sieht sich Abläufe lange an, bevor es mitmacht.",
+   "zeichen": "Liegt mit Blick auf den Raum, Kopf auf den Pfoten, Augen folgen."
+  },
+  "wasserfreudig": {
+   "titel": "Wasserfreudig",
+   "text": "Geht gern ins Wasser und spielt mit dem Gartenschlauch.",
+   "zeichen": "Zieht Richtung Ufer, pfotet ins Wasser, taucht die Schnauze ein."
+  },
+  "strasse": {
+   "titel": "Lebte auf der Straße",
+   "text": "Hat sich längere Zeit ohne festes Zuhause durchgeschlagen.",
+   "zeichen": "Sucht den Boden ab, frisst schnell, weicht Menschen im Bogen aus, liegt mit Rücken zur Wand."
+  },
+  "kette": {
+   "titel": "Lebte an der Kette",
+   "text": "War als Hof- oder Wachhund angebunden und hatte kaum Bewegung und Abwechslung.",
+   "zeichen": "Läuft im Kreis oder in kurzen Bahnen, bleibt am Ende der Leine stehen, Fell am Hals abgerieben."
+  },
+  "auffangstation": {
+   "titel": "Kam aus einer Auffangstation",
+   "text": "Wurde von einer städtischen Auffangstation aufgenommen und von dort an den Verein übergeben.",
+   "zeichen": "Reagiert auf Türenschlagen und Gitterklappern, schläft anfangs leicht."
+  },
+  "toetungsstation": {
+   "titel": "Kam aus einer Tötungsstation",
+   "text": "War in einem öffentlichen Tierheim untergebracht, in dem Hunde nach einer Frist eingeschläfert werden dürfen, und wurde von Tierschützenden übernommen. Nicht für Tiere aus dem heutigen Spanien verwenden.",
+   "zeichen": "Drückt sich in Ecken, erstarrt bei Griff von oben, frisst erst, wenn niemand hinsieht."
+  },
+  "pflegestelle": {
+   "titel": "War auf einer Pflegestelle",
+   "text": "Hat schon einige Wochen in einem Haushalt gelebt, im Herkunftsland oder in Deutschland.",
+   "zeichen": "Kennt Napf, Körbchen und Türen, orientiert sich schneller an Abläufen."
+  },
+  "ausgesetzt": {
+   "titel": "Wurde ausgesetzt",
+   "text": "Wurde zurückgelassen, zum Beispiel an einer Landstraße, vor einem Tierheim oder in einer leeren Wohnung.",
+   "zeichen": "Unruhe beim Anhalten des Autos, bleibt dicht am Menschen, wartet lange an der Tür."
+  },
+  "jagdhund_aussortiert": {
+   "titel": "Früherer Jagdhund",
+   "text": "Wurde zur Jagd gehalten und nach der Saison, wegen des Alters oder mangelnder Leistung abgegeben oder zurückgelassen.",
+   "zeichen": "Sucht die Nähe anderer Hunde, wirkt im Haus unsicher, draußen sehr aufmerksam."
+  },
+  "futterstelle": {
+   "titel": "Lebte an einer Futterstelle",
+   "text": "Gehörte zu einer betreuten Kolonie, die von Tierschützenden gefüttert und kastriert wurde.",
+   "zeichen": "Kommt zur Futterzeit näher, hält aber Abstand, frisst mit Blick nach außen."
+  },
+  "abgabe_haushalt": {
+   "titel": "Aus einem Haushalt abgegeben",
+   "text": "Hatte ein Zuhause und wurde abgegeben, etwa wegen Umzug, Krankheit oder Tod der Halterin oder des Halters.",
+   "zeichen": "Wartet an der Tür, reagiert auf bestimmte Stimmen oder Schritte."
+  },
+  "im_tierheim_geboren": {
+   "titel": "Im Tierheim geboren",
+   "text": "Kam im Tierheim zur Welt oder als sehr junges Tier dorthin und kennt wenig anderes.",
+   "zeichen": "Bleibt vor Unbekanntem stehen, streckt den Hals, weicht zurück, braucht lange zum Untersuchen."
+  },
+  "hofhund": {
+   "titel": "War Wachhund auf einem Hof",
+   "text": "Bewachte Hof, Lager oder Baustelle und lebte draußen.",
+   "zeichen": "Legt sich mit Blick auf den Eingang, meldet Geräusche früh."
+  },
+  "herdenarbeit": {
+   "titel": "War bei einer Herde",
+   "text": "Wuchs bei Schafen oder Ziegen auf und passte auf sie auf.",
+   "zeichen": "Sucht erhöhte Liegeplätze mit Überblick, dreht in der Dämmerung Runden am Zaun."
+  },
+  "kennt_kein_haus": {
+   "titel": "Kennt kein Haus",
+   "text": "Hat noch nie in Wohnräumen gelebt.",
+   "zeichen": "Zögert an Türschwellen, rutscht auf glattem Boden, erschrickt vor dem eigenen Spiegelbild."
+  },
+  "kennt_haus": {
+   "titel": "Kennt das Leben im Haus",
+   "text": "Hat schon in Wohnräumen gelebt.",
+   "zeichen": "Geht selbstverständlich durch Türen, sucht Körbchen oder Sofa auf."
+  },
+  "handaufzucht": {
+   "titel": "Von Hand aufgezogen",
+   "text": "Wurde ohne Mutter gefunden und von Tierschützenden mit der Flasche großgezogen.",
+   "zeichen": "Sucht Körperkontakt, nuckelt an Decken, spielt grob."
+  },
+  "tierhortung": {
+   "titel": "Kam aus einer Tierhortung",
+   "text": "Lebte mit sehr vielen Tieren auf engem Raum bei einer Person, die mit der Versorgung überfordert war.",
+   "zeichen": "Drängt sich an andere Tiere, weicht der Hand aus, frisst hastig."
+  },
+  "verletzt_gefunden": {
+   "titel": "Verletzt gefunden",
+   "text": "Wurde verletzt oder krank aufgelesen und in einer Tierklinik oder beim Verein versorgt.",
+   "zeichen": "Hält bei Untersuchungen still oder wehrt früh ab; reagiert auf Geruch von Desinfektionsmittel."
+  },
+  "lange_im_tierheim": {
+   "titel": "Wartet schon lange",
+   "text": "Lebt seit mehr als einem Jahr im Tierheim. Erwachsene und ältere Tiere warten deutlich länger als Welpen und Kitten.",
+   "zeichen": "Läuft feste Wege ab, wartet zu den alten Futterzeiten, braucht lange, bis es tief schläft."
+  },
+  "dreibeinig": {
+   "titel": "Dreibeinig",
+   "text": "Ein Bein fehlt nach Unfall oder Operation. Die meisten Tiere kommen damit im Alltag gut zurecht.",
+   "zeichen": "Hüpfender Gang, legt sich öfter hin, meidet glatte Böden."
+  },
+  "einaeugig": {
+   "titel": "Einäugig",
+   "text": "Ein Auge fehlt oder ist blind.",
+   "zeichen": "Dreht den Kopf, um mit dem gesunden Auge zu sehen, zuckt bei Berührung von der anderen Seite."
+  },
+  "blind": {
+   "titel": "Blind",
+   "text": "Sieht nicht oder kaum und findet sich über Gehör, Geruch und Gedächtnis zurecht.",
+   "zeichen": "Hebt die Pfoten höher, tastet mit Nase und Schnurrhaaren, Ohren drehen sich ständig."
+  },
+  "taub": {
+   "titel": "Taub",
+   "text": "Hört nicht oder kaum.",
+   "zeichen": "Reagiert nicht auf Rufen oder Türklingel, erschrickt bei Berührung im Schlaf, schaut häufig zum Menschen."
+  },
+  "senior": {
+   "titel": "Senior",
+   "text": "Älteres Tier. Bei großen Hunden beginnt das etwa mit sieben bis acht Jahren, bei kleinen später. Das Alter ist oft geschätzt.",
+   "zeichen": "Steht langsamer auf, schläft tief und lange, graue Schnauze."
+  },
+  "jungtier": {
+   "titel": "Welpe, Junghund oder Kitten",
+   "text": "Junges Tier, das noch vieles lernen muss.",
+   "zeichen": "Kurze Wachphasen mit viel Bewegung, dann plötzlicher Schlaf."
+  },
+  "leishmaniose_positiv": {
+   "titel": "Leishmaniose-positiv",
+   "text": "Trägt den Erreger der Leishmaniose, einer Krankheit aus dem Mittelmeerraum, die Sandmücken übertragen. Sie ist nicht heilbar, aber behandelbar; gut eingestellte Hunde können alt werden.",
+   "zeichen": "Im gut eingestellten Zustand keine Auffälligkeiten. Hinweise wie Hautveränderungen oder Müdigkeit meldet die Familie der Tierärztin."
+  },
+  "fiv_positiv": {
+   "titel": "FIV-positiv",
+   "text": "Trägt das Virus FIV, eine Infektion des Immunsystems bei Katzen. Viele Tiere leben bei guter Haltung lange ohne Beschwerden.",
+   "zeichen": "Keine eigenen Signale. Die Familie achtet auf Appetit und Fell."
+  },
+  "arthrose": {
+   "titel": "Arthrose",
+   "text": "Abgenutzte Gelenke machen Bewegung mühsam, vor allem nach dem Liegen.",
+   "zeichen": "Steifes Aufstehen, zögert vor Treppen und Sprüngen, leckt Gelenke. Katze: springt nicht mehr auf hohe Plätze."
+  },
+  "zahnprobleme": {
+   "titel": "Zahnprobleme",
+   "text": "Zahnstein, entzündetes Zahnfleisch oder fehlende Zähne.",
+   "zeichen": "Kaut einseitig, lässt Futter fallen, reibt die Schnauze, zieht den Kopf weg."
+  },
+  "nierenschwaeche": {
+   "titel": "Nierenschwäche",
+   "text": "Die Nieren arbeiten schwächer, häufig bei älteren Katzen.",
+   "zeichen": "Trinkt viel, sucht die Toilette häufiger auf, frisst wählerisch."
+  },
+  "ohrspitze": {
+   "titel": "Gekappte Ohrspitze",
+   "text": "Die Spitze eines Ohrs wurde unter Narkose gekürzt. Das Zeichen zeigt aus der Entfernung: Diese Katze ist kastriert und gehörte zu einer betreuten Kolonie.",
+   "zeichen": "Keine."
+  },
+  "narben": {
+   "titel": "Narben",
+   "text": "Alte, verheilte Verletzungen an Ohren, Hals, Schnauze oder Beinen.",
+   "zeichen": "Zieht die Stelle weg, wenn eine Hand kommt."
+  },
+  "untergewicht": {
+   "titel": "Untergewicht",
+   "text": "Kam dünn an und soll langsam zunehmen.",
+   "zeichen": "Frisst hastig, sucht nach der Mahlzeit weiter."
+  },
+  "empfindlicher_magen": {
+   "titel": "Empfindlicher Magen",
+   "text": "Verträgt Futterwechsel, Aufregung und Reste vom Tisch schlecht.",
+   "zeichen": "Grasfressen, Schmatzen, Unruhe, will dringend raus."
+  },
+  "kaelteempfindlich": {
+   "titel": "Kälteempfindlich",
+   "text": "Dünnes Fell und wenig Unterhautfett, friert schnell und liegt gern weich und warm.",
+   "zeichen": "Zittert, hebt abwechselnd die Pfoten, rollt sich eng zusammen, gräbt sich in Decken."
+  },
+  "langes_fell": {
+   "titel": "Langes oder dichtes Fell",
+   "text": "Das Fell verfilzt ohne regelmäßige Pflege.",
+   "zeichen": "Kratzt sich an verfilzten Stellen, weicht der Bürste aus, solange sie unbekannt ist."
+  },
+  "reisekrankheit_kontrolle": {
+   "titel": "Befund wird beobachtet",
+   "text": "Ein Bluttest auf eine durch Zecken oder Mücken übertragene Krankheit war auffällig oder steht noch aus. Manche Erreger sind erst Wochen nach der Einreise nachweisbar.",
+   "zeichen": "Keine eigenen Signale; die Familie achtet auf Müdigkeit und Appetit."
+  },
+  "kinderlieb": {
+   "titel": "Kommt mit Kindern zurecht",
+   "text": "Hat Kinder kennengelernt und bleibt in ihrer Nähe entspannt.",
+   "zeichen": "Lockere Haltung, geht von sich aus hin und auch wieder weg."
+  },
+  "kinder_unsicher": {
+   "titel": "Mit Kindern unsicher",
+   "text": "Schnelle Bewegungen, hohe Stimmen und Umarmungen überfordern das Tier.",
+   "zeichen": "Wegsehen, Züngeln, Aufstehen und Weggehen, Erstarren bei Umarmung. Katze: Ohren zur Seite, verschwindet."
+  },
+  "hundevertraeglich": {
+   "titel": "Kommt mit Hunden aus",
+   "text": "Begegnet Hunden freundlich oder gelassen. Bei Katzen: kennt Hunde und bleibt ruhig.",
+   "zeichen": "Bogenlaufen, lockeres Schnüffeln, Spielaufforderung."
+  },
+  "hunde_unsicher": {
+   "titel": "Mit fremden Hunden unsicher",
+   "text": "Fremde Hunde machen das Tier angespannt, vor allem an der Leine.",
+   "zeichen": "Erstarren, steife Rute, Fixieren, Bellen nach vorn oder Verstecken hinter dem Menschen."
+  },
+  "katzenvertraeglich": {
+   "titel": "Kommt mit Katzen aus",
+   "text": "Hund: wurde mit Katzen getestet und blieb ruhig. Katze: lebte friedlich mit anderen Katzen.",
+   "zeichen": "Hund: schaut hin und wendet sich ab. Katze: Nasengruß, gemeinsames Liegen mit Abstand."
+  },
+  "katzen_unvertraeglich": {
+   "titel": "Nicht zu Katzen",
+   "text": "Hetzt Katzen oder fixiert sie stark.",
+   "zeichen": "Fixieren, Erstarren, Anschleichen, Fiepen, plötzliches Losstarten."
+  },
+  "bleibt_allein": {
+   "titel": "Kann allein bleiben",
+   "text": "Bleibt einige Stunden ruhig allein. Für erwachsene Hunde gelten etwa vier Stunden am Stück als Obergrenze.",
+   "zeichen": "Legt sich hin, wenn die Familie geht, begrüßt ruhig."
+  },
+  "trennungsstress": {
+   "titel": "Trennungsstress",
+   "text": "Gerät in Not, wenn es allein ist.",
+   "zeichen": "Folgt bis zur Tür, Hecheln, Jaulen, Kratzen an der Tür, übermäßige Begrüßung. Katze: anhaltendes Rufen, Unsauberkeit an der Tür."
+  },
+  "braucht_artgenossen": {
+   "titel": "Braucht Artgenossen",
+   "text": "Fühlt sich mit einem zweiten Tier derselben Art deutlich wohler.",
+   "zeichen": "Sucht andere Tiere, ruft, orientiert sich am Verhalten des anderen."
+  },
+  "einzeltier": {
+   "titel": "Lieber einziges Tier",
+   "text": "Teilt Menschen, Futter und Raum ungern mit anderen Tieren.",
+   "zeichen": "Hund: stellt sich zwischen Mensch und anderes Tier. Katze: Fauchen, Fixieren, Markieren."
+  },
+  "maenner_unsicher": {
+   "titel": "Mit Männern unsicher",
+   "text": "Weicht Männern, tiefen Stimmen oder bestimmten Merkmalen wie Hut, Stock oder Arbeitskleidung aus.",
+   "zeichen": "Bogen um die Person, Rute tief, frisst nicht aus deren Hand, bellt aus der Entfernung."
+  },
+  "besuch_gelassen": {
+   "titel": "Gelassen bei Besuch",
+   "text": "Fremde im Haus bringen das Tier nicht aus der Ruhe.",
+   "zeichen": "Schaut hin, begrüßt kurz oder bleibt liegen."
+  },
+  "viel_bewegung": {
+   "titel": "Braucht viel Bewegung",
+   "text": "Braucht täglich lange Runden und Abwechslung.",
+   "zeichen": "Unruhe am Vormittag, bringt die Leine, läuft zur Tür."
+  },
+  "wenig_bewegung": {
+   "titel": "Kommt mit kurzen Runden aus",
+   "text": "Mehrere kurze Runden am Tag reichen.",
+   "zeichen": "Bleibt stehen, setzt sich, dreht Richtung Heimweg."
+  },
+  "kopfarbeit": {
+   "titel": "Braucht Kopfarbeit",
+   "text": "Will Aufgaben lösen, sonst sucht sich das Tier selbst welche.",
+   "zeichen": "Öffnet Schubladen und Türen, trägt Dinge herum, fordert mit Blick und Pfote auf."
+  },
+  "viel_ruhe": {
+   "titel": "Braucht viel Ruhe",
+   "text": "Schläft und döst den größten Teil des Tages und braucht dafür ungestörte Plätze.",
+   "zeichen": "Zieht sich nach kurzer Aktivität zurück, gähnt, legt sich abseits."
+  },
+  "nasenarbeit": {
+   "titel": "Liebt Nasenarbeit",
+   "text": "Arbeitet ausdauernd mit der Nase.",
+   "zeichen": "Nase am Boden, Rute schwingt, schnaubendes Atmen."
+  },
+  "gesicherter_auslauf": {
+   "titel": "Nur gesichert draußen",
+   "text": "Hund: läuft draußen an der Schleppleine oder auf eingezäunter Fläche. Katze: nur gesicherter Balkon oder Garten.",
+   "zeichen": "Keine eigenen Signale."
+  },
+  "braucht_platz": {
+   "titel": "Braucht Haus mit Grundstück",
+   "text": "Großer, selbstständiger Hund vom Typ Herdenschutzhund. Nicht für die Etagenwohnung.",
+   "zeichen": "Liegt draußen mit Überblick, dreht Runden entlang der Grenze."
+  },
+  "freigang_gewohnt": {
+   "titel": "Freigang gewohnt",
+   "text": "Lebte draußen und will auch künftig hinaus.",
+   "zeichen": "Sitzt lange am Fenster, ruft an der Tür, schlüpft beim Öffnen vor."
+  },
+  "wohnungshaltung": {
+   "titel": "Für die Wohnung",
+   "text": "Soll in der Wohnung leben, wegen Gesundheit, Handicap oder weil sie draußen überfordert wäre.",
+   "zeichen": "Keine eigenen Signale."
+  },
+  "feste_routine": {
+   "titel": "Braucht feste Abläufe",
+   "text": "Gleiche Zeiten und Wege geben Sicherheit.",
+   "zeichen": "Wartet zur gewohnten Zeit an Napf, Tür oder Sofa."
+  },
+  "rennen": {
+   "titel": "Will rennen",
+   "text": "Kurze, sehr schnelle Sprints gehören zum Wohlbefinden, danach wird lange geruht. Typisch für Windhund-Typen.",
+   "zeichen": "Tief geduckter Start, enge Kurven, danach ausgestrecktes Liegen auf der Seite."
+  },
+  "hoehe_ausblick": {
+   "titel": "Braucht Höhe und Ausblick",
+   "text": "Fühlt sich oben sicher und beobachtet von dort.",
+   "zeichen": "Sucht Schrank, Regal oder Fensterbank, schläft dort tief."
+  }
+ },
+ "wuensche": [
+  {
+   "id": "wunsch_katzen",
+   "titel": "Kommt mit Katzen aus"
+  },
+  {
+   "id": "wunsch_hunde",
+   "titel": "Kommt mit Hunden aus"
+  },
+  {
+   "id": "wunsch_kinder",
+   "titel": "Kommt mit Kindern zurecht"
+  },
+  {
+   "id": "wunsch_ruhig",
+   "titel": "Ruhiger Begleiter"
+  },
+  {
+   "id": "wunsch_geduld",
+   "titel": "Braucht jemanden mit Geduld"
+  },
+  {
+   "id": "wunsch_senior",
+   "titel": "Senior"
+  },
+  {
+   "id": "wunsch_jung",
+   "titel": "Jung und noch am Lernen"
+  },
+  {
+   "id": "wunsch_sportlich",
+   "titel": "Gern lange draußen unterwegs"
+  },
+  {
+   "id": "wunsch_allein",
+   "titel": "Kann ein paar Stunden allein bleiben"
+  },
+  {
+   "id": "wunsch_naehe",
+   "titel": "Sucht Nähe"
+  },
+  {
+   "id": "wunsch_eigenstaendig",
+   "titel": "Eigenständiger Charakter"
+  },
+  {
+   "id": "wunsch_handicap",
+   "titel": "Tier mit Handicap"
+  },
+  {
+   "id": "wunsch_wartet_lange",
+   "titel": "Wartet schon lange"
+  },
+  {
+   "id": "wunsch_einsteiger",
+   "titel": "Passt zur ersten Adoption"
+  },
+  {
+   "id": "wunsch_erfahrung",
+   "titel": "Für Menschen mit Erfahrung"
+  },
+  {
+   "id": "wunsch_klein",
+   "titel": "Kleiner Hund"
+  },
+  {
+   "id": "wunsch_gross",
+   "titel": "Großer Hund"
+  },
+  {
+   "id": "wunsch_wohnungskatze",
+   "titel": "Katze für die Wohnung"
+  },
+  {
+   "id": "wunsch_freigang",
+   "titel": "Katze mit Freigang"
+  },
+  {
+   "id": "wunsch_kopfarbeit",
+   "titel": "Will den Kopf anstrengen"
+  },
+  {
+   "id": "wunsch_verspielt",
+   "titel": "Verspielt"
+  },
+  {
+   "id": "wunsch_garten",
+   "titel": "Für Haus mit eingezäuntem Garten"
+  },
+  {
+   "id": "wunsch_kennt_haus",
+   "titel": "Kennt das Leben im Haus"
+  },
+  {
+   "id": "wunsch_zweittier",
+   "titel": "Zieht zu einem vorhandenen Tier"
+  },
+  {
+   "id": "wunsch_einzeltier",
+   "titel": "Möchte einziges Tier sein"
+  },
+  {
+   "id": "wunsch_chronisch",
+   "titel": "Chronisch krank und gut eingestellt"
+  },
+  {
+   "id": "wunsch_besuch",
+   "titel": "Bleibt bei Besuch gelassen"
+  },
+  {
+   "id": "wunsch_jagdhund_ruhestand",
+   "titel": "Früherer Jagdhund"
+  },
+  {
+   "id": "wunsch_futter",
+   "titel": "Für Futter zu begeistern"
+  },
+  {
+   "id": "wunsch_ueberraschung",
+   "titel": "Überrasch mich"
+  }
+ ]
+}
