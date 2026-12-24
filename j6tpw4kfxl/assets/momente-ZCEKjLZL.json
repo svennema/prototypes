@@ -1,0 +1,3715 @@
+{
+ "fassung": 1,
+ "momente": [
+  {
+   "id": "h_uebergabe",
+   "titel": "Die Übergabe",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "menschenscheu",
+    "schreckhaft",
+    "ausbruchskuenstler"
+   ],
+   "lage": "Der Hund steht mit tiefem Kopf in der Transportbox, Rute eingeklemmt, Ohren zurück, hechelt.",
+   "signale": {
+    "hund": [
+     "h_rute_eingeklemmt",
+     "h_ohren_zurueck",
+     "h_geduckt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Sicherheitsgeschirr und Halsband anlegen lassen, zwei Leinen einhängen, erst dann die Box ganz öffnen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der Hund steigt zögernd aus und ist gesichert."
+    },
+    {
+     "text": "Die Box öffnen und ihn mit ausgebreiteten Armen begrüßen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er drückt sich an die Rückwand. Die Vermittlerin greift ein und sichert ihn."
+    },
+    {
+     "text": "Ihn sofort ein Stück laufen lassen, damit er sich nach der Fahrt bewegen kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Vermittlerin hält dich zurück: erst nach Hause, erst Ruhe."
+    },
+    {
+     "text": "Dich seitlich neben die Box hocken und warten, bis er herausschaut.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Ruhe hilft, aber gesichert ist er so noch nicht."
+    }
+   ],
+   "wissen": "In den ersten Wochen trägt ein Hund aus dem Tierschutz ein Sicherheitsgeschirr und ist doppelt gesichert, weil ein erschrockener Hund sonst rückwärts aus dem Geschirr schlüpfen kann.",
+   "erstesMal": [],
+   "album": "Der Tag, an dem du kamst",
+   "schoen": false
+  },
+  {
+   "id": "h_schwelle",
+   "titel": "Vor der Haustür",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "immer": false,
+   "ausloeser": [
+    "kennt_kein_haus",
+    "kette",
+    "im_tierheim_geboren",
+    "herdenarbeit"
+   ],
+   "lage": "Der Hund bleibt vor der Türschwelle stehen, streckt den Hals, Gewicht nach hinten, schnüffelt am Boden.",
+   "signale": {
+    "hund": [
+     "h_boden_schnueffeln",
+     "h_wachsam"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Tür offen lassen, hineingehen, dich drinnen hinsetzen und warten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach einer Weile setzt er eine Pfote in den Flur."
+    },
+    {
+     "text": "Ihn hineintragen, damit es schneller geht.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er erstarrt auf deinem Arm und sucht drinnen sofort die Ecke."
+    },
+    {
+     "text": "Sanft an der Leine ziehen und gut zureden.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er stemmt sich dagegen. Druck an der Leine macht die Tür nicht freundlicher."
+    },
+    {
+     "text": "Eine Futterspur über die Schwelle legen und zurücktreten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er folgt ihr Stück für Stück."
+    }
+   ],
+   "wissen": "Ein Hund, der nie in einem Haus war, kennt keine Türen, Flure und glatten Böden; wer ihn selbst entscheiden lässt, gewinnt mehr als wer ihn trägt.",
+   "erstesMal": [
+    "em_h_schwelle"
+   ],
+   "album": "Über die Schwelle",
+   "schoen": false
+  },
+  {
+   "id": "h_transportbox_oeffnen",
+   "titel": "Ankunft im sicheren Zimmer",
+   "art": [
+    "katze"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Die Katze sitzt geduckt hinten in der Box, Ohren seitlich, große Pupillen.",
+   "signale": {
+    "katze": [
+     "k_ohren_seitlich",
+     "k_pupillen_gross",
+     "k_ducken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Box im vorbereiteten Zimmer abstellen, Tür der Box öffnen, den Raum verlassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Als du später nachsiehst, ist die Box leer und unter dem Bett leuchten zwei Augen."
+    },
+    {
+     "text": "Die Katze herausheben und ihr die ganze Wohnung zeigen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie windet sich und verschwindet hinter der Waschmaschine."
+    },
+    {
+     "text": "Die Box im Wohnzimmer öffnen, damit sie gleich bei der Familie ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Zu viel Raum, zu viele Menschen. Sie bleibt stundenlang in der Box."
+    },
+    {
+     "text": "Dich still in eine Ecke des Zimmers setzen und lesen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Manche Katzen kommen so heraus; die meisten brauchen den Raum erst für sich."
+    }
+   ],
+   "wissen": "Eine neue Katze startet in einem einzigen ruhigen Zimmer mit Toilette, Futter, Wasser, Versteck und Kratzmöglichkeit und erweitert ihr Revier von dort aus selbst.",
+   "erstesMal": [],
+   "album": "Das erste Zimmer",
+   "schoen": false
+  },
+  {
+   "id": "h_erste_nacht",
+   "titel": "Die erste Nacht",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "trennungsstress",
+    "im_tierheim_geboren",
+    "braucht_artgenossen"
+   ],
+   "lage": "Hund: wandert, hechelt, fiept leise, legt sich hin und steht wieder auf. Katze: ruft im dunklen Zimmer.",
+   "signale": {
+    "hund": [
+     "h_hecheln_ohne_hitze",
+     "h_fiepen"
+    ],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "In der Nähe schlafen (Matratze im selben Raum oder Tür offen), ohne das Tier anzusprechen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Das Wandern wird langsamer, irgendwann wird es still."
+    },
+    {
+     "text": "Das Tier ins Bett holen und fest in den Arm nehmen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Festhalten ist für ein Tier, das dich nicht kennt, keine Beruhigung. Es versteift sich und springt hinunter."
+    },
+    {
+     "text": "Die Tür schließen, damit es lernt, allein zu schlafen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Das Rufen wird lauter. Alleinbleiben lernt ein Tier erst, wenn es sich sicher fühlt."
+    },
+    {
+     "text": "Ein kleines Licht anlassen und leise ein Radio laufen lassen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Das hilft manchen Tieren, ersetzt aber deine Nähe nicht."
+    }
+   ],
+   "wissen": "In den ersten Nächten ist alles fremd: Gerüche, Geräusche, Dunkelheit. Ruhige Nähe ohne Anfassen ist die beste Hilfe.",
+   "erstesMal": [
+    "em_erste_nacht_durch"
+   ],
+   "album": "Die erste Nacht",
+   "schoen": false
+  },
+  {
+   "id": "h_frisst_nicht",
+   "titel": "Der volle Napf",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "immer": false,
+   "ausloeser": [
+    "menschenscheu",
+    "vorsichtig",
+    "toetungsstation",
+    "abgabe_haushalt",
+    "feinfuehlig"
+   ],
+   "lage": "Das Tier schaut zum Napf, züngelt, sieht weg, bleibt auf Abstand.",
+   "signale": {
+    "hund": [
+     "h_zuengeln",
+     "h_kopf_abwenden"
+    ],
+    "katze": [
+     "k_wegsehen"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Napf an einen ruhigen Ort stellen und den Raum verlassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Später ist der Napf leer."
+    },
+    {
+     "text": "Daneben sitzen bleiben und freundlich zureden, bis es frisst.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Dein Blick ist Druck. Es frisst nicht, solange du hinsiehst."
+    },
+    {
+     "text": "Das Futter mit Leckerem vom Tisch aufbessern.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Der Magen ist nach der Reise empfindlich, und fremdes Futter macht es nicht leichter."
+    },
+    {
+     "text": "Abwarten und es am nächsten Fenster noch einmal anbieten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Wenig Appetit in den ersten Tagen ist normal."
+    }
+   ],
+   "wissen": "Stress nimmt den Appetit. Viele Tiere fressen in den ersten Tagen wenig oder nur, wenn niemand zusieht. Hält das länger an, fragt die Familie die Tierärztin. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [
+    "em_erster_bissen"
+   ],
+   "album": "Erst einmal ankommen",
+   "schoen": false
+  },
+  {
+   "id": "h_versteck",
+   "titel": "Unter dem Bett",
+   "art": [
+    "katze"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "menschenscheu",
+    "futterstelle",
+    "schreckhaft"
+   ],
+   "lage": "Die Katze sitzt ganz hinten unter dem Bett, Pfoten untergeschlagen, Ohren seitlich, starrt.",
+   "signale": {
+    "katze": [
+     "k_ohren_seitlich",
+     "k_verstecken",
+     "k_starren"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Sie dort lassen. Futter, Wasser und Toilette stehen in Reichweite.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "In der Nacht hörst du sie fressen."
+    },
+    {
+     "text": "Sie mit dem Besenstiel sanft hervorschieben, damit sie sieht, dass nichts passiert.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Jetzt ist auch das Versteck nicht mehr sicher. Sie zieht hinter den Schrank um."
+    },
+    {
+     "text": "Dich flach auf den Boden legen und sie lange ansehen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Anstarren ist unter Katzen eine Drohung. Sie drückt sich tiefer."
+    },
+    {
+     "text": "Dich mit einem Buch auf den Boden setzen, zur Seite schauen und ab und zu langsam blinzeln.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach einer Weile liegt ihr Kinn auf den Pfoten."
+    }
+   ],
+   "wissen": "Ein Versteck ist für eine Katze Sicherheit. Wer sie dort in Ruhe lässt, wird schneller besucht als jemand, der sie herausholt.",
+   "erstesMal": [
+    "em_k_aus_versteck",
+    "em_k_blinzeln"
+   ],
+   "album": "Zwei Augen unter dem Bett",
+   "schoen": false
+  },
+  {
+   "id": "h_haustuer",
+   "titel": "Die Tür geht auf",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "ausbruchskuenstler",
+    "freigang_gewohnt",
+    "schreckhaft"
+   ],
+   "lage": "Es klingelt. Das Tier steht im Flur, Körper gespannt, Blick zur Tür.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Erst das Tier in ein Zimmer bringen und die Zimmertür schließen, dann die Haustür öffnen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der Paketbote ist schnell wieder weg, und niemand ist erschrocken."
+    },
+    {
+     "text": "Die Tür nur einen Spalt öffnen und das Tier mit dem Bein zurückhalten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es drängt sich vorbei. Im Hausflur fängt ein Familienmitglied es ab. Schreck für alle."
+    },
+    {
+     "text": "Darauf vertrauen, dass es bei dir bleibt, weil es dich schon mag.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "In den ersten Tagen entscheidet der Schreck, nicht die Bindung."
+    }
+   ],
+   "wissen": "In den ersten Wochen ist die offene Haustür die größte Gefahr. Eine zweite geschlossene Tür dazwischen ist die einfachste Sicherung; dazu gehört die Registrierung des Chips in einem Haustierregister.",
+   "erstesMal": [],
+   "album": "Zwei Türen sind besser als eine",
+   "schoen": false
+  },
+  {
+   "id": "h_geschirr",
+   "titel": "Das Geschirr",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "beruehrungsempfindlich",
+    "kette",
+    "toetungsstation"
+   ],
+   "lage": "Der Hund sieht das Geschirr, wendet den Kopf ab, züngelt, hebt eine Pfote.",
+   "signale": {
+    "hund": [
+     "h_zuengeln",
+     "h_kopf_abwenden",
+     "h_pfote_heben"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Das Geschirr hinlegen, ihn schnuppern lassen, Futter darauflegen. Anlegen erst später, in kleinen Schritten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er holt sich das Futter vom Geschirr."
+    },
+    {
+     "text": "Es zügig über den Kopf streifen, dann ist es vorbei.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er erstarrt. Beim nächsten Mal weicht er schon aus, wenn du es in die Hand nimmst."
+    },
+    {
+     "text": "In den ersten Tagen das Geschirr einfach am Hund lassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "So muss nicht jedes Mal angelegt werden. Viele Vereine empfehlen genau das."
+    },
+    {
+     "text": "Ihn festhalten, während ein zweites Familienmitglied das Geschirr anlegt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Zwei Menschen über einem unsicheren Hund sind zu viel."
+    }
+   ],
+   "wissen": "Was über den Kopf kommt und den Körper umschließt, ist für viele Tierschutzhunde bedrohlich. In kleinen Schritten mit Futter wird das Geschirr zum Zeichen für etwas Gutes.",
+   "erstesMal": [
+    "em_h_geschirr"
+   ],
+   "album": "Schnalle zu",
+   "schoen": false
+  },
+  {
+   "id": "h_erste_runde",
+   "titel": "Der erste Gang vor die Tür",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "geraeuschempfindlich",
+    "im_tierheim_geboren",
+    "kennt_kein_haus"
+   ],
+   "lage": "Vor der Haustür bleibt der Hund stehen, Rute tief, schaut sich nach allen Seiten um, will zurück.",
+   "signale": {
+    "hund": [
+     "h_rute_eingeklemmt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Nur wenige Meter gehen, an einer ruhigen Stelle stehen bleiben, schnüffeln lassen, wieder hinein.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er löst sich und zieht dann Richtung Haustür."
+    },
+    {
+     "text": "Eine große Runde durch den Park drehen, damit er die Umgebung kennenlernt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Zu viel auf einmal. Er hechelt, zieht in alle Richtungen und frisst danach nicht."
+    },
+    {
+     "text": "Ihn auf dem Arm zur Wiese tragen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Bei kleinen, sehr ängstlichen Hunden kann das helfen, selbst laufen ist aber besser."
+    },
+    {
+     "text": "Ihn zum Hundeplatz mitnehmen, damit er gleich Freunde findet.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Fremde Hunde sind in den ersten Tagen eine Aufgabe zu viel."
+    }
+   ],
+   "wissen": "In den ersten Tagen reicht derselbe kurze Weg, mehrmals am Tag. Bekanntes gibt Sicherheit, Neues kommt später.",
+   "erstesMal": [
+    "em_h_erste_runde",
+    "em_h_draussen_geloest"
+   ],
+   "album": "Zehn Meter",
+   "schoen": false
+  },
+  {
+   "id": "h_stubenreinheit",
+   "titel": "Die Pfütze",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "immer": false,
+   "ausloeser": [
+    "kennt_kein_haus",
+    "strasse",
+    "kette",
+    "im_tierheim_geboren",
+    "jungtier"
+   ],
+   "lage": "Der Hund schnüffelt im Kreis, wird unruhig, läuft zur Tür oder in eine Ecke.",
+   "signale": {
+    "hund": [
+     "h_boden_schnueffeln",
+     "h_rueckzug"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Ruhig mit ihm hinausgehen, draußen warten und leise loben, wenn er sich löst.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Beim dritten Mal läuft er schon von selbst zur Tür."
+    },
+    {
+     "text": "Die Pfütze kommentarlos aufwischen und die Abstände zwischen den Runden verkürzen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach dem Schlafen, Fressen und Spielen geht es jetzt immer kurz hinaus."
+    },
+    {
+     "text": "Ihn zur Pfütze führen und ihm zeigen, was er falsch gemacht hat.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er versteht den Zusammenhang nicht. Er lernt nur, dass du in der Nähe von Pfützen unangenehm bist, und löst sich künftig heimlich."
+    },
+    {
+     "text": "Zeitungspapier im Flur auslegen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Das schont den Boden, bringt ihm aber bei, dass drinnen erlaubt ist."
+    }
+   ],
+   "wissen": "Viele Hunde aus dem Ausland sind anfangs nicht stubenrein. Das ist normal, und eine feste Dauer gibt es nicht. Häufige Runden und Lob an der richtigen Stelle sind alles, was es braucht.",
+   "erstesMal": [
+    "em_h_draussen_geloest",
+    "em_h_stubenrein"
+   ],
+   "album": "Draußen ist richtig",
+   "schoen": false
+  },
+  {
+   "id": "h_katzentoilette",
+   "titel": "Neben die Toilette",
+   "art": [
+    "katze"
+   ],
+   "phase": 0,
+   "immer": false,
+   "ausloeser": [
+    "futterstelle",
+    "strasse",
+    "kennt_kein_haus",
+    "senior",
+    "arthrose"
+   ],
+   "lage": "Die Katze scharrt auf dem Teppich, hockt sich in eine Zimmerecke.",
+   "signale": {
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Die Stelle gründlich reinigen und eine zweite Toilette mit feiner Streu an einem ruhigen Ort aufstellen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Am nächsten Morgen ist die neue Toilette benutzt."
+    },
+    {
+     "text": "Die Katze in die Toilette setzen und ihre Pfoten zum Scharren führen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie springt heraus. Festgehalten werden und Toilette gehören für sie nun zusammen."
+    },
+    {
+     "text": "Die Toilette neben den Futterplatz stellen, damit sie sie findet.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Katzen fressen und lösen sich nicht am selben Ort."
+    },
+    {
+     "text": "Prüfen, ob der Rand zu hoch ist, und eine flache Schale anbieten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Bei älteren Katzen und Katzen mit steifen Gelenken."
+    }
+   ],
+   "wissen": "Als Faustregel gilt: eine Toilette mehr, als Katzen im Haushalt leben, an ruhigen Orten, getrennt von Futter und Wasser. Bleibt eine Katze unsauber, klärt die Tierärztin, ob eine Krankheit dahintersteckt. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [
+    "em_k_toilette"
+   ],
+   "album": "Gefunden",
+   "schoen": false
+  },
+  {
+   "id": "h_erste_beruehrung",
+   "titel": "Die Hand",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "immer": true,
+   "ausloeser": [
+    "menschenscheu",
+    "beruehrungsempfindlich",
+    "tierhortung"
+   ],
+   "lage": "Das Tier kommt näher, schnuppert in deine Richtung, Körper gestreckt, Gewicht noch hinten.",
+   "signale": {
+    "hund": [
+     "h_boden_schnueffeln"
+    ],
+    "katze": [
+     "k_nasenkuss",
+     "k_strecken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Hand seitlich und tief anbieten, wegschauen und warten.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Eine Nase berührt deine Finger."
+    },
+    {
+     "text": "Ihm von oben über den Kopf streichen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es duckt sich weg. Eine Hand von oben ist für viele Tiere bedrohlich."
+    },
+    {
+     "text": "Dich vorbeugen und es umarmen, weil es endlich kommt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es weicht zurück und hält den Rest des Tages Abstand."
+    },
+    {
+     "text": "Gar nichts tun und einfach weiter dasitzen.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Dass es kommen darf, ohne dass etwas passiert, ist die wichtigste Erfahrung."
+    }
+   ],
+   "wissen": "Das Tier entscheidet, ob es Kontakt möchte. Berührung seitlich an Brust oder Wange ist angenehmer als von oben auf den Kopf, und nach drei Sekunden lohnt eine Pause: Kommt es wieder, will es mehr.",
+   "erstesMal": [
+    "em_erste_beruehrung"
+   ],
+   "album": "Eine Nase an deinen Fingern",
+   "schoen": false
+  },
+  {
+   "id": "h_treppe",
+   "titel": "Die Treppe",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "kennt_kein_haus",
+    "kette",
+    "im_tierheim_geboren",
+    "senior",
+    "dreibeinig"
+   ],
+   "lage": "Der Hund steht vor der ersten Stufe, hebt eine Pfote und setzt sie wieder ab, schaut zu dir, gähnt.",
+   "signale": {
+    "hund": [
+     "h_gaehnen",
+     "h_pfote_heben",
+     "h_weicher_blick"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Futter auf die erste Stufe legen, später auf die zweite. Für heute reicht eine Stufe.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Zwei Pfoten stehen auf der Treppe."
+    },
+    {
+     "text": "Ihn nach oben tragen und oben absetzen, hinunter schafft er es dann schon.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Oben steht er fest. Abwärts ist schwerer als aufwärts."
+    },
+    {
+     "text": "An der Leine vorangehen und ihn mitziehen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er stemmt alle vier Pfoten in den Boden."
+    },
+    {
+     "text": "Die Treppe vorerst meiden und im Erdgeschoss bleiben.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Das nimmt den Druck, löst die Aufgabe aber nicht."
+    }
+   ],
+   "wissen": "Hunde, die als Welpen wenig kennengelernt haben, können Alltägliches wie Treppen nicht einordnen. Das lässt sich in kleinen Schritten lernen, braucht aber mehr Zeit als bei anderen Hunden.",
+   "erstesMal": [
+    "em_h_treppe"
+   ],
+   "album": "Stufe für Stufe",
+   "schoen": false
+  },
+  {
+   "id": "h_staubsauger",
+   "titel": "Der Staubsauger",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "geraeuschempfindlich",
+    "schreckhaft",
+    "kennt_kein_haus",
+    "im_tierheim_geboren"
+   ],
+   "lage": "Zusammenzucken, Ohren zurück, Flucht in ein anderes Zimmer; Katze flach unter dem Sofa.",
+   "signale": {
+    "hund": [
+     "h_ohren_zurueck",
+     "h_rueckzug"
+    ],
+    "katze": [
+     "k_ohren_flach",
+     "k_verstecken",
+     "k_ohr_dreht"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Staubsauger ausgeschaltet im Raum stehen lassen, Futter in die Nähe legen. Gesaugt wird, wenn das Tier in einem anderen Raum ist.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach ein paar Tagen läuft es daran vorbei."
+    },
+    {
+     "text": "Weitersaugen, damit es sich daran gewöhnt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Wer nicht ausweichen kann, gewöhnt sich nicht, sondern gibt auf oder bekommt mehr Angst."
+    },
+    {
+     "text": "Das Tier auf den Arm nehmen und zum Staubsauger tragen, damit es sieht, dass er harmlos ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Festgehalten vor dem Schrecken: schlimmer geht es aus seiner Sicht kaum."
+    },
+    {
+     "text": "Dem Tier vor dem Saugen den Weg zum Rückzugsort frei machen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es geht von selbst dorthin und bleibt ruhig."
+    }
+   ],
+   "wissen": "Angst vergeht nicht durch Aushalten. Sie wird kleiner, wenn das Tier Abstand wählen darf und der Auslöser in kleinen Portionen mit etwas Gutem zusammenkommt.",
+   "erstesMal": [
+    "em_staubsauger_egal"
+   ],
+   "album": "Das Ungeheuer aus der Abstellkammer",
+   "schoen": false
+  },
+  {
+   "id": "h_besen",
+   "titel": "Der Besen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "strasse",
+    "schreckhaft",
+    "maenner_unsicher"
+   ],
+   "lage": "Du nimmst den Besen in die Hand. Der Hund duckt sich, Rute eingeklemmt, und rennt aus dem Zimmer.",
+   "signale": {
+    "hund": [
+     "h_rute_eingeklemmt",
+     "h_geduckt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Besen ruhig abstellen, dich hinsetzen und warten, bis er wiederkommt.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er schaut um die Ecke."
+    },
+    {
+     "text": "Ihm mit dem Besen in der Hand nachgehen, um ihn zu beruhigen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Aus seiner Sicht verfolgt ihn jetzt der Besen."
+    },
+    {
+     "text": "Lachen und den Besen vor ihm hin- und herbewegen, um zu zeigen, dass es ein Spiel ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er kommt den ganzen Abend nicht mehr in die Küche."
+    },
+    {
+     "text": "Künftig fegen, wenn er im Garten ist, und den Besen sichtbar in einer Ecke stehen lassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der Besen wird Teil der Einrichtung."
+    }
+   ],
+   "wissen": "Angst vor einem bestimmten Gegenstand hat oft eine Geschichte. Du musst sie nicht kennen, um richtig zu reagieren: Abstand, Zeit und gute Erfahrungen in der Nähe.",
+   "erstesMal": [
+    "em_raetsel_geloest"
+   ],
+   "album": "Nur ein Besen",
+   "schoen": false
+  },
+  {
+   "id": "h_leine",
+   "titel": "An der Leine",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "kette",
+    "strasse",
+    "jagdlich_motiviert",
+    "lebhaft",
+    "kennt_kein_haus"
+   ],
+   "lage": "Der Hund zieht nach vorn, die Leine ist straff, er hechelt; oder er bleibt stehen und friert ein, sobald die Leine spannt.",
+   "signale": {
+    "hund": [
+     "h_erstarren",
+     "h_hecheln_ohne_hitze",
+     "h_wachsam"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Stehen bleiben, wenn die Leine spannt, und weitergehen, sobald sie locker wird. Jeden Blick zu dir belohnen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach zehn Minuten schaut er zum ersten Mal von selbst zurück."
+    },
+    {
+     "text": "Kräftig gegenhalten, damit er merkt, dass Ziehen nichts bringt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Zug erzeugt Gegenzug. Ihr zieht jetzt beide."
+    },
+    {
+     "text": "Eine längere Leine nehmen und ruhige Wege wählen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Mehr Spielraum und weniger Reize machen lockeres Gehen erst möglich."
+    },
+    {
+     "text": "Schneller gehen, damit er nicht mehr ziehen muss.",
+     "art": "neutral",
+     "wert": 0,
+     "folge": "Kurz angenehm, aber gelernt wird nichts."
+    }
+   ],
+   "wissen": "An der Leine zu gehen ist für Hunde nichts Natürliches. Viele Tierschutzhunde müssen es erst lernen. Das Ziel ist eine lockere Leine, kein Hund, der bei Fuß klebt.",
+   "erstesMal": [
+    "em_h_lockere_leine"
+   ],
+   "album": "Zusammen gehen",
+   "schoen": false
+  },
+  {
+   "id": "h_besuch",
+   "titel": "Besuch kommt",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "menschenscheu",
+    "territorial",
+    "wachsam",
+    "schreckhaft",
+    "maenner_unsicher"
+   ],
+   "lage": "Hund: steife Haltung, Bellen, Blick zwischen dir und dem Gast, oder Rückzug mit tiefer Rute. Katze: verschwindet, Ohren seitlich.",
+   "signale": {
+    "hund": [],
+    "katze": [
+     "k_ohren_seitlich",
+     "k_ohr_dreht",
+     "k_schwanz_hoch"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Besuch bitten, das Tier nicht anzusehen, nicht anzusprechen und nicht anzufassen. Das Tier darf kommen oder wegbleiben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach einer halben Stunde schnuppert es am Schuh des Gastes."
+    },
+    {
+     "text": "Das Tier zum Besuch bringen, damit er es streicheln kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es windet sich. Der Gast wird zum Grund, den Raum zu meiden."
+    },
+    {
+     "text": "Dem Besuch Futter geben, damit er es dem Tier hinhält.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Bei neugierigen Tieren hilft das. Ein ängstliches Tier gerät in einen Zwiespalt: Es will das Futter und traut sich nicht."
+    },
+    {
+     "text": "Dem Tier vor dem Klingeln seinen Rückzugsort anbieten und die Tür dorthin offen lassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es bleibt dort und hört zu."
+    }
+   ],
+   "wissen": "In den ersten Tagen gibt es am besten gar keinen Besuch. Später gilt: Der Gast ignoriert das Tier, das Tier entscheidet. Bei Hunden, die ihr Zuhause bewachen, hilft ein fester Ablauf mit der Hundetrainerin.",
+   "erstesMal": [
+    "em_besuch_gelassen"
+   ],
+   "album": "Fremde Schuhe im Flur",
+   "schoen": false
+  },
+  {
+   "id": "h_futterneid",
+   "titel": "Am Napf",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "ressourcen_verteidigend",
+    "strasse",
+    "tierhortung",
+    "untergewicht"
+   ],
+   "lage": "Du gehst am fressenden Hund vorbei. Er frisst schneller, senkt den Kopf über den Napf, erstarrt, starrer Blick aus dem Augenwinkel, leises Knurren.",
+   "signale": {
+    "hund": [
+     "h_erstarren",
+     "h_knurren",
+     "h_fixieren"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Abstand halten. Der Napf steht künftig an einem ruhigen Ort, an dem niemand vorbeigehen muss.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er frisst ruhiger."
+    },
+    {
+     "text": "Den Napf wegnehmen, damit er lernt, dass du ihn jederzeit nehmen darfst.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er lernt das Gegenteil: Menschen am Napf bedeuten Verlust. Beim nächsten Mal knurrt er früher."
+    },
+    {
+     "text": "Ihn beim Fressen streicheln, damit er sich an Nähe gewöhnt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er erstarrt. Fressen ist für ihn kein Moment für Nähe."
+    },
+    {
+     "text": "Im Vorbeigehen aus der Entfernung ein besonders gutes Stück in Richtung Napf werfen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Menschen in der Nähe des Napfs bringen jetzt etwas, statt etwas zu nehmen."
+    }
+   ],
+   "wissen": "Knurren ist eine Warnung und damit eine Information. Ein Hund, der Futter verteidigt, hat gelernt, dass es knapp sein kann. Abstand und Hinzugeben statt Wegnehmen lösen das; Kinder bleiben beim Fressen grundsätzlich fern.",
+   "erstesMal": [
+    "em_h_napf_ruhe"
+   ],
+   "album": "Der Napf gehört dir",
+   "schoen": false
+  },
+  {
+   "id": "h_kauartikel",
+   "titel": "Der Kauknochen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "ressourcen_verteidigend",
+    "verfressen",
+    "beharrlich"
+   ],
+   "lage": "Der Hund liegt mit einem Kauartikel auf dem Teppich. Als du näher kommst, hört er auf zu kauen, legt die Pfote darauf, starrer Blick.",
+   "signale": {
+    "hund": []
+   },
+   "antworten": [
+    {
+     "text": "Einen Bogen gehen und ihn in Ruhe kauen lassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er kaut weiter."
+    },
+    {
+     "text": "Etwas Besseres anbieten und den Kauartikel erst aufheben, wenn er von selbst aufgestanden ist.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Tauschen ist die Übung für alle Fälle, in denen er wirklich etwas hergeben muss."
+    },
+    {
+     "text": "Ihm den Kauartikel abnehmen, weil der gute Teppich darunter leidet.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er schnappt in die Luft und trägt künftig alles unter das Bett."
+    },
+    {
+     "text": "Ihm gut zureden und die Hand ausstrecken.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Hand kommt näher, und er weiß nicht, was sie will. Er wird steifer."
+    }
+   ],
+   "wissen": "Tauschen statt Wegnehmen: Wer zuverlässig etwas Gutes für das bekommt, was er abgibt, hat keinen Grund, es zu verteidigen.",
+   "erstesMal": [
+    "em_h_tauschen"
+   ],
+   "album": "Ein fairer Tausch",
+   "schoen": false
+  },
+  {
+   "id": "h_allein_anfang",
+   "titel": "Die ersten Minuten allein",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [
+    "trennungsstress",
+    "anhaenglich",
+    "ausgesetzt"
+   ],
+   "lage": "Du ziehst die Schuhe an. Der Hund steht auf, folgt dir, hechelt, drängt sich zwischen dich und die Tür.",
+   "signale": {
+    "hund": [
+     "h_hecheln_ohne_hitze",
+     "h_folgen"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Schuhe und Jacke mehrmals am Tag anziehen und wieder ausziehen, ohne zu gehen. Später für Sekunden vor die Tür.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Schuhe verlieren ihre Bedeutung."
+    },
+    {
+     "text": "Dich lange und liebevoll verabschieden, damit er weiß, dass du wiederkommst.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Der Abschied wird zum Ereignis, und seine Aufregung wächst."
+    },
+    {
+     "text": "Gleich eine Stunde wegbleiben, dann hat er es hinter sich.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Ein Familienmitglied bleibt bei ihm, und die Hundetrainerin erklärt: Wer zu schnell steigert, fängt von vorn an."
+    },
+    {
+     "text": "Noch warten: Erst wenn er sich im Haus sicher fühlt, beginnt das Üben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "In den ersten Wochen ist immer jemand aus der Familie da."
+    }
+   ],
+   "wissen": "Alleinbleiben wird in sehr kleinen Schritten geübt, und erst dann, wenn der Hund sich zu Hause sicher fühlt. Erwachsene Hunde sollten nicht länger als etwa vier Stunden am Stück allein sein.",
+   "erstesMal": [
+    "em_h_allein_zehn"
+   ],
+   "album": "Nur kurz zum Briefkasten",
+   "schoen": false
+  },
+  {
+   "id": "h_tierarzt",
+   "titel": "Der erste Besuch bei der Tierärztin",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [
+    "beruehrungsempfindlich",
+    "verletzt_gefunden",
+    "menschenscheu"
+   ],
+   "lage": "Im Wartezimmer: Hecheln, Zittern, Blick zur Tür. Katze: flach in der Box, große Pupillen.",
+   "signale": {
+    "hund": [
+     "h_zittern",
+     "h_hecheln_ohne_hitze"
+    ],
+    "katze": [
+     "k_pupillen_gross",
+     "k_verstecken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Einen Termin zu einer ruhigen Zeit ausmachen und beim ersten Mal nur ankommen, wiegen, Futter bekommen, wieder gehen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Praxis ist beim zweiten Mal ein bekannter Ort."
+    },
+    {
+     "text": "Das Tier auf dem Behandlungstisch fest an dich drücken, damit es sich geborgen fühlt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Festhalten nimmt ihm jede Möglichkeit, sich mitzuteilen. Die Tierärztin zeigt dir einen lockeren Halt."
+    },
+    {
+     "text": "Im Wartezimmer Abstand zu anderen Tieren halten oder draußen warten, bis ihr dran seid.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Weniger Reize, weniger Stress."
+    },
+    {
+     "text": "Bei der Katze: die Box mit einem Tuch abdecken und erhöht abstellen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Dunkel und oben fühlt sie sich sicherer."
+    }
+   ],
+   "wissen": "Nach der Einreise sieht die Tierärztin das Tier einmal ganz an. Bei Tieren aus dem Süden und Osten gehören Tests auf durch Zecken und Mücken übertragene Krankheiten dazu, manche erst Wochen nach der Ankunft. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [
+    "em_tierarzt_ruhig"
+   ],
+   "album": "Einmal wiegen, bitte",
+   "schoen": false
+  },
+  {
+   "id": "h_box_training",
+   "titel": "Die Transportbox",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [
+    "schreckhaft",
+    "verletzt_gefunden"
+   ],
+   "lage": "Du holst die Box aus dem Keller. Die Katze erstarrt, Ohren zur Seite, und verschwindet.",
+   "signale": {
+    "katze": [
+     "k_ohren_seitlich",
+     "k_verstecken",
+     "k_starren"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Box offen im Wohnzimmer stehen lassen, mit Decke und ab und zu einem Stück Futter darin.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach einigen Tagen liegt sie darin."
+    },
+    {
+     "text": "Die Katze kurz vor dem Termin schnell greifen und hineinsetzen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es klappt einmal. Beim nächsten Mal ist sie verschwunden, bevor du die Box berührst."
+    },
+    {
+     "text": "Die Box nur zum Tierarzttermin hervorholen, damit sie sonst nicht stört.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "So kündigt die Box immer nur Unangenehmes an."
+    },
+    {
+     "text": "In der Box füttern, erst vor dem Eingang, dann jeden Tag ein Stück weiter innen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Box wird zum Futterplatz."
+    }
+   ],
+   "wissen": "Eine Transportbox, die immer zugänglich ist, wird zum Möbelstück und oft zum Schlafplatz. Dann ist auch der Weg zur Tierärztin kein Kampf.",
+   "erstesMal": [
+    "em_k_box_freiwillig"
+   ],
+   "album": "Die Höhle im Wohnzimmer",
+   "schoen": false
+  },
+  {
+   "id": "h_kratzen_moebel",
+   "titel": "Kratzspuren am Sofa",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [
+    "lebhaft",
+    "kletterfreudig",
+    "freigang_gewohnt"
+   ],
+   "lage": "Die Katze streckt sich lang an der Sofaecke und kratzt mit beiden Vorderpfoten.",
+   "signale": {
+    "katze": [
+     "k_strecken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Einen stabilen, hohen Kratzbaum direkt neben die Sofaecke stellen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Sie probiert ihn noch am selben Abend aus."
+    },
+    {
+     "text": "Sie hochheben und ihre Pfoten am Kratzbaum reiben.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie windet sich los und meidet den Kratzbaum."
+    },
+    {
+     "text": "Den Kratzbaum ins Arbeitszimmer stellen, wo er nicht stört.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Katzen kratzen dort, wo sie sich aufhalten und wo es jeder sieht. Das Sofa bleibt beliebter."
+    },
+    {
+     "text": "Die Sofaecke vorübergehend abdecken und daneben eine Kratzmatte anbringen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die erwünschte Stelle wird die bequemere."
+    }
+   ],
+   "wissen": "Kratzen pflegt die Krallen und markiert das Revier über Duftdrüsen an den Pfoten. Es lässt sich nicht abgewöhnen, nur umlenken. Krallen entfernen ist verboten.",
+   "erstesMal": [
+    "em_k_kratzbaum"
+   ],
+   "album": "Hier bitte",
+   "schoen": false
+  },
+  {
+   "id": "h_auto",
+   "titel": "Einsteigen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "ausgesetzt",
+    "jagdhund_aussortiert",
+    "empfindlicher_magen",
+    "schreckhaft"
+   ],
+   "lage": "Die Heckklappe geht auf. Der Hund weicht zurück, Rute tief, hechelt, speichelt.",
+   "signale": {
+    "hund": [
+     "h_rute_eingeklemmt",
+     "h_hecheln_ohne_hitze",
+     "h_rueckzug"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Am stehenden Auto füttern, Türen offen, Motor aus. Einsteigen erst an einem anderen Tag.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er schnüffelt am Trittbrett."
+    },
+    {
+     "text": "Ihn hineinheben und gleich losfahren, eine kurze Fahrt schadet nicht.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er zittert die ganze Fahrt und will beim nächsten Mal nicht einmal in die Garage."
+    },
+    {
+     "text": "Eine Rampe oder die niedrigere Seitentür anbieten und selbst zuerst einsteigen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er folgt dir mit den Vorderpfoten."
+    },
+    {
+     "text": "Die erste Fahrt gleich zu einem schönen Ziel machen, etwa zur eingezäunten Wiese.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Ein gutes Ziel hilft, wenn das Einsteigen schon klappt."
+    }
+   ],
+   "wissen": "Für manche Tierschutzhunde endete die letzte lange Autofahrt in einem völlig fremden Leben, für andere mit dem Zurückgelassenwerden. Das Auto muss neu lernen dürfen, ein guter Ort zu sein. Im Auto ist der Hund immer gesichert und bleibt nie allein darin zurück.",
+   "erstesMal": [
+    "em_h_auto"
+   ],
+   "album": "Vier Pfoten im Kofferraum",
+   "schoen": false
+  },
+  {
+   "id": "h_fremder_hund",
+   "titel": "Hund von vorn",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "hunde_unsicher",
+    "kette",
+    "schreckhaft",
+    "wachsam"
+   ],
+   "lage": "Auf dem Gehweg kommt ein Hund entgegen. Deiner wird langsamer, fixiert, Rute steif, schließt das Maul.",
+   "signale": {
+    "hund": [
+     "h_fixieren",
+     "h_langsam_werden"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Rechtzeitig die Straßenseite wechseln oder einen großen Bogen gehen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er schaut hinüber und dann zu dir."
+    },
+    {
+     "text": "Die Leine kurz nehmen und zügig geradeaus vorbeigehen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Frontal und ohne Ausweichmöglichkeit: Er bellt und springt in die Leine."
+    },
+    {
+     "text": "Stehen bleiben, damit die Hunde sich begrüßen können.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "An der Leine kann keiner ausweichen. Beide stehen steif."
+    },
+    {
+     "text": "Abstand schaffen und jeden ruhigen Blick zum anderen Hund mit Futter belohnen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Fremde Hunde kündigen jetzt etwas Gutes an."
+    }
+   ],
+   "wissen": "Hunde, die höflich sind, gehen im Bogen aufeinander zu. Der schmale Gehweg zwingt sie zum Gegenteil. Abstand ist keine Schwäche, sondern gute Hundesprache.",
+   "erstesMal": [
+    "em_h_begegnung_bogen"
+   ],
+   "album": "Der große Bogen",
+   "schoen": false
+  },
+  {
+   "id": "h_kinder",
+   "titel": "Kinder zu Besuch",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "kinder_unsicher",
+    "schreckhaft",
+    "geraeuschempfindlich",
+    "ressourcen_verteidigend"
+   ],
+   "lage": "Ein Kind läuft auf das Tier zu und will es umarmen. Hund: dreht den Kopf weg, züngelt, das Weiße im Auge wird sichtbar. Katze: Ohren flach, Schwanz peitscht.",
+   "signale": {
+    "hund": [
+     "h_zuengeln",
+     "h_kopf_abwenden"
+    ],
+    "katze": [
+     "k_ohren_flach",
+     "k_schwanz_peitscht",
+     "k_ohr_dreht"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Dazwischengehen und dem Kind zeigen: stehen bleiben, Hand hinhalten, warten, ob das Tier kommt.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Das Tier schnuppert kurz und geht wieder. Alle sind zufrieden."
+    },
+    {
+     "text": "Das Tier festhalten, damit das Kind es einmal streicheln kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Das Tier hat alles getan, um zu sagen, dass es das nicht möchte. Niemand hat zugehört."
+    },
+    {
+     "text": "Dem Tier den Weg zum Rückzugsort frei machen und den Kindern erklären, dass dort nicht gestört wird.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es geht hin und legt sich ab. Die Kinder malen ein Schild für die Tür."
+    },
+    {
+     "text": "Sagen: „Der tut nichts“, und die Kinder machen lassen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Auch das freundlichste Tier hat eine Grenze. Kinder und Tiere bleiben nie unbeaufsichtigt."
+    }
+   ],
+   "wissen": "Wegsehen, Züngeln und Gähnen sind höfliche Bitten um Abstand. Wer sie übersieht, zwingt das Tier, deutlicher zu werden. Umarmungen mögen die wenigsten Tiere.",
+   "erstesMal": [],
+   "album": "Erst fragen, dann streicheln",
+   "schoen": false
+  },
+  {
+   "id": "h_unbekanntes_ding",
+   "titel": "Das Ding am Wegrand",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "im_tierheim_geboren",
+    "kennt_kein_haus",
+    "vorsichtig",
+    "kette"
+   ],
+   "lage": "Eine Mülltonne steht heute auf dem Gehweg. Der Hund bleibt stehen, streckt den Hals, macht sich lang, bellt einmal und weicht zurück.",
+   "signale": {
+    "hund": [
+     "h_rueckzug",
+     "h_wachsam"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Stehen bleiben und ihm Zeit zum Schauen geben. Geht er näher, loben. Will er nicht, einen Bogen gehen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er schnüffelt aus zwei Metern und geht dann vorbei."
+    },
+    {
+     "text": "Selbst zur Tonne gehen, sie anfassen und in ruhigem Ton zeigen, dass nichts passiert.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Manchen Hunden hilft das Vorbild, ziehen darfst du ihn nicht."
+    },
+    {
+     "text": "Ihn an der Leine zur Tonne führen, damit er merkt, dass sie harmlos ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Näher als er will, ist zu nah."
+    },
+    {
+     "text": "Ihn auf den Arm nehmen und trösten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er kann sich das Ding nicht selbst ansehen und lernt nichts darüber."
+    }
+   ],
+   "wissen": "Hunde, die in den ersten Lebenswochen kaum etwas erlebt haben, müssen als Erwachsene nachholen, was Welpen nebenbei lernen. Selbst erkunden dürfen ist dabei der wichtigste Teil.",
+   "erstesMal": [],
+   "album": "Die Tonne war gestern noch nicht da",
+   "schoen": false
+  },
+  {
+   "id": "h_gewitter",
+   "titel": "Gewitter",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "geraeuschempfindlich",
+    "schreckhaft",
+    "feinfuehlig",
+    "jagdhund_aussortiert"
+   ],
+   "lage": "Hund: hechelt, zittert, läuft umher, drängt sich in Bad oder Flur. Katze: verschwindet im Schrank.",
+   "signale": {
+    "hund": [
+     "h_zittern",
+     "h_hecheln_ohne_hitze"
+    ],
+    "katze": [
+     "k_von_oben_beobachten"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Rollläden herunterlassen, Licht an, den Rückzugsort zugänglich halten und selbst ruhig in der Nähe bleiben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Das Tier liegt an seinem Platz und atmet ruhiger."
+    },
+    {
+     "text": "Das Tier fest in eine Decke wickeln und im Arm halten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Wer nicht weg kann, bekommt mehr Angst. Es strampelt sich frei."
+    },
+    {
+     "text": "Es darf sich an dich lehnen, wenn es von selbst kommt. Du bleibst ruhig sitzen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nähe anbieten ist etwas anderes als festhalten. Angst wird durch Zuwendung nicht verstärkt."
+    },
+    {
+     "text": "Es aus dem Versteck holen, damit es bei der Familie ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Das Versteck war seine Lösung."
+    }
+   ],
+   "wissen": "Angst ist ein Gefühl und kein Verhalten, das man durch Trost „belohnen“ könnte. Ruhige Nähe hilft. Festhalten hilft nicht. Bei starker Geräuschangst berät die Tierärztin.",
+   "erstesMal": [
+    "em_gewitter_ruhe"
+   ],
+   "album": "Es donnert, und du bist da",
+   "schoen": false
+  },
+  {
+   "id": "h_buersten",
+   "titel": "Die Bürste",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "langes_fell",
+    "beruehrungsempfindlich",
+    "narben"
+   ],
+   "lage": "Du zeigst die Bürste. Hund: dreht den Kopf zur Bürste, versteift sich. Katze: Haut zuckt, Schwanzspitze schlägt.",
+   "signale": {
+    "hund": [],
+    "katze": [
+     "k_schwanz_peitscht",
+     "k_schwanzspitze_zuckt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Bürste beschnuppern lassen, ein Strich an der Schulter, Futter, Pause. Morgen zwei Striche.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es bleibt stehen und wartet auf den nächsten."
+    },
+    {
+     "text": "Die verfilzte Stelle am Bauch zuerst angehen, weil sie am dringendsten ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Das ist die empfindlichste Stelle. Das Tier dreht sich weg und geht."
+    },
+    {
+     "text": "Alles in einem Durchgang erledigen und es dabei gut festhalten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Fertig wird das Fell, aber die Bürste ist ab jetzt ein Grund zu verschwinden."
+    },
+    {
+     "text": "Aufhören, sobald die Schwanzspitze schlägt oder der Körper steif wird.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Wer rechtzeitig aufhört, darf wiederkommen."
+    }
+   ],
+   "wissen": "Pflege gelingt, wenn das Tier jederzeit gehen darf. Kleine Einheiten mit Pausen bringen mehr als eine große mit Festhalten. Starke Verfilzungen löst die Tierarztpraxis.",
+   "erstesMal": [
+    "em_buersten"
+   ],
+   "album": "Ein Strich, eine Pause",
+   "schoen": false
+  },
+  {
+   "id": "h_zusammenfuehrung_katzen",
+   "titel": "Die zweite Katze",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "katzenvertraeglich",
+    "einzeltier"
+   ],
+   "lage": "Unter der Tür des sicheren Zimmers: Schnüffeln von beiden Seiten, ein Fauchen, eine Pfote im Türspalt.",
+   "signale": {
+    "katze": [
+     "k_fauchen"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Tür geschlossen halten und Decken zwischen beiden Katzen tauschen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Beide schnuppern lange an der fremden Decke."
+    },
+    {
+     "text": "Die Tür öffnen, die beiden regeln das unter sich.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es gibt Geschrei und Fellbüschel. Ihr fangt von vorn an, mit mehr Misstrauen als vorher."
+    },
+    {
+     "text": "Beide beiderseits einer Gittertür füttern, mit so viel Abstand, dass beide fressen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Sobald der Geruch bekannt ist."
+    },
+    {
+     "text": "Die neue Katze auf den Arm nehmen und der anderen vor die Nase halten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Keine von beiden kann ausweichen."
+    }
+   ],
+   "wissen": "Katzen werden in Schritten zusammengeführt: getrennte Zimmer, Gerüche tauschen, Sichtkontakt durch ein Gitter, kurze Treffen. Das dauert Wochen bis Monate, und Fauchen am Anfang ist normal.",
+   "erstesMal": [
+    "em_k_nasengruss",
+    "em_zweittier_frieden"
+   ],
+   "album": "Eine Tür dazwischen",
+   "schoen": false
+  },
+  {
+   "id": "h_hund_trifft_katze",
+   "titel": "Hund und Katze",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "jagdlich_motiviert",
+    "katzen_unvertraeglich"
+   ],
+   "lage": "Hund: starrt, Körper gespannt, fiept. Katze: auf dem Schrank, Schwanz dick, Pupillen groß.",
+   "signale": {
+    "hund": [
+     "h_fiepen",
+     "h_fixieren"
+    ],
+    "katze": [
+     "k_pupillen_gross",
+     "k_starren",
+     "k_von_oben_beobachten"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Hund an der Leine führen, die Katze hat einen Fluchtweg nach oben. Jeder Blick weg von der Katze wird belohnt.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der Hund schaut dich an, die Katze putzt sich eine Pfote."
+    },
+    {
+     "text": "Beide zusammen in einem Raum lassen, damit sie sich aneinander gewöhnen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Katze rennt, der Hund rennt hinterher. Ein Familienmitglied trennt sie rechtzeitig."
+    },
+    {
+     "text": "Die Katze dem Hund auf dem Arm hinhalten, damit er schnuppern kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Katze kann nicht weg. Du bekommst die Krallen ab."
+    },
+    {
+     "text": "Ein Türgitter einbauen, durch das die Katze passt und der Hund nicht.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Katze bestimmt den Abstand."
+    }
+   ],
+   "wissen": "Rennt die Katze, rennt der Hund hinterher. Deshalb braucht die Katze sichere Wege nach oben, und der Hund lernt an der Leine, dass Wegschauen sich lohnt. Unbeaufsichtigt bleiben beide erst, wenn es lange ruhig war.",
+   "erstesMal": [
+    "em_zweittier_frieden"
+   ],
+   "album": "Oben Katze, unten Hund",
+   "schoen": false
+  },
+  {
+   "id": "h_hand_von_oben",
+   "titel": "Die erhobene Hand",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "schreckhaft",
+    "menschenscheu",
+    "strasse",
+    "kette",
+    "maenner_unsicher"
+   ],
+   "lage": "Du greifst über dem Tier nach etwas im Regal. Es duckt sich flach, kneift die Augen zu, erstarrt.",
+   "signale": {
+    "hund": [
+     "h_erstarren",
+     "h_geduckt",
+     "h_fixieren"
+    ],
+    "katze": [
+     "k_ducken",
+     "k_starren",
+     "k_erstarren"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Bewegung ruhig beenden, einen Schritt zurücktreten, zur Seite schauen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es schüttelt sich und kommt wieder."
+    },
+    {
+     "text": "Dich sofort hinunterbeugen und es streicheln, um zu zeigen, dass du nichts Böses wolltest.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Noch eine Hand von oben. Es duckt sich tiefer."
+    },
+    {
+     "text": "Dich künftig bei allem, was über seinem Kopf passiert, mit ruhiger Stimme ankündigen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Angekündigte Bewegungen verlieren den Schrecken."
+    },
+    {
+     "text": "So tun, als wäre nichts, und weitermachen.",
+     "art": "neutral",
+     "wert": 0,
+     "folge": "Das schadet nicht, aber gelernt wird wenig."
+    }
+   ],
+   "wissen": "Ducken vor erhobenen Händen kann eine Geschichte haben oder einfach Unsicherheit sein. In beiden Fällen gilt: langsam, seitlich, angekündigt.",
+   "erstesMal": [],
+   "album": "Nur das Regal",
+   "schoen": false
+  },
+  {
+   "id": "h_sofa",
+   "titel": "Die Sofafrage",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Das Tier liegt auf dem Sofa und sieht dich an. Bei Hausregel „nein“: Ein Familienmitglied hat es gestern erlaubt.",
+   "signale": {
+    "hund": [
+     "h_weicher_blick"
+    ],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Die Regel in der Familie besprechen und sich auf eine einigen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Erst wenn alle dasselbe tun, kann das Tier die Regel lernen."
+    },
+    {
+     "text": "Bei „nein“: einen bequemen Platz neben dem Sofa anbieten und jedes Hinlegen dort belohnen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Der eigene Platz wird attraktiver."
+    },
+    {
+     "text": "Heute erlauben, morgen nicht, je nach Laune.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Für das Tier ist das keine Regel, sondern ein Rätsel. Es probiert es weiter."
+    },
+    {
+     "text": "Das Tier vom Sofa schieben.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Manche Tiere lassen das zu, andere verteidigen den Platz. Besser: mit Futter herunterlocken und den erlaubten Platz belohnen."
+    }
+   ],
+   "wissen": "Welche Hausregeln gelten, entscheidet die Familie. Wichtig ist nur, dass alle sie gleich handhaben. Dann lernt das Tier sie schnell.",
+   "erstesMal": [],
+   "album": "Sofa: ja oder nein",
+   "schoen": false
+  },
+  {
+   "id": "h_betteln",
+   "titel": "Am Esstisch",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "verfressen",
+    "strasse",
+    "beharrlich"
+   ],
+   "lage": "Der Hund sitzt neben dem Tisch, fixiert die Gabel, speichelt, legt eine Pfote auf dein Knie.",
+   "signale": {
+    "hund": [
+     "h_fixieren"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Ihm vor dem Essen etwas zum Kauen auf seinem Platz geben und nichts vom Tisch reichen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Er kaut, ihr esst."
+    },
+    {
+     "text": "Ihm ein kleines Stück geben, damit er Ruhe gibt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er hat gelernt: Pfote aufs Knie wirkt. Morgen sitzt er wieder da."
+    },
+    {
+     "text": "Ihn während des Essens aussperren.",
+     "art": "neutral",
+     "wert": 0,
+     "folge": "Ruhe am Tisch, aber er jault vor der Tür und lernt nichts."
+    },
+    {
+     "text": "Ruhiges Liegen auf seinem Platz nach dem Essen mit Futter aus seinem Napf belohnen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Er lernt: Auf dem eigenen Platz zu liegen lohnt sich."
+    }
+   ],
+   "wissen": "Verhalten, das sich lohnt, wird häufiger. Ein einziges Stück vom Tisch macht aus einem Versuch eine Gewohnheit. Viele Speisen von Menschen sind für Hunde außerdem ungesund oder giftig.",
+   "erstesMal": [],
+   "album": "Dein Platz, unser Tisch",
+   "schoen": false
+  },
+  {
+   "id": "h_kippfenster",
+   "titel": "Das gekippte Fenster",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [
+    "kletterfreudig",
+    "neugierig",
+    "freigang_gewohnt"
+   ],
+   "lage": "Die Katze sitzt auf der Fensterbank und reckt sich zum Spalt des gekippten Fensters, eine Pfote schon am Rahmen.",
+   "signale": {
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Das Fenster schließen und einen Kippfensterschutz anbringen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Lüften geht jetzt gefahrlos."
+    },
+    {
+     "text": "Sie machen lassen, Katzen sind geschickt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Katzenverhaltensberaterin erklärt: Katzen rutschen in den Spalt und kommen allein nicht mehr heraus."
+    },
+    {
+     "text": "Nur noch lüften, wenn die Katze in einem anderen Zimmer ist.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Das funktioniert, bis es einmal vergessen wird."
+    },
+    {
+     "text": "Fenster und Balkon mit Netz sichern und einen Liegeplatz am Fenster einrichten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Sie liegt stundenlang dort und schaut hinaus, sicher hinter dem Netz."
+    }
+   ],
+   "wissen": "Gekippte Fenster sind für Katzen eine der größten Gefahren in der Wohnung. Ein Schutzgitter kostet wenig und verhindert schwere Verletzungen.",
+   "erstesMal": [
+    "em_k_fensterplatz"
+   ],
+   "album": "Aussicht mit Netz",
+   "schoen": false
+  },
+  {
+   "id": "h_haende_spiel",
+   "titel": "Hände sind kein Spielzeug",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "handaufzucht",
+    "jungtier",
+    "verspielt",
+    "lebhaft"
+   ],
+   "lage": "Die Katze lauert auf deine Hand, springt sie an, hält sie mit den Vorderpfoten und tritt mit den Hinterbeinen.",
+   "signale": {
+    "katze": [
+     "k_verstecken",
+     "k_lauern"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Hand still halten, bis sie loslässt, und dann mit der Spielangel weiterspielen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Angel ist ohnehin die bessere Beute."
+    },
+    {
+     "text": "Mit den Fingern weiterzappeln, weil es so lustig aussieht.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie lernt: Hände sind Beute. Mit erwachsenen Krallen ist das nicht mehr lustig."
+    },
+    {
+     "text": "Mehrmals am Tag kurze Jagdspiele mit der Angel anbieten, am Ende gibt es einen Happen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Lauern, Fangen, Fressen: Die Jagd ist vollständig."
+    },
+    {
+     "text": "Die Hand schnell wegziehen.",
+     "art": "neutral",
+     "wert": 0,
+     "folge": "Schnelle Bewegung macht die Hand noch spannender."
+    }
+   ],
+   "wissen": "Katzen spielen Jagd. Sie brauchen dafür Beute, die sie fangen dürfen, und das sind nie Hände oder Füße.",
+   "erstesMal": [
+    "em_k_spielangel"
+   ],
+   "album": "Beute an der Schnur",
+   "schoen": false
+  },
+  {
+   "id": "h_freigang",
+   "titel": "Die Tür nach draußen",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "freigang_gewohnt",
+    "wohnungshaltung",
+    "fiv_positiv",
+    "blind",
+    "taub"
+   ],
+   "lage": "Die Katze sitzt täglich an der Terrassentür, ruft, reibt sich am Rahmen.",
+   "signale": {
+    "katze": [
+     "k_flanke_reiben"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Prüfen: Ist sie gechippt, registriert, kastriert und seit mindestens vier Wochen im Haus? Dann vor einer Mahlzeit die Tür öffnen und dabeibleiben.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Sie schnuppert lange, geht ein paar Schritte und kommt zum Fressen wieder herein."
+    },
+    {
+     "text": "Sie schon in der ersten Woche hinauslassen, weil sie so unglücklich ruft.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Vermittlerin rät dringend ab: Sie kennt ihr neues Zuhause noch nicht als ihr Zuhause."
+    },
+    {
+     "text": "Sie an Geschirr und Leine hinaustragen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Manchen Katzen hilft das für die ersten Erkundungen, viele mögen kein Geschirr."
+    },
+    {
+     "text": "Abends rufen, mit der Futterdose klappern und nachts drinnen behalten.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Der Rhythmus gibt Sicherheit."
+    }
+   ],
+   "wissen": "Freigang gibt es frühestens nach einigen Wochen, wenn die Katze ihr Zuhause kennt. Vorher muss sie kastriert, gechippt und in einem Haustierregister eingetragen sein; in vielen Gemeinden ist das Pflicht.",
+   "erstesMal": [
+    "em_k_freigang",
+    "em_k_rueckkehr"
+   ],
+   "album": "Drei Schritte hinaus",
+   "schoen": false
+  },
+  {
+   "id": "h_rueckruf_wild",
+   "titel": "Etwas im Gebüsch",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "jagdlich_motiviert",
+    "jagdhund_aussortiert",
+    "nasenarbeit",
+    "rennen"
+   ],
+   "lage": "Der Hund erstarrt, eine Vorderpfote angehoben, Rute steif, Nase im Wind. Die Schleppleine liegt locker.",
+   "signale": {
+    "hund": [
+     "h_erstarren",
+     "h_fixieren",
+     "h_entspannt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Schleppleine sichern, kurz warten und ihn belohnen, sobald er sich von selbst umdreht.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Sich vom Reiz abzuwenden wird zur lohnenden Idee."
+    },
+    {
+     "text": "Die Leine abmachen, damit er dem Reiz kurz nachgehen und sich austoben kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Hundetrainerin hält dich zurück: Ein Hund auf einer Spur hört nichts mehr."
+    },
+    {
+     "text": "Laut und wiederholt rufen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Dein Rufen wird zum Hintergrundgeräusch. Ein Signal, das zehnmal nicht befolgt wird, bedeutet nichts mehr."
+    },
+    {
+     "text": "Ihm etwas anbieten, das seine Nase beschäftigt: Futter ins Gras streuen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Suchen darf er, nur eben hier."
+    }
+   ],
+   "wissen": "Jagdverhalten lässt sich nicht abtrainieren, aber lenken. Viele frühere Jagdhunde laufen ihr Leben lang nur an der Schleppleine oder auf eingezäunten Flächen frei und sind damit zufrieden.",
+   "erstesMal": [
+    "em_h_rueckruf"
+   ],
+   "album": "Umgedreht",
+   "schoen": false
+  },
+  {
+   "id": "h_gartenzaun",
+   "titel": "Die Lücke im Zaun",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "ausbruchskuenstler",
+    "jagdlich_motiviert",
+    "eigenstaendig",
+    "strasse"
+   ],
+   "lage": "Der Hund läuft den Zaun ab, bleibt an einer Ecke stehen, scharrt, stellt sich am Zaun auf.",
+   "signale": {
+    "hund": [
+     "h_rueckzug"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Zaun prüfen und erhöhen oder unten sichern. Bis dahin ist er im Garten an der Schleppleine.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Ecke ist dicht."
+    },
+    {
+     "text": "Ihn nur noch unter Aufsicht in den Garten lassen und ihm dort Aufgaben geben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Ein Garten mit Suchspiel ist spannender als der Zaun."
+    },
+    {
+     "text": "Darauf vertrauen, dass er inzwischen weiß, wo er hingehört.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Am Abend hängt er mit den Vorderpfoten über der Zaunkante. Ein Familienmitglied holt ihn herunter. Der Zaun wird noch heute erhöht."
+    },
+    {
+     "text": "Ihn im Garten anbinden.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Vermittlerin widerspricht: Anbinden ist keine Lösung, schon gar nicht für einen Hund, der das kennt."
+    }
+   ],
+   "wissen": "Ein Zaun muss zum Hund passen. Manche Hunde springen aus dem Stand erstaunlich hoch, andere graben sich darunter durch. Die Vorkontrolle fragt deshalb nach Höhe und Zustand.",
+   "erstesMal": [],
+   "album": "Dicht",
+   "schoen": false
+  },
+  {
+   "id": "h_silvester",
+   "titel": "Der Jahreswechsel",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "geraeuschempfindlich",
+    "schreckhaft"
+   ],
+   "lage": "Erste Böller am Nachmittag. Zusammenzucken, Hecheln, Zittern, Rückzug.",
+   "signale": {
+    "hund": [
+     "h_zittern",
+     "h_hecheln_ohne_hitze"
+    ],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Die letzte Runde früh und doppelt gesichert drehen, dann Rollläden zu, Licht und leise Musik an, alle bleiben zu Hause.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Um Mitternacht liegt das Tier an seinem Rückzugsort."
+    },
+    {
+     "text": "Um Mitternacht mit dem Hund vor die Tür gehen, damit er sieht, dass nichts passiert.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Familie redet es dir aus. Rund um den Jahreswechsel entlaufen besonders viele Tiere."
+    },
+    {
+     "text": "Zur Party gehen, das Tier schläft ja sowieso.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Ein Familienmitglied bleibt daheim und schreibt ins Familienbuch, wie die Nacht war."
+    },
+    {
+     "text": "Schon Wochen vorher mit der Tierärztin sprechen, wenn das Tier starke Geräuschangst hat.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Ihr habt einen Plan, bevor es laut wird."
+    }
+   ],
+   "wissen": "Hunde und Katzen hören viel feiner als Menschen. Zu Silvester bleiben Freigänger im Haus, Hunde sind draußen doppelt gesichert, und niemand lässt das Tier allein.",
+   "erstesMal": [
+    "em_silvester_ruhe"
+   ],
+   "album": "Ein leises neues Jahr",
+   "schoen": false
+  },
+  {
+   "id": "h_allein_laenger",
+   "titel": "Eine Stunde",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "trennungsstress"
+   ],
+   "lage": "Auf der Kamera: Der Hund liegt, hebt nach zwanzig Minuten den Kopf, steht auf, geht zur Tür, hechelt.",
+   "signale": {
+    "hund": [
+     "h_hecheln_ohne_hitze"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Zurückkommen, bevor er unruhig wird, und beim nächsten Mal kürzer bleiben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Lieber zehn gute Übungen als eine zu lange."
+    },
+    {
+     "text": "Draußen warten, bis er aufgibt und sich wieder hinlegt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Was wie Ruhe aussieht, ist Erschöpfung. Beim nächsten Mal beginnt die Unruhe früher."
+    },
+    {
+     "text": "Vor dem Gehen eine Runde drehen und ihm etwas zum Kauen dalassen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Müde und beschäftigt fällt das Warten leichter."
+    },
+    {
+     "text": "Die Dauer jeden Tag verdoppeln.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Zu große Sprünge werfen zurück."
+    }
+   ],
+   "wissen": "Die Dauer wächst in kleinen, unregelmäßigen Schritten, und immer nur so weit, wie der Hund ruhig bleibt. Rückschritte gehören dazu.",
+   "erstesMal": [
+    "em_h_allein_stunde"
+   ],
+   "album": "Bis gleich",
+   "schoen": false
+  },
+  {
+   "id": "h_medikament",
+   "titel": "Die Tablette",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "leishmaniose_positiv",
+    "nierenschwaeche",
+    "arthrose",
+    "fiv_positiv",
+    "reisekrankheit_kontrolle"
+   ],
+   "lage": "Das Tier riecht die Tablette, wendet den Kopf ab, presst das Maul zu, geht rückwärts.",
+   "signale": {
+    "hund": [
+     "h_kopf_abwenden"
+    ],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Die Tablette in einem Happen verstecken, den die Tierärztin empfohlen hat, davor und danach je ein Happen ohne.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der zweite Happen ist weg, bevor es etwas merkt."
+    },
+    {
+     "text": "Das Maul öffnen und die Tablette tief hineinschieben.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Einmal klappt es. Danach lässt es sich am Kopf nicht mehr anfassen."
+    },
+    {
+     "text": "Die Tablette zerdrücken und ins Futter mischen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Manche Medikamente dürfen nicht zerkleinert werden, und manches Tier rührt das ganze Futter nicht mehr an. Erst die Tierärztin fragen."
+    },
+    {
+     "text": "Die Gabe immer zur selben Zeit mit einem Ritual verbinden.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Was vorhersehbar ist, verliert den Schrecken."
+    }
+   ],
+   "wissen": "Chronisch kranke Tiere können mit regelmäßigen Medikamenten und Kontrollen lange gut leben. Wie ein Medikament gegeben wird, erklärt immer die Tierärztin. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [
+    "em_medikament"
+   ],
+   "album": "Drei Happen, einer mit Füllung",
+   "schoen": false
+  },
+  {
+   "id": "h_bellen_zaun",
+   "titel": "Jemand am Zaun",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "wachsam",
+    "territorial",
+    "hofhund",
+    "herdenarbeit"
+   ],
+   "lage": "Ein Spaziergänger geht am Garten vorbei. Der Hund rennt zum Zaun, steife Haltung, tiefes Bellen, Nackenfell gesträubt.",
+   "signale": {
+    "hund": []
+   },
+   "antworten": [
+    {
+     "text": "Ihn ruhig abholen, ins Haus mitnehmen und dort für das Mitkommen belohnen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Der Garten ist kein Posten, den er allein halten muss."
+    },
+    {
+     "text": "Vom Fenster aus rufen, er soll aufhören.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Aus seiner Sicht bellst du mit."
+    },
+    {
+     "text": "Ihn nicht mehr allein im Garten lassen und die Sicht zur Straße mit einer Hecke oder Matte nehmen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Was er nicht sieht, muss er nicht melden."
+    },
+    {
+     "text": "Mit der Hundetrainerin üben: Jemand geht vorbei, er schaut hin, schaut zu dir, bekommt Futter.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Das braucht viele Wiederholungen."
+    }
+   ],
+   "wissen": "Wachen ist für manche Hunde eine Aufgabe, die sie sehr ernst nehmen. Sie brauchen Menschen, die ihnen diese Aufgabe abnehmen, statt sie damit allein zu lassen.",
+   "erstesMal": [
+    "em_h_zaun_ruhe"
+   ],
+   "album": "Ich habe es gesehen",
+   "schoen": false
+  },
+  {
+   "id": "h_nachtaktiv",
+   "titel": "Um drei Uhr nachts",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "nachtaktiv",
+    "jungtier",
+    "lebhaft",
+    "lautfreudig"
+   ],
+   "lage": "Rennrunden durch den Flur, Rufen vor der Schlafzimmertür, Pfote unter der Tür.",
+   "signale": {
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Abends ausgiebig mit der Angel spielen und danach die letzte Mahlzeit geben.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Jagen, fressen, putzen, schlafen: Das ist die Reihenfolge der Katze."
+    },
+    {
+     "text": "Aufstehen und füttern, damit Ruhe ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie hat gelernt, wie man um drei Uhr Futter bestellt."
+    },
+    {
+     "text": "Einen Futterautomaten für die frühen Morgenstunden einstellen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Das Futter kommt, ohne dass du aufstehst."
+    },
+    {
+     "text": "Aufstehen und mit ihr spielen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Für dich eine Ausnahme, für sie ab jetzt der Plan."
+    }
+   ],
+   "wissen": "Katzen sind in der Dämmerung am aktivsten. Wer den Tag mit Spiel und Futter füllt und nachts nicht reagiert, verschiebt ihren Rhythmus. Bei älteren Katzen kann nächtliches Rufen auch gesundheitliche Gründe haben; dann schaut die Tierärztin danach.",
+   "erstesMal": [
+    "em_k_nachtruhe"
+   ],
+   "album": "Schlaf gut",
+   "schoen": false
+  },
+  {
+   "id": "h_zecken",
+   "titel": "Nach dem Spaziergang",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "langes_fell",
+    "viel_bewegung"
+   ],
+   "lage": "Der Hund kratzt sich am Hals. Hinter dem Ohr sitzt etwas Kleines, Dunkles.",
+   "signale": {
+    "hund": [
+     "h_wachsam",
+     "h_sich_kratzen"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Hund nach jeder Runde in der Saison absuchen: Kopf, Ohren, Achseln, zwischen den Zehen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Du findest sie, bevor sie sich festsetzt."
+    },
+    {
+     "text": "Die Zecke mit einer Zeckenzange gerade herausziehen und die Stelle beobachten.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Sie ist draußen. Du merkst dir die Stelle und schaust morgen noch einmal nach."
+    },
+    {
+     "text": "Öl oder Kleber auf die Zecke geben, damit sie von selbst abfällt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Tierärztin rät davon ab."
+    },
+    {
+     "text": "Abwarten, sie fällt irgendwann ab.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Je länger sie saugt, desto höher das Risiko für Krankheiten."
+    }
+   ],
+   "wissen": "Zecken können Krankheiten übertragen. Absuchen nach dem Spaziergang und ein Schutz, den die Tierärztin empfiehlt, gehören in der Saison zur Pflege. Im Sommer lohnt zusätzlich der Blick auf Grannen in Ohren und Pfoten. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [],
+   "album": "Gründlich nachgesehen",
+   "schoen": false
+  },
+  {
+   "id": "h_schokolade",
+   "titel": "Die Tafel auf dem Couchtisch",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "verfressen",
+    "strasse",
+    "neugierig",
+    "untergewicht"
+   ],
+   "lage": "Papier knistert. Der Hund steht am Couchtisch, die Nase in einer aufgerissenen Verpackung.",
+   "signale": {
+    "hund": []
+   },
+   "antworten": [
+    {
+     "text": "Ihm ruhig etwas Besseres anbieten, die Schokolade sichern und die Tierarztpraxis anrufen: was, wie viel, wie schwer ist der Hund.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Er hat nur am Papier geleckt. Die Praxis gibt Entwarnung."
+    },
+    {
+     "text": "Hinrennen und ihm die Packung aus dem Maul reißen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er schluckt hastig, was er hat. Hektik macht aus Beute etwas Wertvolles."
+    },
+    {
+     "text": "Abwarten, ob er Beschwerden bekommt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Bei Verdacht auf Giftiges wird nicht gewartet, sondern sofort angerufen."
+    },
+    {
+     "text": "Ab heute alles Essbare außer Reichweite lagern.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Was nicht herumliegt, wird nicht gefressen."
+    }
+   ],
+   "wissen": "Schokolade ist für Hunde und Katzen giftig, dunkle besonders. Gefährlich sind auch Trauben und Rosinen, Xylit (Birkenzucker) und Macadamianüsse. Bei Verdacht sofort die Tierarztpraxis anrufen. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [],
+   "album": "Noch einmal gut gegangen",
+   "schoen": false
+  },
+  {
+   "id": "h_lilien",
+   "titel": "Der Blumenstrauß",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [
+    "neugierig",
+    "verspielt"
+   ],
+   "lage": "Auf dem Tisch steht ein Strauß mit Lilien. Die Katze reckt sich, schnuppert an den Blüten, gelber Pollen an den Schnurrhaaren.",
+   "signale": {
+    "katze": [
+     "k_schnurren",
+     "k_nasenkuss"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Den Strauß sofort aus der Wohnung bringen, den Pollen mit einem feuchten Tuch abwischen und die Tierarztpraxis anrufen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Du warst schnell genug."
+    },
+    {
+     "text": "Die Vase auf ein hohes Regal stellen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Für eine Katze ist kein Regal zu hoch, und auch Pollen und Blumenwasser sind giftig."
+    },
+    {
+     "text": "Abwarten, sie hat ja nur geschnuppert.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Schon Pollen im Fell, den sie beim Putzen aufnimmt, kann gefährlich sein."
+    },
+    {
+     "text": "Besuch künftig bitten, keine Lilien mitzubringen, und die Zimmerpflanzen durchsehen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Zwei Pflanzen ziehen zu den Nachbarn um. Der Rest darf bleiben."
+    }
+   ],
+   "wissen": "Lilien sind für Katzen in allen Teilen giftig, auch Pollen und Blumenwasser, und können die Nieren schwer schädigen. In einen Katzenhaushalt gehören keine Lilien. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [],
+   "album": "Schöne Blumen, falsches Haus",
+   "schoen": false
+  },
+  {
+   "id": "h_hitze",
+   "titel": "Der heißeste Tag",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "langes_fell",
+    "senior",
+    "braucht_platz"
+   ],
+   "lage": "Mittags: starkes Hecheln, weit heraushängende Zunge, der Hund sucht Fliesen und Schatten.",
+   "signale": {
+    "hund": [
+     "h_hecheln_ohne_hitze"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Runden auf frühen Morgen und späten Abend legen, mittags Schatten, Wasser und Ruhe.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er verschläft die Hitze auf den Fliesen."
+    },
+    {
+     "text": "Ihn kurz im Auto lassen, das Fenster einen Spalt offen, du bist ja gleich zurück.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Familie hält dich auf: Ein Auto heizt sich in Minuten auf, auch im Schatten und mit offenem Spalt. Der Hund bleibt zu Hause."
+    },
+    {
+     "text": "Mittags zum See fahren, damit er sich abkühlen kann.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Der Weg dorthin über heißen Asphalt ist das Problem. Lieber abends."
+    },
+    {
+     "text": "Mit dem Handrücken prüfen, ob der Asphalt zu heiß für Pfoten ist.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach ein paar Sekunden ziehst du die Hand weg. Die Runde wartet bis zum Abend."
+    }
+   ],
+   "wissen": "Hunde können kaum schwitzen und kühlen sich fast nur über Hecheln. Ein Hund bleibt bei Wärme nie im Auto zurück. Anzeichen von Überhitzung sind ein Notfall für die Tierarztpraxis. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [],
+   "album": "Fliesentag",
+   "schoen": false
+  },
+  {
+   "id": "h_rueckzugsort_gestoert",
+   "titel": "Nicht stören",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [
+    "viel_ruhe",
+    "feinfuehlig",
+    "senior"
+   ],
+   "lage": "Das Tier liegt an seinem Rückzugsort. Ein Familienmitglied will es für ein Foto herausholen. Das Tier hebt den Kopf, legt die Ohren an, gähnt.",
+   "signale": {
+    "hund": [
+     "h_gaehnen",
+     "h_ohren_zurueck"
+    ],
+    "katze": [
+     "k_gaehnen",
+     "k_ohren_flach",
+     "k_ohr_dreht"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Das Familienmitglied aufhalten: Am Rückzugsort wird nie gestört.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Das Tier legt den Kopf wieder ab."
+    },
+    {
+     "text": "Das Foto aus der Entfernung machen, ohne Blitz.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Es bleibt liegen."
+    },
+    {
+     "text": "Es mit Futter herauslocken.",
+     "art": "neutral",
+     "wert": 0,
+     "folge": "Es kommt, aber sein Platz ist ein bisschen weniger sicher geworden."
+    },
+    {
+     "text": "Es kurz herausheben, es ist ja nur für einen Moment.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Der eine Ort, an dem nichts passiert, ist jetzt keiner mehr. Es sucht sich einen neuen, schwerer erreichbaren."
+    }
+   ],
+   "wissen": "Ein Rückzugsort wirkt nur, wenn er ohne Ausnahme sicher ist. Das gilt für alle in der Familie und für jeden Besuch.",
+   "erstesMal": [],
+   "album": "Hier ist Ruhe",
+   "schoen": false
+  },
+  {
+   "id": "h_blinde_seite",
+   "titel": "Von der falschen Seite",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "einaeugig",
+    "blind"
+   ],
+   "lage": "Du streichelst das dösende Tier von seiner blinden Seite. Es fährt zusammen. Katze: schlägt mit der Pfote. Hund: springt auf.",
+   "signale": {
+    "hund": [],
+    "katze": [
+     "k_schwanz_peitscht"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Dich künftig mit der Stimme ankündigen und von der sehenden Seite nähern.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es hebt den Kopf, erkennt dich und bleibt liegen."
+    },
+    {
+     "text": "Es von der blinden Seite besonders oft streicheln, damit es sich daran gewöhnt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "An Überraschungen gewöhnt man sich nicht."
+    },
+    {
+     "text": "Es lieber gar nicht mehr anfassen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es sucht Nähe ja, nur eben angekündigt."
+    },
+    {
+     "text": "Der Familie und dem Besuch erklären, von welcher Seite man kommt.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Alle machen mit. Das Tier erschrickt seltener."
+    }
+   ],
+   "wissen": "Ein Tier, das auf einer Seite nichts sieht, erschrickt nicht aus Angst vor dir, sondern weil die Hand aus dem Nichts kommt. Stimme und die richtige Seite lösen das vollständig.",
+   "erstesMal": [
+    "em_raetsel_geloest"
+   ],
+   "album": "Von hier bitte",
+   "schoen": false
+  },
+  {
+   "id": "h_urlaub",
+   "titel": "Die Familie verreist",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "trennungsstress",
+    "ausgesetzt",
+    "feste_routine"
+   ],
+   "lage": "Koffer stehen im Flur. Das Tier umkreist sie, legt sich darauf oder verschwindet.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Eine vertraute Person zieht in dieser Zeit ein oder kommt täglich, die Abläufe bleiben gleich.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Vor allem für Katzen. Im Familienbuch stehen jeden Tag ein paar Zeilen."
+    },
+    {
+     "text": "Den Hund mitnehmen, an einen ruhigen Ort, mit eigener Decke und doppelter Sicherung.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Für Hunde, die Autofahren kennen."
+    },
+    {
+     "text": "Die Katze mitnehmen, damit sie nicht allein ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die meisten Katzen hängen am Revier mehr als an der Reise."
+    },
+    {
+     "text": "Eine Tierpension ausprobieren, zuerst mit einem Probetag.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Für sichere, verträgliche Hunde eine Möglichkeit, für ängstliche Tiere eine große Belastung."
+    }
+   ],
+   "wissen": "Die Frage „Wer kümmert sich im Urlaub?“ stellt der Verein schon in der Selbstauskunft. Im Spiel gilt wie immer: Bist du nicht da, versorgt die Familie das Tier.",
+   "erstesMal": [],
+   "album": "Postkarte nach Hause",
+   "schoen": false
+  },
+  {
+   "id": "h_moebel_umstellen",
+   "titel": "Alles steht anders",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "blind",
+    "senior",
+    "arthrose",
+    "feste_routine"
+   ],
+   "lage": "Das Tier bleibt in der Tür stehen, tastet, stößt an, sucht seinen Platz.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Bei einem blinden Tier: Möbel, Näpfe und Toilette bleiben an ihrem Platz. Neues kommt nur einzeln dazu, und du führst es einmal mit der Stimme hin.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Es findet seine Wege weiter, ohne anzustoßen."
+    },
+    {
+     "text": "Liegeplatz, Napf und Rückzugsort unverändert lassen und nur den Rest umstellen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Ankerpunkte bleiben."
+    },
+    {
+     "text": "Alles auf einmal umstellen, es gewöhnt sich schon.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Für ein Tier, das sich seine Wege gemerkt hat, ist die Wohnung nun fremd."
+    },
+    {
+     "text": "Ihm einen besseren neuen Schlafplatz zuweisen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Lieblingsplätze wählt das Tier selbst. Der alte wird schmerzlich gesucht."
+    }
+   ],
+   "wissen": "Tiere mit schlechtem Sehvermögen und alte Tiere haben eine Karte ihrer Wohnung im Kopf. Wer wenig verändert und Veränderungen ankündigt, erhält ihnen die Selbstständigkeit.",
+   "erstesMal": [
+    "em_eigener_weg"
+   ],
+   "album": "Alles am Platz",
+   "schoen": false
+  },
+  {
+   "id": "h_senior_runde",
+   "titel": "Die Runde wird kürzer",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "senior",
+    "arthrose",
+    "dreibeinig",
+    "wenig_bewegung"
+   ],
+   "lage": "Auf halber Strecke bleibt der Hund stehen, setzt sich, leckt ein Gelenk, schaut Richtung Heimweg.",
+   "signale": {
+    "hund": [
+     "h_kopf_abwenden",
+     "h_rueckzug"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Umkehren und künftig lieber drei kurze Runden gehen als eine lange.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Er läuft den Heimweg zügiger als den Hinweg."
+    },
+    {
+     "text": "Ihn aufmuntern, die gewohnte Runde zu Ende zu gehen, Bewegung tut gut.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Am Abend steht er schwer auf."
+    },
+    {
+     "text": "Mit der Tierärztin über Schmerzen und Gelenke sprechen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Vieles lässt sich lindern."
+    },
+    {
+     "text": "Die Runde zur Schnüffelrunde machen: wenig Strecke, viel Zeit.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Die Nase wird nicht alt."
+    }
+   ],
+   "wissen": "Alte Hunde brauchen weiterhin Bewegung, aber in kleineren Portionen. Stehenbleiben ist keine Sturheit, sondern eine Auskunft. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [],
+   "album": "Langsam ist auch ein Tempo",
+   "schoen": false
+  },
+  {
+   "id": "h_nachkontrolle",
+   "titel": "Die Nachkontrolle",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Die Vermittlerin kommt zu Besuch. Das Tier zeigt, was es bei Besuch inzwischen zeigt: Neugier, Gelassenheit oder Rückzug.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Offen erzählen, was gut läuft und was noch schwierig ist.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Die Vermittlerin hat zu zwei Punkten einen Tipp."
+    },
+    {
+     "text": "Nur das Schöne erzählen, damit sie einen guten Eindruck bekommt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie sieht es ohnehin und sagt freundlich: „Dafür bin ich da.“"
+    },
+    {
+     "text": "Das Tier aus seinem Versteck holen, damit sie es sieht.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Sie winkt ab: „Lass nur. Dass es einen sicheren Platz hat, ist genau das, was ich sehen wollte.“"
+    },
+    {
+     "text": "Ihr den Rückzugsort, die Sicherung an Fenstern und Zaun und das Album zeigen.",
+     "art": "gut",
+     "wert": 1,
+     "folge": "Beim Album bleibt sie am längsten sitzen."
+    }
+   ],
+   "wissen": "Seriöse Vereine bleiben nach der Vermittlung ansprechbar und kommen zur Nachkontrolle. Sie ist Hilfe und keine Prüfung, die man bestehen muss.",
+   "erstesMal": [
+    "em_nachkontrolle"
+   ],
+   "album": "Besuch von der Vermittlerin",
+   "schoen": false
+  },
+  {
+   "id": "h_rueckschritt",
+   "titel": "Ein Schritt zurück",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "feinfuehlig",
+    "schreckhaft"
+   ],
+   "lage": "Das Tier, das längst an der Tür begrüßt hat, bleibt seit gestern wieder auf Abstand, frisst zögernd, schläft im Versteck.",
+   "signale": {
+    "hund": [
+     "h_rueckzug"
+    ],
+    "katze": [
+     "k_verstecken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Ein paar Tage zurück zu dem, was am Anfang geholfen hat: Ruhe, Abstand, feste Zeiten.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Nach drei Tagen ist es wieder da."
+    },
+    {
+     "text": "Dich um mehr Nähe bemühen, damit es merkt, dass alles gut ist.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Mehr Druck in dem Moment, in dem es weniger verträgt."
+    },
+    {
+     "text": "Es mit besonders gutem Futter aus dem Versteck locken, damit es wieder so ist wie vorher.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es holt das Futter und verschwindet wieder. Die Vermittlerin schreibt: „Es nimmt dir nichts weg. Es zeigt dir, wie es ihm gerade geht.“"
+    },
+    {
+     "text": "Überlegen, was sich verändert hat, und bei Dauer die Tierärztin fragen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Auch Schmerzen machen vorsichtig."
+    }
+   ],
+   "wissen": "Vertrauen wächst nicht in einer geraden Linie. Rückschritte sind normal und meist kurz. Im Spiel sinkt das Vertrauen dabei nicht; nur das Verhalten ist für einige Tage wie früher.",
+   "erstesMal": [],
+   "album": "Zwei vor, einer zurück",
+   "schoen": false
+  },
+  {
+   "id": "h_pflegegast",
+   "titel": "Ein Gast auf Zeit",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "einzeltier"
+   ],
+   "lage": "Ein Pflegetier zieht ein. Dein eigenes Tier: steife Haltung, Schnüffeln an der Tür des Gästezimmers, liegt quer vor seinem Napf.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Den Gast in einem eigenen Zimmer ankommen lassen. Dein Tier behält Plätze, Zeiten und Rituale.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Für dein Tier ändert sich so wenig wie möglich."
+    },
+    {
+     "text": "Beide gleich zusammenbringen, dein Tier ist ja inzwischen so entspannt.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Auch ein angekommenes Tier muss sein Zuhause nicht ungefragt teilen."
+    },
+    {
+     "text": "Dem Gast besonders viel Aufmerksamkeit geben, er hat es am nötigsten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Dein Tier wartet zur gewohnten Zeit am Sofa, und niemand kommt."
+    },
+    {
+     "text": "Die ersten Begegnungen auf neutralem Boden (Hunde) oder durch ein Gitter (Katzen) planen.",
+     "art": "gut",
+     "wert": 3,
+     "folge": "Beide lernen sich kennen, ohne sich gleich etwas teilen zu müssen."
+    }
+   ],
+   "wissen": "Pflegestellen sind für Vereine unersetzlich: Dort zeigt sich, wie ein Tier im Haushalt lebt, und das macht die Vermittlung ehrlicher. Das eigene Tier geht dabei immer vor.",
+   "erstesMal": [],
+   "album": "Platz für einen mehr",
+   "schoen": false
+  },
+  {
+   "id": "h_sichtzeichen",
+   "titel": "Ohne Worte",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "taub"
+   ],
+   "lage": "Du rufst, das Tier reagiert nicht. Als du es von hinten berührst, fährt es herum.",
+   "signale": {
+    "hund": [],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Dich in sein Blickfeld bewegen und ein klares Handzeichen für „Komm“ einführen, jedes Mal mit Futter.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Nach einigen Tagen kommt es auf das Zeichen."
+    },
+    {
+     "text": "Lauter rufen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Am Rufen liegt es nicht."
+    },
+    {
+     "text": "Vor dem Wecken leicht auf den Boden klopfen oder das Licht ein- und ausschalten.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Erschütterung und Licht nimmt es wahr."
+    },
+    {
+     "text": "Draußen bleibt es an der Leine oder im gesicherten Bereich.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Es kann weder Autos noch dein Rufen hören."
+    }
+   ],
+   "wissen": "Taube Tiere lernen Sichtzeichen so gut wie hörende Tiere Hörzeichen. Sie schauen häufiger zu ihren Menschen, weil sie Auskunft nur über die Augen bekommen. (Noch tierärztlich gegenzulesen.)",
+   "erstesMal": [
+    "em_sichtzeichen"
+   ],
+   "album": "Eine Hand, die spricht",
+   "schoen": false
+  },
+  {
+   "id": "h_hundewiese",
+   "titel": "Leine ab",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "immer": false,
+   "ausloeser": [
+    "rennen",
+    "viel_bewegung",
+    "gesicherter_auslauf",
+    "jagdlich_motiviert"
+   ],
+   "lage": "An der eingezäunten Wiese: Der Hund zittert vor Erwartung, Ohren nach vorn, tänzelt.",
+   "signale": {
+    "hund": [
+     "h_zittern",
+     "h_wachsam"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Erst den Zaun einmal abgehen und das Tor prüfen, dann die Leine lösen.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Er rennt große Kreise und wirft sich danach neben dir ins Gras."
+    },
+    {
+     "text": "Ihn auf dem offenen Feld nebenan laufen lassen, dort ist mehr Platz.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Die Hundetrainerin schüttelt den Kopf: Ohne Zaun ist ein Hund auf Sicht schneller weg, als du rufen kannst."
+    },
+    {
+     "text": "Die Wiese zu einer Zeit wählen, zu der wenige andere Hunde da sind.",
+     "art": "gut",
+     "wert": 4,
+     "folge": "Beim ersten Mal geht es ums Rennen, nicht um Bekanntschaften."
+    },
+    {
+     "text": "Ihn an der Schleppleine lassen, sicher ist sicher.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Das ist nie falsch, aber hier ist der Ort, an dem er einmal alles geben darf."
+    }
+   ],
+   "wissen": "Viele frühere Jagdhunde laufen außerhalb eingezäunter Flächen nie frei. Ein gesicherter Auslauf gibt ihnen, was sie brauchen: einige Minuten in vollem Tempo. Danach ruhen sie lange.",
+   "erstesMal": [
+    "em_h_rennen"
+   ],
+   "album": "Große Kreise",
+   "schoen": false
+  },
+  {
+   "id": "h_wecker",
+   "titel": "Halb sechs",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Der Hund steht neben dem Bett, tritt von einer Pfote auf die andere und schaut zwischen dir und der Tür hin und her. Draußen ist es dunkel und nass.",
+   "signale": {
+    "hund": []
+   },
+   "antworten": [
+    {
+     "text": "Aufstehen, Jacke über den Schlafanzug, hinausgehen.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Zehn Minuten Regen, dann ein lockerer Hund. Die Straße gehört euch allein."
+    },
+    {
+     "text": "Dich umdrehen und so tun, als ob du schläfst.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er wartet, dann fiept er leise. Jemand aus der Familie steht auf und geht mit ihm."
+    },
+    {
+     "text": "Am Abend mit der Familie einen Plan machen, wer wann aufsteht.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Ab morgen wechselt ihr euch ab. Heute gehst trotzdem du."
+    }
+   ],
+   "wissen": "Ein Hund muss mehrmals am Tag hinaus, auch bei Regen, auch am Wochenende. Das bleibt so, viele Jahre lang. Eine Familie, die sich abspricht, hält das leichter durch.",
+   "erstesMal": [],
+   "album": "Die Straße für euch allein",
+   "schoen": false
+  },
+  {
+   "id": "h_verabredung",
+   "titel": "Heute Abend nicht",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "trennungsstress",
+    "menschenscheu",
+    "jungtier"
+   ],
+   "lage": "Das Tier folgt dir mit den Augen, während du die Schuhe anziehst. Der Kopf geht hoch, der Körper bleibt liegen.",
+   "signale": {
+    "hund": [
+     "h_folgen",
+     "h_wachsam"
+    ],
+    "katze": [
+     "k_folgen",
+     "k_kopf_zur_hand"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die Verabredung zu dir nach Hause verlegen, ohne großes Aufheben um das Tier.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Zwei Freunde auf dem Sofa, ein Tier mit Abstand im Raum. Alle zufrieden."
+    },
+    {
+     "text": "Trotzdem gehen, die Familie bleibt da.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Du musst nicht immer selbst da sein. Es reicht, dass jemand da ist."
+    },
+    {
+     "text": "Absagen und dich ärgern.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "In den ersten Wochen kommt das vor. Es wird besser, je sicherer das Tier wird."
+    }
+   ],
+   "wissen": "In den ersten Wochen bestimmt ein neues Tier den Kalender mit. Wer das vorher weiß, ist später nicht enttäuscht.",
+   "erstesMal": [],
+   "album": "Ein Abend zu Hause",
+   "schoen": false
+  },
+  {
+   "id": "h_familienrat_sofa",
+   "titel": "Familienrat",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Das Tier steht vor dem Sofa, sieht erst dich an, dann das Familienmitglied daneben. Die Rute bewegt sich langsam.",
+   "signale": {
+    "hund": [
+     "h_wedeln_locker",
+     "h_weicher_blick",
+     "h_langsam_werden"
+    ],
+    "katze": [
+     "k_schwanz_hoch"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Kurz zusammensetzen und eine Regel finden, an die sich alle halten.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Zehn Minuten Gespräch, ein Zettel am Kühlschrank. Das Tier weiß ab morgen, woran es ist."
+    },
+    {
+     "text": "Jeder macht es so, wie er es für richtig hält.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Einmal darf es hinauf, einmal nicht. Es zögert jetzt jedes Mal."
+    },
+    {
+     "text": "Nachgeben, damit Ruhe ist.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Heute ist der Abend gerettet. Die Frage kommt wieder."
+    }
+   ],
+   "wissen": "Über ein Tier wird in fast jeder Familie einmal gestritten: Wer geht hinaus, was ist erlaubt, wer hat vergessen zu füttern. Für das Tier zählt, dass am Ende alle dasselbe tun.",
+   "erstesMal": [],
+   "album": "Der Zettel am Kühlschrank",
+   "schoen": false
+  },
+  {
+   "id": "h_zerkauter_schuh",
+   "titel": "Der linke Schuh",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "immer": false,
+   "ausloeser": [
+    "jungtier",
+    "lebhaft",
+    "trennungsstress",
+    "verspielt"
+   ],
+   "lage": "Der Hund liegt neben dem, was einmal ein Schuh war. Als du hereinkommst, legt er die Ohren an und macht sich klein.",
+   "signale": {
+    "hund": [
+     "h_ohren_zurueck",
+     "h_geduckt"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Durchatmen, die Reste wegräumen und ihm etwas zum Kauen geben, das er haben darf.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Er kaut. Der rechte Schuh steht ab jetzt im Schrank."
+    },
+    {
+     "text": "Ihm den Schuh vor die Nase halten und laut werden.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Er versteht nur, dass du laut bist. Was er mit dem Schuh zu tun hat, weiß er nicht mehr."
+    },
+    {
+     "text": "Erst einmal hinausgehen, bis der Ärger weg ist.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Fünf Minuten auf der Treppe. Danach ist es nur noch ein Schuh."
+    }
+   ],
+   "wissen": "Was wie ein schlechtes Gewissen aussieht, ist Beschwichtigung: Der Hund reagiert auf deine Stimmung. Dass Dinge kaputtgehen, gehört am Anfang dazu. Wegräumen hilft mehr als Ärger.",
+   "erstesMal": [],
+   "album": "Der linke Schuh",
+   "schoen": false
+  },
+  {
+   "id": "h_nichtstun",
+   "titel": "Ein halber Sonntag",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Das Tier liegt in der Sonne, atmet tief und hat die Augen halb geschlossen.",
+   "signale": {
+    "hund": [
+     "h_entspannt"
+    ],
+    "katze": [
+     "k_blinzeln_langsam",
+     "k_seitenlage"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Dich daneben auf den Boden legen und an die Decke sehen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Nach einer Weile atmet ihr im selben Takt."
+    },
+    {
+     "text": "Mit einem Buch in den Sessel gegenüber.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Vier Kapitel. Einmal hat ein Ohr gezuckt."
+    },
+    {
+     "text": "Leise die Tür anlehnen und allen sagen, dass jetzt Sonntag ist.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Im ganzen Haus wird es still."
+    }
+   ],
+   "wissen": "Heute gab es nichts zu lernen.",
+   "erstesMal": [],
+   "album": "Ein halber Sonntag",
+   "schoen": true
+  },
+  {
+   "id": "h_quatsch",
+   "titel": "Der Karton",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Das Tier steht vor einem leeren Paket, Ohren nach vorn, streckt den Hals, springt ein Stück zurück und kommt wieder.",
+   "signale": {
+    "hund": [
+     "h_wachsam"
+    ],
+    "katze": [
+     "k_ohren_vorn",
+     "k_ohr_dreht",
+     "k_strecken"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Ein Stück Futter in zerknülltes Papier wickeln und hineinwerfen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Der Karton hält keine zehn Minuten. Es war sein bester Tag."
+    },
+    {
+     "text": "Dich auf den Boden setzen und zuschauen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Hinein, heraus, hinein. Du lachst, und es schaut kurz her und macht weiter."
+    },
+    {
+     "text": "Einen zweiten Karton holen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Jetzt muss es sich entscheiden. Es entscheidet sich für beide."
+    }
+   ],
+   "wissen": "Das beste Spielzeug der Woche hat nichts gekostet.",
+   "erstesMal": [],
+   "album": "Der Karton",
+   "schoen": true
+  },
+  {
+   "id": "h_kuechenrunde",
+   "titel": "Alle in der Küche",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Alle reden, etwas brutzelt, das Tier liegt genau dort, wo jeder vorbeimuss. Der Körper ist locker, die Rute liegt lang.",
+   "signale": {
+    "hund": [
+     "h_entspannt"
+    ],
+    "katze": [
+     "k_seitenlage",
+     "k_schwanz_hoch"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Darübersteigen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Einer nach dem anderen. Es hebt nicht einmal den Kopf."
+    },
+    {
+     "text": "Eine Decke an den Rand legen und es einladen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Es zieht um, einen halben Meter weiter. Immer noch mitten drin."
+    },
+    {
+     "text": "Den Topf vom Herd nehmen und euch dazusetzen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Gegessen wird heute auf dem Boden, alle zusammen."
+    }
+   ],
+   "wissen": "Wer mitten im Weg liegt, rechnet damit, dass niemand auf ihn tritt.",
+   "erstesMal": [],
+   "album": "Mitten im Weg",
+   "schoen": true
+  },
+  {
+   "id": "h_rechnung",
+   "titel": "Die Rechnung",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Das Tier hebt eine Pfote an und leckt daran. Es lässt dich hinsehen, zieht die Pfote aber weg, als du sie berührst.",
+   "signale": {
+    "hund": [
+     "h_pfote_heben"
+    ],
+    "katze": [
+     "k_putzen_ploetzlich"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Einen Termin bei der Tierärztin machen, noch heute.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Ein kleiner Riss am Ballen. Verband, Salbe, eine Rechnung, ein Tier, dem es besser geht."
+    },
+    {
+     "text": "Im Internet nachlesen und eine Woche abwarten.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Am nächsten Tag humpelt es. Deine Familie ruft in der Praxis an."
+    },
+    {
+     "text": "Mit der Familie über eine Rücklage oder eine Versicherung sprechen.",
+     "art": "teils",
+     "wert": 1,
+     "folge": "Ein guter Gedanke für die Zukunft. Die Pfote braucht trotzdem heute jemanden."
+    }
+   ],
+   "wissen": "Ein Besuch bei der Tierärztin kostet Geld, eine Operation schnell mehrere hundert bis mehrere tausend Euro. Eine Rücklage oder eine Versicherung gehört zur Entscheidung für ein Tier dazu. Im Spiel kostet der Tierarzt nie etwas.",
+   "erstesMal": [],
+   "album": "Der Verband",
+   "schoen": false
+  },
+  {
+   "id": "h_wer_faehrt",
+   "titel": "Wer bleibt da?",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Auf dem Bett liegt ein Koffer. Das Tier schnuppert daran, legt sich daneben und behält ihn im Blick.",
+   "signale": {
+    "hund": [
+     "h_boden_schnueffeln"
+    ],
+    "katze": [
+     "k_nasenkuss"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Jemanden suchen, den es kennt und der bei euch zu Hause wohnt.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Der Koffer fährt, das Zuhause bleibt. Es frisst am ersten Abend."
+    },
+    {
+     "text": "Ein Ziel wählen, an das es mitkann.",
+     "art": "gut",
+     "wert": 2,
+     "folge": "Bei manchen Tieren ist das der schönste Teil, bei anderen bleibt man besser daheim."
+    },
+    {
+     "text": "Kurz vorher bei Bekannten herumfragen.",
+     "art": "gutgemeint",
+     "wert": -1,
+     "folge": "Es findet sich jemand, aber knapp. Beim nächsten Mal fragt ihr früher."
+    }
+   ],
+   "wissen": "Urlaub mit Tier beginnt mit der Frage, wer da ist. Eine vertraute Person, die schon vorher zu Besuch war, ist für die meisten Tiere die ruhigste Lösung.",
+   "erstesMal": [],
+   "album": "Der Koffer",
+   "schoen": false
+  },
+  {
+   "id": "h_schlechter_tag",
+   "titel": "Dein schlechter Tag",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Du sitzt im Flur und hast die Schuhe noch an. Das Tier kommt näher, bleibt stehen, setzt sich eine Armlänge entfernt hin.",
+   "signale": {
+    "hund": [
+     "h_wachsam"
+    ],
+    "katze": []
+   },
+   "antworten": [
+    {
+     "text": "Sitzen bleiben.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Es rückt nach. Irgendwann lehnt da etwas Warmes."
+    },
+    {
+     "text": "Ihm erzählen, was war.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Es versteht kein Wort. Es bleibt trotzdem."
+    },
+    {
+     "text": "Aufstehen und zusammen hinaus in den Garten gehen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Frische Luft, eine Runde am Zaun entlang. Der Tag ist nicht mehr ganz so groß."
+    }
+   ],
+   "wissen": "Es ist auch andersherum: Ihr seid füreinander da.",
+   "erstesMal": [],
+   "album": "Eine Armlänge entfernt",
+   "schoen": true
+  },
+  {
+   "id": "h_freundin_mit_hund",
+   "titel": "Besuch auf vier Pfoten",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "immer": false,
+   "ausloeser": [
+    "hundevertraeglich",
+    "verspielt",
+    "braucht_artgenossen"
+   ],
+   "lage": "Zwei Hunde im Garten. Vorderkörper tief, Hinterteil hoch, ein Hüpfer zur Seite, dann rennen beide los.",
+   "signale": {
+    "hund": [
+     "h_vorderkoerpertief",
+     "h_spielhuepfer"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Zurücklehnen und zusehen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Kreis, Haken, Pause, Kreis. Zwei Menschen reden über nichts anderes."
+    },
+    {
+     "text": "Einen Eimer Wasser hinausstellen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Beide trinken gleichzeitig. Danach ist mehr Wasser auf dem Rasen als im Eimer."
+    },
+    {
+     "text": "Mitrennen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Du verlierst. Deutlich."
+    }
+   ],
+   "wissen": "Spiel erkennt man an Pausen, Rollentausch und lockeren Körpern. Hier war alles davon zu sehen.",
+   "erstesMal": [],
+   "album": "Zwei im Garten",
+   "schoen": true
+  },
+  {
+   "id": "h_fensterabend",
+   "titel": "Schnee vor dem Fenster",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Die Katze sitzt am Fenster, die Ohren nach vorn, der Kopf folgt jeder Flocke. Der Schwanz liegt um die Pfoten.",
+   "signale": {
+    "katze": [
+     "k_ohren_vorn",
+     "k_schwanz_um_pfoten",
+     "k_folgen"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Das Licht ausmachen und mitschauen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Ihr seht dieselbe Straße, sie sieht mehr."
+    },
+    {
+     "text": "Eine Decke auf die Fensterbank legen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Zwei Tritte, eine Drehung, fertig. Der Platz ist vergeben."
+    },
+    {
+     "text": "Das Fenster einen Spalt öffnen, das Netz ist ja davor.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Eine Flocke landet auf ihrer Nase. Sie überlegt."
+    }
+   ],
+   "wissen": "Heute gab es nichts zu lernen.",
+   "erstesMal": [],
+   "album": "Die erste Flocke",
+   "schoen": true
+  },
+  {
+   "id": "h_tanzen",
+   "titel": "Musik an",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Jemand hat das Radio aufgedreht, die Familie tanzt durchs Wohnzimmer. Das Tier steht in der Tür, den Kopf schief, die Rute in Bewegung.",
+   "signale": {
+    "hund": [
+     "h_wedeln_locker",
+     "h_kopf_schief"
+    ],
+    "katze": [
+     "k_schwanz_hoch"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Weitertanzen und es selbst entscheiden lassen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Es läuft einmal quer durch und wieder hinaus. Dann noch einmal."
+    },
+    {
+     "text": "Etwas leiser drehen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Es kommt herein, legt sich an den Rand und schaut zu."
+    },
+    {
+     "text": "Das Lieblingsspielzeug holen.",
+     "art": "schoen",
+     "wert": 2,
+     "folge": "Jetzt tanzen alle, jeder auf seine Art."
+    }
+   ],
+   "wissen": "Niemand hat etwas gelernt. Alle hatten Spaß.",
+   "erstesMal": [],
+   "album": "Musik an",
+   "schoen": true
+  },
+  {
+   "id": "h_ein_foto",
+   "titel": "Weißt du noch?",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "immer": true,
+   "ausloeser": [],
+   "lage": "Du blätterst im Album. Das Tier liegt mit dem Kopf auf deinem Fuß und schläft auf der Seite.",
+   "signale": {
+    "hund": [
+     "h_seitenlage",
+     "h_kinn_ablegen"
+    ],
+    "katze": [
+     "k_seitenlage"
+    ]
+   },
+   "antworten": [
+    {
+     "text": "Die erste Seite aufschlagen.",
+     "art": "schoen",
+     "wert": 3,
+     "folge": "Ein kleines, abgewandtes Tier in einer fremden Wohnung. Es sieht aus wie ein anderes."
+    },
+    {
+     "text": "Die Familie dazuholen.",
+     "art": "schoen",
+     "wert": 3,
+     "folge": "Jeder weiß eine andere Geschichte. Alle stimmen."
+    },
+    {
+     "text": "Das Album zuklappen und einfach sitzen bleiben.",
+     "art": "schoen",
+     "wert": 3,
+     "folge": "Der Fuß ist längst eingeschlafen. Er bleibt, wo er ist."
+    }
+   ],
+   "wissen": "So viel hat sich verändert. Ihr habt es zusammen geschafft.",
+   "erstesMal": [],
+   "album": "Weißt du noch?",
+   "schoen": true
+  }
+ ]
+}

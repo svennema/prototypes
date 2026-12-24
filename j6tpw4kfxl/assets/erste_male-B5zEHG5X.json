@@ -1,0 +1,918 @@
+{
+ "fassung": 1,
+ "ersteMale": [
+  {
+   "id": "em_erster_bissen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Der erste Bissen",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Frisst zum ersten Mal, während jemand im Raum ist.",
+   "text": "{Name} hat gefressen, obwohl du im Raum warst. Du hast einfach nur dagesessen. Genau richtig."
+  },
+  {
+   "id": "em_rueckzugsort_gewaehlt",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Ein eigener Platz",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Das Tier sucht denselben Ort an drei Spieltagen von sich aus auf.",
+   "text": "{Name} hat sich einen Platz ausgesucht. Ab heute gilt: Dort wird nicht gestört."
+  },
+  {
+   "id": "em_erste_nacht_durch",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Die erste ruhige Nacht",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Nachtfenster ohne Unruhe, frühestens an Spieltag 2.",
+   "text": "Kein Wandern, kein Rufen. {Name} hat die Nacht durchgeschlafen."
+  },
+  {
+   "id": "em_aus_der_hand",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Aus der Hand gefressen",
+   "groesse": "mittel",
+   "ab": 15,
+   "bedingung": "Vertrauen ab 15; du hältst Futter hin und wartest, ohne dich zu bewegen.",
+   "text": "Langer Hals, ein Schritt, noch einer. Dann hat {Name} das Futter aus deiner Hand genommen."
+  },
+  {
+   "id": "em_erster_blick",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Ein ruhiger Blick",
+   "groesse": "klein",
+   "ab": 10,
+   "bedingung": "Vertrauen ab 10; das Tier sieht dich an, ohne wegzusehen oder zu erstarren.",
+   "text": "{Name} hat dich angesehen und ist dabei locker geblieben. Du hast weggeschaut. Das war höflich."
+  },
+  {
+   "id": "em_erste_beruehrung",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Die erste Berührung",
+   "groesse": "groß",
+   "ab": 20,
+   "bedingung": "Vertrauen ab 20; das Tier kommt selbst in Reichweite und bleibt, als du die Hand seitlich anbietest.",
+   "text": "Du hast die Hand hingehalten und gewartet. {Name} ist geblieben."
+  },
+  {
+   "id": "em_kommt_von_selbst",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Von selbst gekommen",
+   "groesse": "groß",
+   "ab": 25,
+   "bedingung": "Vertrauen ab 25; das Tier nähert sich ohne Futter und ohne Lockruf.",
+   "text": "Kein Futter, kein Rufen. {Name} ist einfach zu dir gekommen und hat sich neben dich gelegt."
+  },
+  {
+   "id": "em_name",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Der eigene Name",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier dreht bei seinem Namen dreimal Kopf oder Ohren zu dir.",
+   "text": "Ein Ohr hat sich gedreht, dann der Kopf. {Name} weiß jetzt, wer gemeint ist."
+  },
+  {
+   "id": "em_begruessung_tuer",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "An der Tür begrüßt",
+   "groesse": "groß",
+   "ab": 40,
+   "bedingung": "Vertrauen ab 40; du öffnest das Spiel nach einer Pause, das Tier wartet im Flur.",
+   "text": "Du kommst zur Tür herein, und {Name} ist schon da."
+  },
+  {
+   "id": "em_erstes_spiel",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Das erste Spiel",
+   "groesse": "mittel",
+   "ab": 20,
+   "bedingung": "Vertrauen ab 20; das Tier geht auf ein Spielangebot ein.",
+   "text": "{Name} hat gespielt. Kurz und noch etwas ungelenk. Wer spielt, fühlt sich sicher."
+  },
+  {
+   "id": "em_auf_der_seite",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Auf der Seite geschlafen",
+   "groesse": "groß",
+   "ab": 35,
+   "bedingung": "Vertrauen ab 35; das Tier schläft ausgestreckt in einem Raum, in dem Menschen sind.",
+   "text": "Beine lang, Bauch frei, tiefer Atem. So schläft nur, wer sich sicher fühlt."
+  },
+  {
+   "id": "em_traumschlaf",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Tief geschlafen",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier zuckt im Schlaf mit Pfoten oder Schnurrhaaren.",
+   "text": "Die Pfoten haben gezuckt, die Augenlider auch. {Name} hat tief und fest geschlafen."
+  },
+  {
+   "id": "em_strecken",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Lang gemacht",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier streckt sich nach dem Aufwachen ausgiebig, statt sofort aufzuspringen.",
+   "text": "Erst vorne lang, dann hinten lang. {Name} hat es beim Aufstehen nicht mehr eilig."
+  },
+  {
+   "id": "em_lieblingsplatz",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Lieblingsplatz entdeckt",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Du findest zum ersten Mal einen Lieblingsplatz des Tiers.",
+   "text": "Hier liegt {Name} also am liebsten. Du hast es herausgefunden."
+  },
+  {
+   "id": "em_neuer_raum",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Auf Erkundung",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier betritt einen neuen Raum ohne Begleitung.",
+   "text": "Nase voran durch die offene Tür: {Name} hat ein neues Zimmer erkundet, ganz allein."
+  },
+  {
+   "id": "em_ganze_familie",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Alle kennengelernt",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Das Tier hat von jedem Familienmitglied Futter angenommen oder Kontakt aufgenommen.",
+   "text": "Jetzt kennt {Name} alle. Bei manchen hat es länger gedauert. Das ist in Ordnung."
+  },
+  {
+   "id": "em_ritual_erwartet",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Schon gewartet",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Ritual wurde an sieben Spieltagen gehalten; das Tier wartet zur passenden Zeit am passenden Ort.",
+   "text": "Du warst pünktlich. {Name} war früher da."
+  },
+  {
+   "id": "em_besuch_gelassen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Besuch im Haus",
+   "groesse": "mittel",
+   "ab": 45,
+   "bedingung": "Vertrauen ab 45; das Tier bleibt bei Besuch im Raum oder kommt von selbst dazu.",
+   "text": "Fremde Stimmen im Wohnzimmer, und {Name} ist geblieben. Niemand hat gedrängt."
+  },
+  {
+   "id": "em_buersten",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Die Bürste ist in Ordnung",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier lässt sich eine ganze Pflegeeinheit lang bürsten und bleibt locker.",
+   "text": "Erst schnuppern, dann ein Strich, dann der ganze Rücken. {Name} hat stillgehalten."
+  },
+  {
+   "id": "em_tierarzt_ruhig",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Ruhig in der Praxis",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Tierarztbesuch ohne Erstarren oder Abwehr.",
+   "text": "Waage, Abhören, Zähne zeigen. {Name} hat alles mitgemacht, und du hast jeden Schritt belohnt."
+  },
+  {
+   "id": "em_medikament",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Medizin ohne Mühe",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier nimmt ein Medikament an drei Spieltagen ohne Abwehr.",
+   "text": "Was sein muss, klappt jetzt ohne Aufregung."
+  },
+  {
+   "id": "em_transport_ruhig",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Unterwegs entspannt",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Eine Fahrt im Auto oder in der Transportbox ohne Stresssignale.",
+   "text": "Die ganze Fahrt kein Hecheln, kein Rufen. {Name} hat unterwegs gedöst."
+  },
+  {
+   "id": "em_staubsauger_egal",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Der Staubsauger ist langweilig",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Das Tier bleibt im Nebenraum liegen, während gesaugt wird.",
+   "text": "Früher war das ein Ungeheuer. Heute hat {Name} nicht einmal den Kopf gehoben."
+  },
+  {
+   "id": "em_gewitter_ruhe",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Gewitter überstanden",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Gewitter-Moment, in dem das Tier an seinem Rückzugsort zur Ruhe kommt.",
+   "text": "Draußen hat es gedonnert. {Name} lag an seinem Platz, und du warst in der Nähe."
+  },
+  {
+   "id": "em_silvester_ruhe",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Jahreswechsel geschafft",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Der Silvester-Moment mit guter Vorbereitung (Rollläden, Rückzugsort, niemand geht weg).",
+   "text": "Fenster zu, Licht an, alle zu Hause. {Name} hat den Jahreswechsel verschlafen. Fast."
+  },
+  {
+   "id": "em_zweittier_frieden",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Im selben Raum",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Nach einer Zusammenführung liegen beide Tiere entspannt im selben Raum.",
+   "text": "Zwei Tiere, ein Zimmer, kein Fauchen und kein Fixieren. Das hat Wochen gedauert."
+  },
+  {
+   "id": "em_gewicht_erreicht",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Gut im Futter",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Ein Tier mit untergewicht erreicht das Zielgewicht der Tierärztin.",
+   "text": "Die Rippen sind nicht mehr zu sehen. Die Tierärztin ist zufrieden."
+  },
+  {
+   "id": "em_eigener_weg",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Einen eigenen Weg gefunden",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Tier mit Handicap oder arthrose nutzt Rampe, Stufe oder Läufer zum ersten Mal von selbst.",
+   "text": "Springen geht nicht, also anders. {Name} hat den Weg nach oben gefunden."
+  },
+  {
+   "id": "em_sichtzeichen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Ein Zeichen verstanden",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Tier mit taub folgt zum ersten Mal einem Handzeichen.",
+   "text": "Du hast die Hand gehoben, und {Name} ist gekommen. Ganz ohne Worte."
+  },
+  {
+   "id": "em_raetsel_geloest",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Rätsel gelöst",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Das Rätsel der Vorgeschichte ist über alle Hinweise aufgeklärt.",
+   "text": "Jetzt ergibt es einen Sinn. Du kennst {Name} ein Stück besser."
+  },
+  {
+   "id": "em_nachkontrolle",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Besuch vom Verein",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die Nachkontrolle der Vermittlerin ist bestanden.",
+   "text": "Die Vermittlerin hat sich umgesehen und gelächelt. „Hier ist jemand angekommen.“"
+  },
+  {
+   "id": "em_angekommen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Angekommen",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Wechsel in die Phase „Angekommen“.",
+   "text": "Aus drei Tagen wurden drei Wochen, dann drei Monate. {Name} ist zu Hause."
+  },
+  {
+   "id": "em_hundert_spieltage",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "titel": "Hundert Tage",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der 100. Spieltag mit diesem Tier.",
+   "text": "Hundert Tage mit {Name}. Blättere einmal zurück an den Anfang."
+  },
+  {
+   "id": "em_h_schwelle",
+   "art": [
+    "hund"
+   ],
+   "titel": "Über die Schwelle",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund geht bei der Ankunft selbst durch die Haustür.",
+   "text": "Lange stand {Name} vor der offenen Tür. Du hast gewartet. Dann vier Pfoten im Flur."
+  },
+  {
+   "id": "em_h_geschirr",
+   "art": [
+    "hund"
+   ],
+   "titel": "Geschirr an, alles gut",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Der Hund lässt sich das Sicherheitsgeschirr ohne Erstarren anlegen.",
+   "text": "Kopf durch, Schnalle zu, ein Stück Futter. Das Geschirr gehört jetzt dazu."
+  },
+  {
+   "id": "em_h_erste_runde",
+   "art": [
+    "hund"
+   ],
+   "titel": "Die erste Runde",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der erste Gang vor die Tür, doppelt gesichert, bei dem der Hund weitergeht.",
+   "text": "Zehn Meter hin, zehn zurück, zwei Leinen. Für heute war das die ganze Welt."
+  },
+  {
+   "id": "em_h_draussen_geloest",
+   "art": [
+    "hund"
+   ],
+   "titel": "Draußen gelöst",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Der Hund löst sich zum ersten Mal draußen.",
+   "text": "Auf der Wiese, nicht auf dem Teppich. Du hast leise gelobt."
+  },
+  {
+   "id": "em_h_stubenrein",
+   "art": [
+    "hund"
+   ],
+   "titel": "Sieben trockene Tage",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Sieben Spieltage ohne Missgeschick im Haus.",
+   "text": "Eine Woche ohne Pfütze. Das habt ihr beide gelernt."
+  },
+  {
+   "id": "em_h_treppe",
+   "art": [
+    "hund"
+   ],
+   "titel": "Die Treppe",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund geht eine Treppe ganz hinauf oder hinunter.",
+   "text": "Erst eine Stufe, dann zwei. Heute ist {Name} oben angekommen."
+  },
+  {
+   "id": "em_h_wedeln_locker",
+   "art": [
+    "hund"
+   ],
+   "titel": "Der ganze Hund wedelt",
+   "groesse": "mittel",
+   "ab": 30,
+   "bedingung": "Vertrauen ab 30; lockeres Wedeln auf halber Höhe, bei dem das Hinterteil mitschwingt.",
+   "text": "Nicht hoch und steif, sondern weich und breit. So wedelt ein entspannter Hund."
+  },
+  {
+   "id": "em_h_spielaufforderung",
+   "art": [
+    "hund"
+   ],
+   "titel": "Vorne tief, hinten hoch",
+   "groesse": "mittel",
+   "ab": 35,
+   "bedingung": "Vertrauen ab 35; der Hund zeigt dir die Spielaufforderung.",
+   "text": "Vorderkörper auf den Boden, Hinterteil in die Luft. {Name} will mit dir spielen."
+  },
+  {
+   "id": "em_h_anlehnen",
+   "art": [
+    "hund"
+   ],
+   "titel": "Angelehnt",
+   "groesse": "groß",
+   "ab": 45,
+   "bedingung": "Vertrauen ab 45; der Hund lehnt sich im Stehen oder Sitzen an dein Bein.",
+   "text": "{Name} hat sich an dich gelehnt und ist so stehen geblieben."
+  },
+  {
+   "id": "em_h_ausatmen",
+   "art": [
+    "hund"
+   ],
+   "titel": "Tief ausgeatmet",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Der Hund legt sich in deiner Nähe ab und atmet hörbar aus.",
+   "text": "Hinlegen, Kopf ab, einmal lang ausatmen. Die Spannung ist raus."
+  },
+  {
+   "id": "em_h_ruecken_schlaf",
+   "art": [
+    "hund"
+   ],
+   "titel": "Auf dem Rücken geschlafen",
+   "groesse": "groß",
+   "ab": 55,
+   "bedingung": "Vertrauen ab 55; der Hund schläft mit dem Bauch nach oben.",
+   "text": "Alle vier Pfoten in der Luft. Mehr Vertrauen kann ein schlafender Hund nicht zeigen."
+  },
+  {
+   "id": "em_h_napf_ruhe",
+   "art": [
+    "hund"
+   ],
+   "titel": "In Ruhe gefressen",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Hund mit ressourcen_verteidigend frisst in normalem Tempo, während du im Raum bist.",
+   "text": "Kein Schlingen, kein Blick über die Schulter. Der Napf ist sicher."
+  },
+  {
+   "id": "em_h_tauschen",
+   "art": [
+    "hund"
+   ],
+   "titel": "Getauscht",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund gibt einen Kauartikel gegen ein Stück Futter ab.",
+   "text": "Du hast etwas Besseres angeboten, und {Name} hat losgelassen. Niemand musste etwas wegnehmen."
+  },
+  {
+   "id": "em_h_lockere_leine",
+   "art": [
+    "hund"
+   ],
+   "titel": "Lockere Leine",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Eine ganze Runde, bei der die Leine überwiegend durchhängt.",
+   "text": "Die Leine hing durch, fast die ganze Runde. Ihr geht jetzt zusammen."
+  },
+  {
+   "id": "em_h_sitz",
+   "art": [
+    "hund"
+   ],
+   "titel": "Das erste Signal",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Der Hund zeigt ein geübtes Verhalten dreimal hintereinander auf Signal.",
+   "text": "Du hast gefragt, {Name} hat geantwortet. Dreimal hintereinander."
+  },
+  {
+   "id": "em_h_rueckruf",
+   "art": [
+    "hund"
+   ],
+   "titel": "Gekommen, als du gerufen hast",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "An der Schleppleine: Der Hund dreht bei Ablenkung um und kommt.",
+   "text": "Da vorne war etwas Spannendes. Du hast gerufen. {Name} hat sich umgedreht."
+  },
+  {
+   "id": "em_h_begegnung_bogen",
+   "art": [
+    "hund"
+   ],
+   "titel": "Im Bogen vorbei",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund passiert einen fremden Hund mit Abstand, ohne zu erstarren oder zu bellen.",
+   "text": "Ein fremder Hund, ein großer Bogen, ein Blick zu dir. Mehr braucht es nicht."
+  },
+  {
+   "id": "em_h_hundefreund",
+   "art": [
+    "hund"
+   ],
+   "titel": "Ein Hundefreund",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund spielt zum ersten Mal mit einem anderen Hund.",
+   "text": "Erst ein Bogen, dann Schnüffeln, dann Rennen im Kreis. {Name} hat einen Freund gefunden."
+  },
+  {
+   "id": "em_h_allein_zehn",
+   "art": [
+    "hund"
+   ],
+   "titel": "Zehn Minuten allein",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund bleibt zehn Minuten allein und liegt dabei.",
+   "text": "Du warst kurz weg. {Name} hat gelegen und gewartet. Kein Jaulen, kein Kratzen."
+  },
+  {
+   "id": "em_h_allein_stunde",
+   "art": [
+    "hund"
+   ],
+   "titel": "Eine Stunde allein",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Der Hund bleibt eine Stunde allein und schläft dabei.",
+   "text": "Eine ganze Stunde. Bei deiner Rückkehr hat {Name} sich erst einmal gestreckt."
+  },
+  {
+   "id": "em_h_auto",
+   "art": [
+    "hund"
+   ],
+   "titel": "Eingestiegen",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Der Hund steigt selbst ins Auto ein.",
+   "text": "Niemand hat gehoben, niemand geschoben. {Name} ist selbst eingestiegen."
+  },
+  {
+   "id": "em_h_rennen",
+   "art": [
+    "hund"
+   ],
+   "titel": "Gerannt",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Erster Freilauf auf einer eingezäunten Fläche.",
+   "text": "Leine ab, Zaun rundum. {Name} ist gerannt, große Kreise, die Ohren im Wind."
+  },
+  {
+   "id": "em_h_wasser",
+   "art": [
+    "hund"
+   ],
+   "titel": "Im Wasser",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Der Hund geht von selbst ins Wasser.",
+   "text": "Erst eine Pfote, dann der Bauch. Danach gab es eine Dusche für alle, die danebenstanden."
+  },
+  {
+   "id": "em_h_hundeschule",
+   "art": [
+    "hund"
+   ],
+   "titel": "Erste Stunde in der Hundeschule",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die erste Stunde bei der Hundetrainerin ist abgeschlossen.",
+   "text": "Viele Hunde, viele Gerüche, und {Name} hat trotzdem auf dich geachtet."
+  },
+  {
+   "id": "em_h_zaun_ruhe",
+   "art": [
+    "hund"
+   ],
+   "titel": "Am Zaun geblieben",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Ein Hund mit wachsam oder territorial sieht jemanden am Zaun und bleibt ruhig.",
+   "text": "Jemand ging vorbei. {Name} hat hingesehen und dann dich angeschaut."
+  },
+  {
+   "id": "em_k_aus_versteck",
+   "art": [
+    "katze"
+   ],
+   "titel": "Aus dem Versteck",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die Katze verlässt ihr Versteck, während jemand im Raum ist.",
+   "text": "Erst die Schnurrhaare, dann der Kopf. {Name} hat sich umgesehen, während du da warst."
+  },
+  {
+   "id": "em_k_toilette",
+   "art": [
+    "katze"
+   ],
+   "titel": "Die Toilette gefunden",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Die Katze benutzt die Katzentoilette zum ersten Mal.",
+   "text": "Gefunden, benutzt, zugescharrt. Eine Sorge weniger."
+  },
+  {
+   "id": "em_k_putzen",
+   "art": [
+    "katze"
+   ],
+   "titel": "In Ruhe geputzt",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Die Katze putzt sich ausgiebig, während du im Raum bist.",
+   "text": "Wer sich putzt, hat gerade nichts zu befürchten. {Name} hat sich viel Zeit gelassen."
+  },
+  {
+   "id": "em_k_blinzeln",
+   "art": [
+    "katze"
+   ],
+   "titel": "Zurückgeblinzelt",
+   "groesse": "mittel",
+   "ab": 15,
+   "bedingung": "Vertrauen ab 15; du blinzelst langsam, die Katze blinzelt zurück.",
+   "text": "Du hast langsam die Augen geschlossen. {Name} auch. So sagen Katzen: alles gut."
+  },
+  {
+   "id": "em_k_schwanz_hoch",
+   "art": [
+    "katze"
+   ],
+   "titel": "Schwanz nach oben",
+   "groesse": "mittel",
+   "ab": 25,
+   "bedingung": "Vertrauen ab 25; die Katze kommt dir mit aufrechtem Schwanz entgegen.",
+   "text": "Der Schwanz stand senkrecht, die Spitze leicht gebogen. Das ist eine freundliche Begrüßung."
+  },
+  {
+   "id": "em_k_gurren",
+   "art": [
+    "katze"
+   ],
+   "titel": "Mit einem Gurren begrüßt",
+   "groesse": "klein",
+   "ab": 30,
+   "bedingung": "Vertrauen ab 30; die Katze begrüßt dich mit einem kurzen Laut.",
+   "text": "Ein kurzer, rollender Laut, als du hereinkamst."
+  },
+  {
+   "id": "em_k_koepfchen",
+   "art": [
+    "katze"
+   ],
+   "titel": "Köpfchen gegeben",
+   "groesse": "groß",
+   "ab": 35,
+   "bedingung": "Vertrauen ab 35; die Katze reibt Kopf oder Wange an dir.",
+   "text": "{Name} hat den Kopf an deiner Hand gerieben. Du riechst jetzt nach Familie."
+  },
+  {
+   "id": "em_k_schnurren",
+   "art": [
+    "katze"
+   ],
+   "titel": "Das erste Schnurren",
+   "groesse": "groß",
+   "ab": 30,
+   "bedingung": "Vertrauen ab 30; die Katze schnurrt mit lockerem Körper in deiner Nähe.",
+   "text": "Leise erst, dann deutlich. Der Körper war dabei ganz locker."
+  },
+  {
+   "id": "em_k_treteln",
+   "art": [
+    "katze"
+   ],
+   "titel": "Getretelt",
+   "groesse": "mittel",
+   "ab": 45,
+   "bedingung": "Vertrauen ab 45; die Katze tretelt auf einer Decke oder auf dir.",
+   "text": "Links, rechts, links, rechts, dazu Schnurren. Ein Verhalten aus der Kittenzeit, das Behagen zeigt."
+  },
+  {
+   "id": "em_k_schoss",
+   "art": [
+    "katze"
+   ],
+   "titel": "Auf dem Schoß",
+   "groesse": "groß",
+   "ab": 50,
+   "bedingung": "Vertrauen ab 50; die Katze legt sich von selbst auf deinen Schoß.",
+   "text": "Du durftest dich eine halbe Stunde nicht bewegen. Das war es wert."
+  },
+  {
+   "id": "em_k_bauch",
+   "art": [
+    "katze"
+   ],
+   "titel": "Auf den Rücken gerollt",
+   "groesse": "mittel",
+   "ab": 40,
+   "bedingung": "Vertrauen ab 40; die Katze rollt sich vor dir auf den Rücken.",
+   "text": "{Name} hat sich vor dir auf den Rücken gerollt. Das zeigt Wohlbefinden. Eine Einladung zum Bauchkraulen ist es nicht."
+  },
+  {
+   "id": "em_k_zimmer_verlassen",
+   "art": [
+    "katze"
+   ],
+   "titel": "Raus aus dem sicheren Zimmer",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die Katze verlässt das Ankunftszimmer von selbst.",
+   "text": "Die Tür stand schon länger offen. Heute ist {Name} hindurchgegangen."
+  },
+  {
+   "id": "em_k_kratzbaum",
+   "art": [
+    "katze"
+   ],
+   "titel": "Am Kratzbaum gekratzt",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Die Katze kratzt zum ersten Mal am Kratzbaum statt an Möbeln.",
+   "text": "Lang gestreckt und kräftig gekratzt, genau dort, wo es erwünscht ist."
+  },
+  {
+   "id": "em_k_hoch_oben",
+   "art": [
+    "katze"
+   ],
+   "titel": "Ganz oben",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Die Katze erreicht den höchsten Platz im Raum.",
+   "text": "Von da oben sieht {Name} alles. Und alle sehen {Name}."
+  },
+  {
+   "id": "em_k_fensterplatz",
+   "art": [
+    "katze"
+   ],
+   "titel": "Fensterplatz",
+   "groesse": "klein",
+   "ab": 0,
+   "bedingung": "Die Katze liegt eine Weile am gesicherten Fenster und beobachtet.",
+   "text": "Vögel, Blätter, Nachbarn. Das Fenster ist das beste Programm."
+  },
+  {
+   "id": "em_k_spielangel",
+   "art": [
+    "katze"
+   ],
+   "titel": "Beute gemacht",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die Katze fängt die Spielangel und trägt die Beute weg.",
+   "text": "Lauern, Wackeln, Sprung. {Name} hat die Beute gefangen und weggetragen."
+  },
+  {
+   "id": "em_k_box_freiwillig",
+   "art": [
+    "katze"
+   ],
+   "titel": "Freiwillig in die Box",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Die Katze geht von selbst in die offene Transportbox und bleibt darin.",
+   "text": "Die Box steht seit Wochen offen im Wohnzimmer. Heute hat {Name} darin geschlafen."
+  },
+  {
+   "id": "em_k_nasengruss",
+   "art": [
+    "katze"
+   ],
+   "titel": "Nase an Nase",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Bei einer Zusammenführung berühren sich die Nasen beider Katzen.",
+   "text": "Zwei Nasen, ein kurzer Moment. So begrüßen sich Katzen, die sich nichts tun wollen."
+  },
+  {
+   "id": "em_k_nachtruhe",
+   "art": [
+    "katze"
+   ],
+   "titel": "Nachts geschlafen",
+   "groesse": "mittel",
+   "ab": 0,
+   "bedingung": "Drei Nachtfenster ohne Rennrunden oder Rufen.",
+   "text": "Abends gespielt, spät gefüttert, nachts Ruhe. Der Rhythmus passt jetzt für alle."
+  },
+  {
+   "id": "em_k_bett",
+   "art": [
+    "katze"
+   ],
+   "titel": "Am Fußende",
+   "groesse": "mittel",
+   "ab": 50,
+   "bedingung": "Vertrauen ab 50, Hausregel „Bett ja“; die Katze schläft am Fußende.",
+   "text": "Am Morgen lag etwas Warmes auf deinen Füßen."
+  },
+  {
+   "id": "em_k_freigang",
+   "art": [
+    "katze"
+   ],
+   "titel": "Der erste Schritt nach draußen",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Erster Freigang, frühestens nach vier Wochen, gechippt, registriert, kastriert.",
+   "text": "Die Tür ging auf. {Name} hat lange geschnuppert und ist dann drei Schritte hinausgegangen."
+  },
+  {
+   "id": "em_k_rueckkehr",
+   "art": [
+    "katze"
+   ],
+   "titel": "Wiedergekommen",
+   "groesse": "groß",
+   "ab": 0,
+   "bedingung": "Die Katze kommt vom Freigang von selbst zurück.",
+   "text": "Du hast mit der Futterdose geklappert. Da kam {Name} um die Ecke."
+  }
+ ]
+}

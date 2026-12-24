@@ -1,0 +1,2807 @@
+{
+ "fassung": 1,
+ "tiere": [
+  {
+   "id": "galgo_gestromt_a",
+   "modell_id": "galgo_gestromt",
+   "art": "hund",
+   "name": "Rayo",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Galgo Español, gestromt",
+   "vorgeschichte": "es_hund_jagdsaison_ende",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "rennen",
+    "kaelteempfindlich",
+    "vorsichtig",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "jagdlich_motiviert",
+    "katzen_unvertraeglich",
+    "gelassen"
+   ],
+   "anspruch": 4,
+   "aktentext": "Rayo wurde im Februar an einer Landstraße gesichert, kurz nach dem Ende der Jagdsaison. Ein Haus hat er noch nie von innen gesehen, und Menschen schaut er sich erst aus der Entfernung an. Mit anderen Hunden ist er freundlich und höflich. Draußen bleibt er an der Schleppleine oder auf eingezäunter Fläche, denn rennen will er, und zwar schnell. Ob er Katzen kennt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "galgo_gestromt_b",
+   "modell_id": "galgo_gestromt",
+   "art": "hund",
+   "name": "Brisa",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Galgo Español, gestromt",
+   "vorgeschichte": "es_hund_auffangstation_fund",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "hundevertraeglich",
+    "katzenvertraeglich",
+    "gelassen",
+    "rennen",
+    "kaelteempfindlich",
+    "leishmaniose_positiv"
+   ],
+   "verborgene_eigenschaften": [
+    "schreckhaft",
+    "anhaenglich",
+    "feste_routine"
+   ],
+   "anspruch": 2,
+   "aktentext": "Brisa kam als Fundhund ohne Chip in eine städtische Auffangstation; was davor war, wissen wir nicht. Sie ist eine ruhige Hündin, die mit Hunden und im Test auch mit Katzen gut zurechtkam. Brisa ist Leishmaniose-positiv und mit Medikamenten gut eingestellt. Was das im Alltag bedeutet, besprechen wir vor der Adoption in Ruhe mit dir. Sie braucht ein weiches Bett, regelmäßige Kontrollen und ab und zu eine eingezäunte Wiese.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_sportlich",
+    "wunsch_einsteiger",
+    "wunsch_gross",
+    "wunsch_chronisch"
+   ]
+  },
+  {
+   "id": "galgo_senior_a",
+   "modell_id": "galgo_senior",
+   "art": "hund",
+   "name": "Paco",
+   "alter": "etwa neun Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Galgo Español, hell",
+   "vorgeschichte": "es_hund_galgo_im_alter",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "auffangstation",
+    "senior",
+    "pflegestelle",
+    "gelassen",
+    "kaelteempfindlich",
+    "wenig_bewegung",
+    "hundevertraeglich",
+    "bleibt_allein"
+   ],
+   "verborgene_eigenschaften": [
+    "arthrose",
+    "zahnprobleme",
+    "viel_ruhe"
+   ],
+   "anspruch": 1,
+   "aktentext": "Paco lief viele Jahre bei der Jagd mit und wurde abgegeben, als er langsamer wurde. Auf der Pflegestelle zeigt er sich als stiller, freundlicher Hund, der kurze Runden mag, danach lange schläft und dort auch einige Stunden allein bleibt. Er friert schnell und braucht einen warmen, weichen Platz. Sein genaues Alter kennen wir nicht. Paco sucht Menschen, die einem alten Hund gern ein paar gute Jahre schenken.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_senior",
+    "wunsch_allein",
+    "wunsch_einsteiger",
+    "wunsch_gross",
+    "wunsch_kennt_haus",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "galgo_senior_b",
+   "modell_id": "galgo_senior",
+   "art": "hund",
+   "name": "Estrella",
+   "alter": "etwa zehn Jahre",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Galgo Español, hell",
+   "vorgeschichte": "es_hund_landhaus_abgabe",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "senior",
+    "kinderlieb",
+    "anhaenglich",
+    "kaelteempfindlich",
+    "leishmaniose_positiv"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "feste_routine"
+   ],
+   "anspruch": 2,
+   "aktentext": "Estrella hat ihr ganzes Leben bei einer Familie auf dem Land verbracht und wurde abgegeben, als die Familie in die Stadt zog. Sie kennt Haus, Kinder und Autofahren und sucht die Nähe ihrer Menschen. Estrella ist Leishmaniose-positiv; ihre Unterlagen sind vollständig, die Werte stabil. In ihrer Familie war immer jemand zu Hause. Wie sie mit dem Alleinsein zurechtkommt, können wir deshalb nicht sagen.",
+   "passt_zu": [
+    "wunsch_kinder",
+    "wunsch_senior",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_gross",
+    "wunsch_kennt_haus",
+    "wunsch_chronisch"
+   ]
+  },
+  {
+   "id": "podenco_zimt_a",
+   "modell_id": "podenco_zimt",
+   "art": "hund",
+   "name": "Canela",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Podenco Andaluz, zimtfarben",
+   "vorgeschichte": "es_hund_finca_meute",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "menschenscheu",
+    "braucht_artgenossen",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "jagdlich_motiviert",
+    "ausbruchskuenstler",
+    "nasenarbeit"
+   ],
+   "anspruch": 5,
+   "aktentext": "Canela stammt aus einer aufgelösten Jagdmeute und hat bisher fast nur mit Hunden gelebt. Unter ihnen ist sie sicher und verspielt, vor Menschen weicht sie noch zurück. Wir vermitteln sie nur zu einem vorhandenen, gelassenen Hund und zu Menschen, die nichts erwarten und viel Zeit haben. Sie braucht einen hohen, sicheren Zaun. Ich sage es offen: Canela ist kein Hund für den Anfang, aber einer, bei dem jeder kleine Schritt zählt.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_erfahrung",
+    "wunsch_garten",
+    "wunsch_zweittier",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "podenco_zimt_b",
+   "modell_id": "podenco_zimt",
+   "art": "hund",
+   "name": "Tito",
+   "alter": "etwa zwei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Podenco Andaluz, zimtfarben",
+   "vorgeschichte": "es_hund_jagdsaison_ende",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "ausgesetzt",
+    "hundevertraeglich",
+    "lebhaft",
+    "viel_bewegung",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "jagdlich_motiviert",
+    "lernfreudig",
+    "nasenarbeit"
+   ],
+   "anspruch": 3,
+   "aktentext": "Tito wurde nach der Jagdsaison zurückgelassen und von einer Tierschützerin gesichert. Er ist jung, munter und Menschen gegenüber offen. Mit Hunden versteht er sich gut. Tito braucht viel Bewegung und bleibt draußen an der Schleppleine, bis ihr euch gut kennt. Wie stark sein Jagdtrieb ist, wird sich erst bei dir zeigen.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_sportlich",
+    "wunsch_garten",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "podenco_rauhaar_a",
+   "modell_id": "podenco_rauhaar",
+   "art": "hund",
+   "name": "Chispa",
+   "alter": "etwa ein Jahr",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Podenco-Mischling, rauhaarig, klein",
+   "vorgeschichte": "es_hund_wurf_am_feldweg",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "pflegestelle",
+    "jungtier",
+    "verspielt",
+    "menschenbezogen",
+    "hundevertraeglich",
+    "kinderlieb"
+   ],
+   "verborgene_eigenschaften": [
+    "lebhaft",
+    "jagdlich_motiviert"
+   ],
+   "anspruch": 2,
+   "aktentext": "Chispa wurde als Welpe mit ihren Geschwistern in einer Kiste an einem Feldweg gefunden und ist auf einer Pflegestelle groß geworden. Sie kennt das Leben im Haus, Kinder und andere Hunde. Chispa ist verspielt und sucht den Kontakt zu Menschen. Wer ihre Eltern sind, wissen wir nicht. Sie ist jung und muss noch vieles lernen, bringt dafür aber alles mit.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_kinder",
+    "wunsch_jung",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_klein",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "podenco_rauhaar_b",
+   "modell_id": "podenco_rauhaar",
+   "art": "hund",
+   "name": "Pepe",
+   "alter": "etwa anderthalb Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Podenco-Mischling, rauhaarig, klein",
+   "vorgeschichte": "es_hund_auffangstation_fund",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "strasse",
+    "neugierig",
+    "verfressen",
+    "hundevertraeglich",
+    "reisekrankheit_kontrolle"
+   ],
+   "verborgene_eigenschaften": [
+    "geraeuschempfindlich",
+    "beharrlich"
+   ],
+   "anspruch": 3,
+   "aktentext": "Pepe lief tagelang durch ein Gewerbegebiet, bevor er in einer Auffangstation landete. Er ist neugierig, freundlich und für Futter zu fast allem bereit. Mit anderen Hunden kommt er gut aus. Ein Bluttest war leicht auffällig und wird nach der Einreise wiederholt; das begleiten wir. Über sein früheres Leben wissen wir nichts.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_klein",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "bodeguero_a",
+   "modell_id": "bodeguero",
+   "art": "hund",
+   "name": "Curro",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Bodeguero Andaluz",
+   "vorgeschichte": "es_hund_stall_bodeguero",
+   "sichtbare_eigenschaften": [
+    "hofhund",
+    "jagdlich_motiviert",
+    "lebhaft",
+    "neugierig",
+    "verfressen",
+    "hundevertraeglich"
+   ],
+   "verborgene_eigenschaften": [
+    "katzen_unvertraeglich",
+    "beharrlich"
+   ],
+   "anspruch": 3,
+   "aktentext": "Curro hat jahrelang in einem Reitstall Mäuse und Ratten ferngehalten. Er ist klein, flink und sehr an Menschen interessiert. Pferde und andere Hunde kennt er gut, eine Wohnung noch nicht. Kleintiere jagt er, das gehört zu ihm. Curro braucht Beschäftigung für Kopf und Nase, sonst sucht er sie sich selbst.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_klein",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "bodeguero_b",
+   "modell_id": "bodeguero",
+   "art": "hund",
+   "name": "Lola",
+   "alter": "etwa sieben Jahre",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Bodeguero Andaluz",
+   "vorgeschichte": "de_hund_halter_verstorben",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "bleibt_allein",
+    "gelassen",
+    "besuch_gelassen",
+    "verfressen"
+   ],
+   "verborgene_eigenschaften": [
+    "feste_routine",
+    "wachsam"
+   ],
+   "anspruch": 1,
+   "aktentext": "Lola kam vor Jahren aus Spanien nach Deutschland und lebte bei einem älteren Herrn, der verstorben ist. Sie ist stubenrein, geht ordentlich an der Leine und bleibt einige Stunden allein. Lola mag ihre festen Zeiten und ihr Futter. Kinder und Trubel kamen in ihrem Leben bisher nicht vor. Sie ist ein unkomplizierter Hund, der gerade seinen Menschen verloren hat.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_allein",
+    "wunsch_einsteiger",
+    "wunsch_klein",
+    "wunsch_kennt_haus",
+    "wunsch_besuch",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "mastin_mix_a",
+   "modell_id": "mastin_mix",
+   "art": "hund",
+   "name": "Bruno",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Mastín-Mischling",
+   "vorgeschichte": "es_hund_hofwache_mastin",
+   "sichtbare_eigenschaften": [
+    "hofhund",
+    "braucht_platz",
+    "eigenstaendig",
+    "gelassen",
+    "lange_im_tierheim",
+    "kennt_kein_haus",
+    "wenig_bewegung"
+   ],
+   "verborgene_eigenschaften": [
+    "territorial",
+    "wachsam"
+   ],
+   "anspruch": 4,
+   "aktentext": "Bruno hat einen Hof mit Schafen bewacht und blieb zurück, als der Hof verkauft wurde. Er wartet seit vielen Monaten, weil große Hunde selten angefragt werden. Bruno ist ruhig, selbstständig und trifft seine Entscheidungen gern allein. Er braucht ein Haus mit eingezäuntem Grundstück und Menschen, die Hunde seiner Art kennen. In eine Wohnung vermitteln wir ihn nicht.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_geduld",
+    "wunsch_eigenstaendig",
+    "wunsch_wartet_lange",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "mastin_mix_b",
+   "modell_id": "mastin_mix",
+   "art": "hund",
+   "name": "Nube",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Mastín-Mischling",
+   "vorgeschichte": "es_hund_schafherde",
+   "sichtbare_eigenschaften": [
+    "herdenarbeit",
+    "braucht_platz",
+    "eigenstaendig",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "wachsam",
+    "feinfuehlig",
+    "territorial"
+   ],
+   "anspruch": 5,
+   "aktentext": "Nube hat bei einer Schafherde gelebt und gearbeitet, bis der Schäfer aufhörte. Sie ist groß, selbstständig und hat ihr Leben draußen verbracht. Mit anderen Hunden kommt sie gut aus. Nube braucht Land, einen sicheren Zaun und Menschen mit Erfahrung, die ihr Zeit lassen. Wie sie auf Besuch im eigenen Bereich reagiert, wissen wir noch nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_eigenstaendig",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "wasserhund_a",
+   "modell_id": "wasserhund",
+   "art": "hund",
+   "name": "Rizo",
+   "alter": "etwa drei Jahre",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Perro de Agua Español",
+   "vorgeschichte": "es_hund_schafherde",
+   "sichtbare_eigenschaften": [
+    "herdenarbeit",
+    "viel_bewegung",
+    "kopfarbeit",
+    "lernfreudig",
+    "langes_fell",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "wasserfreudig",
+    "feinfuehlig",
+    "eigenstaendig"
+   ],
+   "anspruch": 3,
+   "aktentext": "Rizo hat einem Schäfer beim Treiben der Herde geholfen. Er ist klug, ausdauernd und lernt schneller, als man ihm etwas beibringen kann. Sein lockiges Fell braucht regelmäßige Pflege. Ein Haus kennt er noch nicht. Rizo sucht Menschen, die gern draußen sind und ihm jeden Tag eine Aufgabe geben.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_kopfarbeit"
+   ]
+  },
+  {
+   "id": "wasserhund_b",
+   "modell_id": "wasserhund",
+   "art": "hund",
+   "name": "Mora",
+   "alter": "etwa sechs Jahre",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Perro de Agua Español",
+   "vorgeschichte": "es_hund_landhaus_abgabe",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "kinderlieb",
+    "anhaenglich",
+    "langes_fell",
+    "lernfreudig",
+    "katzenvertraeglich"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "wasserfreudig",
+    "geraeuschempfindlich"
+   ],
+   "anspruch": 2,
+   "aktentext": "Mora wurde abgegeben, weil ihre Familie in eine Wohnung zog, in der Hunde nicht erlaubt sind. Sie hat alle Papiere, kennt Kinder, Katzen und das Leben im Haus. Mora hängt sehr an ihren Menschen und lernt gern. Ihr Fell muss regelmäßig gebürstet werden. Allein war sie bisher kaum, das solltest du wissen.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_kinder",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_kopfarbeit",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "mischling_schwarzloh_a",
+   "modell_id": "mischling_schwarzloh",
+   "art": "hund",
+   "name": "Mircea",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Mischling, zottelig, schwarz-loh",
+   "vorgeschichte": "ro_hund_stadtrand",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "hundevertraeglich",
+    "vorsichtig",
+    "eigenstaendig",
+    "kennt_kein_haus",
+    "verfressen"
+   ],
+   "verborgene_eigenschaften": [
+    "maenner_unsicher",
+    "schreckhaft"
+   ],
+   "anspruch": 3,
+   "aktentext": "Mircea hat am Rand einer Stadt auf der Straße gelebt, zusammen mit zwei anderen Hunden. Er schaut sich Menschen erst eine Weile an, bevor er näher kommt, und ist dann freundlich. Mit Hunden ist er sicher und sozial. Ein Haus ist für ihn neu. Welche Erfahrungen er mit Menschen gemacht hat, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_eigenstaendig",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "mischling_schwarzloh_b",
+   "modell_id": "mischling_schwarzloh",
+   "art": "hund",
+   "name": "Doina",
+   "alter": "etwa sieben Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Mischling, zottelig, schwarz-loh",
+   "vorgeschichte": "ro_hund_dorf_halter_verstorben",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "strasse",
+    "anhaenglich",
+    "menschenbezogen",
+    "gelassen",
+    "besuch_gelassen",
+    "hundevertraeglich"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "eigenstaendig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Doina gehörte einem alten Mann in einem Dorf und lief dort frei herum. Seit seinem Tod kümmerte sich niemand mehr um sie. Sie ist eine ruhige, freundliche Hündin, die Menschen mag und Besuch gelassen nimmt. Ob sie je im Haus leben durfte oder an einer Leine ging, wissen wir nicht. Doina sucht wieder einen Menschen, bei dem sie bleiben kann.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_kennt_haus",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "mischling_sand_a",
+   "modell_id": "mischling_sand",
+   "art": "hund",
+   "name": "Luca",
+   "alter": "etwa zwei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Mischling, sandfarben, Ringelrute",
+   "vorgeschichte": "ro_hund_toetungsstation",
+   "sichtbare_eigenschaften": [
+    "toetungsstation",
+    "strasse",
+    "hundevertraeglich",
+    "vorsichtig",
+    "geraeuschempfindlich"
+   ],
+   "verborgene_eigenschaften": [
+    "schreckhaft",
+    "empfindlicher_magen"
+   ],
+   "anspruch": 3,
+   "aktentext": "Luca wurde von Hundefängern in ein öffentliches Tierheim gebracht, eine Tötungsstation, und von unseren Partnern vor Ablauf der Frist übernommen. Im privaten Tierheim ist er ruhig und mit anderen Hunden verträglich. Bei Lärm wird er unsicher und sucht eine Ecke. Über die Zeit vor dem Einfangen wissen wir nichts. Luca braucht einen ruhigen Haushalt und Menschen, die ihm Zeit geben.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld"
+   ]
+  },
+  {
+   "id": "mischling_sand_b",
+   "modell_id": "mischling_sand",
+   "art": "hund",
+   "name": "Bobi",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Mischling, sandfarben, Ringelrute",
+   "vorgeschichte": "ro_hund_winterfund",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "ausgesetzt",
+    "menschenbezogen",
+    "kinderlieb",
+    "hundevertraeglich",
+    "verfressen",
+    "untergewicht"
+   ],
+   "verborgene_eigenschaften": [
+    "ressourcen_verteidigend",
+    "anhaenglich"
+   ],
+   "anspruch": 2,
+   "aktentext": "Bobi wurde im Januar an einer Raststätte gefunden, dünn und durchgefroren. Er hat sich gut erholt und nimmt langsam zu. Bobi liebt Menschen, kennt Kinder aus dem Tierheim und versteht sich mit Hunden. Er frisst mit großer Begeisterung. Woher er kam und warum er Menschen so gut kennt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_kinder",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "welpe_hirtenmix_a",
+   "modell_id": "welpe_hirtenmix",
+   "art": "hund",
+   "name": "Ursu",
+   "alter": "etwa fünf Monate",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Hirtenhund-Mischling",
+   "vorgeschichte": "ro_hund_wurf_im_tierheim",
+   "sichtbare_eigenschaften": [
+    "im_tierheim_geboren",
+    "jungtier",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "verspielt",
+    "braucht_platz"
+   ],
+   "verborgene_eigenschaften": [
+    "wachsam",
+    "eigenstaendig",
+    "vorsichtig"
+   ],
+   "anspruch": 4,
+   "aktentext": "Ursu ist im Tierheim zur Welt gekommen und kennt bisher nur sein Gehege, andere Hunde und die Menschen, die füttern. Alles andere ist für ihn neu. Er spielt gern und ist mit Hunden verträglich. Ursu wird groß, und in ihm steckt ein Hirtenhund; wie viel, wissen wir nicht. Deshalb suchen wir für ihn ein Haus mit eingezäuntem Grundstück und Menschen, die vorausdenken.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_jung",
+    "wunsch_erfahrung",
+    "wunsch_verspielt",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "welpe_hirtenmix_b",
+   "modell_id": "welpe_hirtenmix",
+   "art": "hund",
+   "name": "Mura",
+   "alter": "etwa sechs Monate",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Hirtenhund-Mischling",
+   "vorgeschichte": "ro_hund_winterfund",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "jungtier",
+    "menschenbezogen",
+    "kinderlieb",
+    "hundevertraeglich",
+    "verfressen",
+    "untergewicht",
+    "braucht_platz"
+   ],
+   "verborgene_eigenschaften": [
+    "ressourcen_verteidigend",
+    "wachsam"
+   ],
+   "anspruch": 4,
+   "aktentext": "Mura wurde im Winter als kleiner Welpe an einer Raststätte gefunden. Sie ist sehr menschenfreundlich, frisst gut und hat zugenommen. Mit Kindern und Hunden im Tierheim kam sie gut zurecht. Mura wird eine große Hündin, vermutlich mit Hirtenhund-Anteil. Wir vermitteln sie in ein Haus mit eingezäuntem Grundstück, damit sie auch als erwachsener Hund am richtigen Ort ist.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_kinder",
+    "wunsch_jung",
+    "wunsch_naehe",
+    "wunsch_erfahrung",
+    "wunsch_garten",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "hirtenmix_grau_a",
+   "modell_id": "hirtenmix_grau",
+   "art": "hund",
+   "name": "Codru",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Karpaten-Hirtenhund-Mischling",
+   "vorgeschichte": "ro_hund_herde_karpaten",
+   "sichtbare_eigenschaften": [
+    "herdenarbeit",
+    "braucht_platz",
+    "eigenstaendig",
+    "kennt_kein_haus",
+    "langes_fell",
+    "gelassen",
+    "hundevertraeglich",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "territorial",
+    "wachsam"
+   ],
+   "anspruch": 5,
+   "aktentext": "Codru hat in den Bergen eine Schafherde bewacht und blieb zurück, als sie verkauft wurde. Er ist ein ruhiger, selbstständiger Hund, der Fremde am Zaun ernst nimmt. Mit Hunden kommt er aus. Codru gehört zu Menschen mit Erfahrung, einem Haus und viel eingezäuntem Land. Ob er jemals drinnen schlafen möchte, wird er selbst entscheiden.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_geduld",
+    "wunsch_eigenstaendig",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "hirtenmix_grau_b",
+   "modell_id": "hirtenmix_grau",
+   "art": "hund",
+   "name": "Sura",
+   "alter": "etwa sieben Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Karpaten-Hirtenhund-Mischling",
+   "vorgeschichte": "ro_hund_kette_hof",
+   "sichtbare_eigenschaften": [
+    "kette",
+    "hofhund",
+    "braucht_platz",
+    "kennt_kein_haus",
+    "langes_fell",
+    "narben",
+    "lange_im_tierheim"
+   ],
+   "verborgene_eigenschaften": [
+    "wachsam",
+    "beruehrungsempfindlich",
+    "hunde_unsicher"
+   ],
+   "anspruch": 5,
+   "aktentext": "Sura war jahrelang an einer kurzen Kette angebunden und blieb auf dem Hof zurück, als die Besitzer wegzogen. Am Hals trägt sie eine Narbe. Sie kennt weder Haus noch Leine und braucht mit Menschen viel Zeit. Im Tierheim wartet sie schon lange. Sura ist ein Hund für erfahrene Menschen mit Geduld, Platz und einem sicheren Zaun.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_wartet_lange",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "senior_klein_a",
+   "modell_id": "senior_klein",
+   "art": "hund",
+   "name": "Bunic",
+   "alter": "etwa elf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "kleiner Mischling, rauhaarig",
+   "vorgeschichte": "ro_hund_senior_gewartet",
+   "sichtbare_eigenschaften": [
+    "lange_im_tierheim",
+    "senior",
+    "gelassen",
+    "hundevertraeglich",
+    "wenig_bewegung",
+    "zahnprobleme"
+   ],
+   "verborgene_eigenschaften": [
+    "taub",
+    "anhaenglich",
+    "feste_routine"
+   ],
+   "anspruch": 2,
+   "aktentext": "Bunic lebt seit mehreren Jahren im Tierheim und ist dort der Ruhigste in seinem Gehege. Besucherinnen und Besucher gehen meist an ihm vorbei zu den jungen Hunden. Er ist verträglich, genügsam und mit kurzen Runden zufrieden. Seine Zähne wurden behandelt. Wie er vorher gelebt hat und wie gut er noch hört, wissen wir nicht genau.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_senior",
+    "wunsch_wartet_lange",
+    "wunsch_einsteiger",
+    "wunsch_klein"
+   ]
+  },
+  {
+   "id": "senior_klein_b",
+   "modell_id": "senior_klein",
+   "art": "hund",
+   "name": "Tica",
+   "alter": "etwa zwölf Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "kleiner Mischling, rauhaarig",
+   "vorgeschichte": "ro_hund_dorf_halter_verstorben",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "senior",
+    "menschenbezogen",
+    "gelassen",
+    "besuch_gelassen",
+    "wenig_bewegung",
+    "katzenvertraeglich",
+    "bleibt_allein"
+   ],
+   "verborgene_eigenschaften": [
+    "arthrose",
+    "viel_ruhe"
+   ],
+   "anspruch": 1,
+   "aktentext": "Tica gehörte einem alten Mann, der verstorben ist. Die Dorflehrerin hat sich bei uns gemeldet. Tica ist klein, freundlich und nimmt Menschen und Katzen gelassen. Sie mag kurze Wege und lange Pausen und bleibt im Tierheim ruhig allein. Sie sucht einen ruhigen Platz für ihre späten Jahre.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_ruhig",
+    "wunsch_senior",
+    "wunsch_allein",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_klein",
+    "wunsch_kennt_haus",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "kokoni_a",
+   "modell_id": "kokoni",
+   "art": "hund",
+   "name": "Fivos",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Griechenland",
+   "typ": "Kokoni, dreifarbig",
+   "vorgeschichte": "gr_hund_dorfplatz",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "menschenbezogen",
+    "gelassen",
+    "besuch_gelassen",
+    "kinderlieb",
+    "katzenvertraeglich",
+    "verfressen"
+   ],
+   "verborgene_eigenschaften": [
+    "eigenstaendig",
+    "empfindlicher_magen"
+   ],
+   "anspruch": 1,
+   "aktentext": "Fivos lebte auf dem Platz eines Inseldorfs und wurde von den Tavernen mitversorgt. Er ist freundlich zu allen, kennt Kinder, Katzen und Trubel. Als nach der Saison die Lokale schlossen, nahm ihn eine Tierschützerin zu sich. Fivos ist klein und unkompliziert. Neu wird für ihn sein, dass er nicht mehr überall frei herumlaufen kann.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_kinder",
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_klein",
+    "wunsch_besuch",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "kokoni_b",
+   "modell_id": "kokoni",
+   "art": "hund",
+   "name": "Melina",
+   "alter": "etwa drei Jahre",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Kokoni, dreifarbig",
+   "vorgeschichte": "gr_hund_balkon",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "anhaenglich",
+    "lautfreudig",
+    "wachsam",
+    "lernfreudig"
+   ],
+   "verborgene_eigenschaften": [
+    "hunde_unsicher",
+    "schreckhaft",
+    "kinder_unsicher"
+   ],
+   "anspruch": 2,
+   "aktentext": "Melina hat fast ihr ganzes Leben auf dem Balkon einer Stadtwohnung verbracht. Ihre Besitzerin war überfordert und hat sie abgegeben. Melina ist anhänglich und lernt schnell, bellt aber bei Geräuschen. Von der Welt draußen hat sie wenig gesehen. Wie sie auf Hunde reagiert, wenn sie sie näher kennenlernt, können wir noch nicht sagen.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_klein",
+    "wunsch_kopfarbeit",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "bracke_schwarzloh_a",
+   "modell_id": "bracke_schwarzloh",
+   "art": "hund",
+   "name": "Aris",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Griechenland",
+   "typ": "Griechische Bracke",
+   "vorgeschichte": "gr_hund_jagd_berge",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "jagdlich_motiviert",
+    "viel_bewegung",
+    "hundevertraeglich",
+    "gesicherter_auslauf",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "geraeuschempfindlich",
+    "nasenarbeit",
+    "lautfreudig"
+   ],
+   "anspruch": 4,
+   "aktentext": "Aris wurde von Wanderern in den Bergen gefunden, Wochen nach einem Jagdtag. Ob er verloren ging oder zurückgelassen wurde, wissen wir nicht. Er ist ausdauernd, freundlich und folgt seiner Nase, wohin sie ihn führt. Draußen bleibt er deshalb gesichert. Aris braucht Menschen, die gern lange unterwegs sind und ihm das Haus in Ruhe zeigen.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_erfahrung",
+    "wunsch_garten",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "bracke_schwarzloh_b",
+   "modell_id": "bracke_schwarzloh",
+   "art": "hund",
+   "name": "Kalli",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Griechische Bracke",
+   "vorgeschichte": "gr_hund_olivenhain",
+   "sichtbare_eigenschaften": [
+    "kette",
+    "kennt_kein_haus",
+    "menschenbezogen",
+    "untergewicht",
+    "reisekrankheit_kontrolle",
+    "viel_bewegung"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "anhaenglich",
+    "nasenarbeit"
+   ],
+   "anspruch": 3,
+   "aktentext": "Kalli war in einem Olivenhain an einem Baum angebunden, mit einem Fass als Unterstand. Nach einem Gespräch mit uns hat der Besitzer sie abgegeben. Sie freut sich über jeden Menschen und hat viel nachzuholen. Kalli ist noch dünn, und ein Bluttest wird wiederholt. Wie lange sie dort angebunden war, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_naehe"
+   ]
+  },
+  {
+   "id": "setter_mix_a",
+   "modell_id": "setter_mix",
+   "art": "hund",
+   "name": "Orfeas",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Griechenland",
+   "typ": "Setter-Mischling, weiß-orange",
+   "vorgeschichte": "gr_hund_jagd_berge",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "hundevertraeglich",
+    "viel_bewegung",
+    "gesicherter_auslauf",
+    "menschenbezogen",
+    "leishmaniose_positiv"
+   ],
+   "verborgene_eigenschaften": [
+    "geraeuschempfindlich",
+    "jagdlich_motiviert"
+   ],
+   "anspruch": 4,
+   "aktentext": "Orfeas war ein Jagdhund und wurde in den Bergen aufgegriffen. Er ist ein freundlicher, menschenbezogener Rüde, der sich mit Hunden versteht und gern lange läuft. Orfeas ist Leishmaniose-positiv und bekommt täglich Medikamente; damit geht es ihm gut. Draußen bleibt er an der Schleppleine. Wir erklären dir vor der Adoption genau, was seine Krankheit im Alltag bedeutet.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_sportlich",
+    "wunsch_naehe",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten",
+    "wunsch_chronisch",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "setter_mix_b",
+   "modell_id": "setter_mix",
+   "art": "hund",
+   "name": "Iro",
+   "alter": "etwa zwei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Setter-Mischling, weiß-orange",
+   "vorgeschichte": "gr_hund_olivenhain",
+   "sichtbare_eigenschaften": [
+    "kette",
+    "menschenbezogen",
+    "anhaenglich",
+    "lebhaft",
+    "untergewicht",
+    "viel_bewegung",
+    "kinderlieb"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "kennt_kein_haus"
+   ],
+   "anspruch": 3,
+   "aktentext": "Iro war draußen angebunden und sah ihren Besitzer nur zum Füttern. Trotzdem läuft sie auf jeden Menschen freudig zu, auch auf Kinder. Sie ist jung, lebhaft und noch zu dünn. Iro will sich bewegen und überall dabei sein. Was sie vom Leben im Haus weiß, wird sich bei dir zeigen.",
+   "passt_zu": [
+    "wunsch_kinder",
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_naehe",
+    "wunsch_gross"
+   ]
+  },
+  {
+   "id": "maremmano_mix_a",
+   "modell_id": "maremmano_mix",
+   "art": "hund",
+   "name": "Nevio",
+   "alter": "etwa fünf Jahre",
+   "geschlecht": "männlich",
+   "land": "Italien",
+   "typ": "Maremmano-Mischling",
+   "vorgeschichte": "it_hund_herdenschutz_ohne_herde",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "braucht_platz",
+    "territorial",
+    "wachsam",
+    "langes_fell",
+    "kinderlieb"
+   ],
+   "verborgene_eigenschaften": [
+    "beharrlich",
+    "hunde_unsicher"
+   ],
+   "anspruch": 4,
+   "aktentext": "Nevio wurde als Welpe gekauft und lebte in einem Reihenhausgarten. Als er erwachsen wurde, bewachte er das Grundstück ernsthaft, und die Familie gab ihn ab. Zu seinen Menschen und zu Kindern ist er sanft, am Zaun nicht. Nevio ist ein Herdenschutzhund-Typ und braucht ländliche Lage, viel eingezäunten Platz und erfahrene Menschen. Am falschen Ort war er schon einmal; das soll nicht wieder passieren.",
+   "passt_zu": [
+    "wunsch_kinder",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "maremmano_mix_b",
+   "modell_id": "maremmano_mix",
+   "art": "hund",
+   "name": "Bianca",
+   "alter": "etwa acht Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Italien",
+   "typ": "Maremmano-Mischling",
+   "vorgeschichte": "it_hund_canile_jahre",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "lange_im_tierheim",
+    "braucht_platz",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "langes_fell",
+    "gelassen",
+    "senior"
+   ],
+   "verborgene_eigenschaften": [
+    "geraeuschempfindlich",
+    "eigenstaendig",
+    "feste_routine"
+   ],
+   "anspruch": 4,
+   "aktentext": "Bianca kam jung in eine Auffangstation und hat dort Jahre verbracht. Sie ist ruhig, mit Hunden verträglich und kennt nichts außerhalb ihres Geheges. Eine Ehrenamtliche, die sie jede Woche besucht, hat sie uns vorgestellt. Bianca ist groß und selbstständig und braucht ein Haus mit eingezäuntem Grundstück. Wie sie auf Verkehr und Wohnräume reagiert, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_geduld",
+    "wunsch_senior",
+    "wunsch_wartet_lange",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "segugio_a",
+   "modell_id": "segugio",
+   "art": "hund",
+   "name": "Brio",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Italien",
+   "typ": "Segugio Italiano",
+   "vorgeschichte": "it_hund_segugio_meute",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "jagdlich_motiviert",
+    "hundevertraeglich",
+    "braucht_artgenossen",
+    "gesicherter_auslauf",
+    "viel_bewegung",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "lautfreudig",
+    "menschenscheu",
+    "nasenarbeit"
+   ],
+   "anspruch": 4,
+   "aktentext": "Brio lebte in einer Jagdmeute, die nach dem Tod des Jägers aufgelöst wurde. Mit Hunden ist er sehr sozial und fühlt sich in ihrer Nähe am wohlsten. Seine Nase ist stark, draußen bleibt er gesichert. Wir vermitteln ihn am liebsten zu einem vorhandenen Hund. Wie er sich an einzelne Menschen bindet, wissen wir noch nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_erfahrung",
+    "wunsch_garten",
+    "wunsch_zweittier",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "segugio_b",
+   "modell_id": "segugio",
+   "art": "hund",
+   "name": "Stella",
+   "alter": "etwa sieben Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Italien",
+   "typ": "Segugio Italiano",
+   "vorgeschichte": "it_hund_canile_jahre",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "lange_im_tierheim",
+    "kennt_kein_haus",
+    "hundevertraeglich",
+    "vorsichtig",
+    "gelassen"
+   ],
+   "verborgene_eigenschaften": [
+    "feste_routine",
+    "geraeuschempfindlich",
+    "nasenarbeit"
+   ],
+   "anspruch": 2,
+   "aktentext": "Stella hat fast ihr ganzes Leben in einer Auffangstation verbracht und sich ein Gehege mit zwei anderen Hunden geteilt. Sie ist ruhig und verträglich. Neues sieht sie sich erst aus der Entfernung an. Stadt, Verkehr und Wohnräume kennt sie nicht. Stella wartet schon lange und braucht jemanden, der ihr die Welt in kleinen Stücken zeigt.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_geduld",
+    "wunsch_wartet_lange",
+    "wunsch_einsteiger"
+   ]
+  },
+  {
+   "id": "kangal_mix_a",
+   "modell_id": "kangal_mix",
+   "art": "hund",
+   "name": "Aslan",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Türkei",
+   "typ": "Kangal-Mischling",
+   "vorgeschichte": "tr_hund_stadtviertel",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "braucht_platz",
+    "gelassen",
+    "eigenstaendig",
+    "besuch_gelassen",
+    "hundevertraeglich",
+    "wenig_bewegung"
+   ],
+   "verborgene_eigenschaften": [
+    "wachsam",
+    "verfressen",
+    "kennt_kein_haus"
+   ],
+   "anspruch": 4,
+   "aktentext": "Aslan lebte jahrelang in einem Wohnviertel, wurde von Ladenbesitzern gefüttert und schlief vor einer Bäckerei. Anwohner brachten ihn zu einem Verein, als die Gemeinde begann, Straßenhunde einzusammeln. Mit Menschen und Hunden ist er sehr ruhig. Aslan ist groß und selbstständig und braucht ein Haus mit Grundstück. Wie er sich verhält, wenn er einen Ort als seinen eigenen ansieht, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_eigenstaendig",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "kangal_mix_b",
+   "modell_id": "kangal_mix",
+   "art": "hund",
+   "name": "Duman",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Türkei",
+   "typ": "Kangal-Mischling",
+   "vorgeschichte": "tr_hund_baustelle",
+   "sichtbare_eigenschaften": [
+    "hofhund",
+    "ausgesetzt",
+    "braucht_platz",
+    "wachsam",
+    "kennt_kein_haus",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "territorial",
+    "maenner_unsicher",
+    "geraeuschempfindlich",
+    "feinfuehlig"
+   ],
+   "anspruch": 5,
+   "aktentext": "Duman wurde als Junghund auf eine Baustelle gebracht, um sie zu bewachen, und blieb dort, als die Arbeiter weiterzogen. Eine Tierärztin hat ihn aufgenommen. Zu Menschen, die er kennt, ist er sanft, bei Fremden hält er Abstand. Duman ist ein großer Hund vom Typ Herdenschutzhund und gehört nur zu Menschen mit Erfahrung und eingezäuntem Grundstück. Wie er als Junghund behandelt wurde, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_garten"
+   ]
+  },
+  {
+   "id": "mischling_gescheckt_a",
+   "modell_id": "mischling_gescheckt",
+   "art": "hund",
+   "name": "Sharo",
+   "alter": "etwa ein Jahr (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Bulgarien",
+   "typ": "Mischling, weiß-braun gescheckt",
+   "vorgeschichte": "bg_hund_wohnblock",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "jungtier",
+    "kinderlieb",
+    "verspielt",
+    "menschenbezogen",
+    "hundevertraeglich",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "lebhaft",
+    "verfressen",
+    "lernfreudig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Sharo ist zwischen Wohnblöcken aufgewachsen. Kinder haben mit ihm gespielt, eine Rentnerin hat ihn gefüttert und uns angerufen, bevor er eingefangen werden sollte. Er ist freundlich, verspielt und mit Hunden verträglich. Das Leben im Haus muss er noch lernen. Wie groß er noch wird, können wir nur schätzen.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_kinder",
+    "wunsch_geduld",
+    "wunsch_jung",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_verspielt"
+   ]
+  },
+  {
+   "id": "mischling_gescheckt_b",
+   "modell_id": "mischling_gescheckt",
+   "art": "hund",
+   "name": "Bela",
+   "alter": "etwa zwei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Bulgarien",
+   "typ": "Mischling, weiß-braun gescheckt",
+   "vorgeschichte": "bg_hund_dorf_freilauf",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "verletzt_gefunden",
+    "narben",
+    "hundevertraeglich",
+    "eigenstaendig",
+    "gelassen"
+   ],
+   "verborgene_eigenschaften": [
+    "ausbruchskuenstler",
+    "jagdlich_motiviert",
+    "arthrose"
+   ],
+   "anspruch": 3,
+   "aktentext": "Bela lief in ihrem Dorf den ganzen Tag frei und wurde von einem Auto angefahren. Eine Tierschützerin hat sie mit Einverständnis des Besitzers übernommen und behandeln lassen. Das Bein ist verheilt; ob es später Probleme macht, wissen wir nicht. Bela ist gelassen, verträglich und gewohnt, selbst zu entscheiden. Sie braucht einen sicheren Zaun.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_eigenstaendig"
+   ]
+  },
+  {
+   "id": "schwarz_gross_a",
+   "modell_id": "schwarz_gross",
+   "art": "hund",
+   "name": "Negru",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "großer schwarzer Mischling",
+   "vorgeschichte": "ro_hund_kette_hof",
+   "sichtbare_eigenschaften": [
+    "kette",
+    "hofhund",
+    "kennt_kein_haus",
+    "menschenscheu",
+    "narben",
+    "lange_im_tierheim"
+   ],
+   "verborgene_eigenschaften": [
+    "beruehrungsempfindlich",
+    "hunde_unsicher",
+    "wachsam"
+   ],
+   "anspruch": 5,
+   "aktentext": "Negru war an einer kurzen Kette neben einer Hütte angebunden und sollte einen Hof bewachen. Als die Besitzer wegzogen, blieb er zurück. Er hat eine Narbe am Hals und hält Abstand zu Menschen. Haus, Leine und freie Begegnungen mit Hunden kennt er nicht. Negru wartet schon lange und braucht erfahrene Menschen, die sich über sehr kleine Fortschritte freuen können.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_wartet_lange",
+    "wunsch_erfahrung",
+    "wunsch_gross"
+   ]
+  },
+  {
+   "id": "schwarz_gross_b",
+   "modell_id": "schwarz_gross",
+   "art": "hund",
+   "name": "Umbra",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "großer schwarzer Mischling",
+   "vorgeschichte": "de_hund_rueckgabe_ueberforderung",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "pflegestelle",
+    "kennt_haus",
+    "vorsichtig",
+    "lernfreudig"
+   ],
+   "verborgene_eigenschaften": [
+    "hunde_unsicher",
+    "feinfuehlig",
+    "trennungsstress"
+   ],
+   "anspruch": 2,
+   "aktentext": "Umbra kam vor einem Jahr aus Rumänien nach Deutschland und wurde von ihrer ersten Familie an uns zurückgegeben. Die Familie hatte sich einen unkomplizierten Hund vorgestellt, Umbra war unsicher. Auf der Pflegestelle zeigt sie sich vorsichtig, aber lernfreudig; Haus, Leine und Auto kennt sie. Wie viel von ihrer Unsicherheit an ihr lag und wie viel an der Situation, wissen wir nicht. Umbra braucht einen ruhigen Haushalt und einen zweiten Anfang.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_einsteiger",
+    "wunsch_gross",
+    "wunsch_kopfarbeit",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "mudi_mix_a",
+   "modell_id": "mudi_mix",
+   "art": "hund",
+   "name": "Bodza",
+   "alter": "etwa ein Jahr",
+   "geschlecht": "weiblich",
+   "land": "Ungarn",
+   "typ": "Mudi-Mischling",
+   "vorgeschichte": "hu_hund_gehoeft",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "herdenarbeit",
+    "jungtier",
+    "lernfreudig",
+    "kopfarbeit",
+    "viel_bewegung",
+    "lautfreudig"
+   ],
+   "verborgene_eigenschaften": [
+    "feinfuehlig",
+    "wachsam",
+    "lebhaft"
+   ],
+   "anspruch": 3,
+   "aktentext": "Bodza hat auf einem Einzelgehöft bei Schafen und Gänsen geholfen. Für den alten Bauern hatte sie zu viel Energie, deshalb brachte er sie ins Tierheim. Sie lernt sehr schnell, will arbeiten und sagt gern laut, was sie sieht. Bodza braucht viel Bewegung und jeden Tag Aufgaben für den Kopf. Wie sie in einer Stadt zurechtkommt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_jung",
+    "wunsch_sportlich",
+    "wunsch_kopfarbeit",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "mudi_mix_b",
+   "modell_id": "mudi_mix",
+   "art": "hund",
+   "name": "Csibi",
+   "alter": "etwa zehn Monate (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Ungarn",
+   "typ": "Mudi-Mischling",
+   "vorgeschichte": "hu_hund_hortung",
+   "sichtbare_eigenschaften": [
+    "tierhortung",
+    "jungtier",
+    "menschenscheu",
+    "braucht_artgenossen",
+    "hundevertraeglich",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "schreckhaft",
+    "lernfreudig",
+    "verfressen"
+   ],
+   "anspruch": 4,
+   "aktentext": "Csibi stammt aus einer aufgelösten Tierhortung mit über 40 Hunden. Unter Hunden ist er sicher und sozial, Menschen kennt er kaum und weicht ihnen aus. Wir vermitteln ihn am liebsten zu einem gelassenen Ersthund, an dem er sich orientieren kann. Ob er dort geboren wurde, wissen wir nicht. Csibi ist jung, und mit Geduld ist bei ihm viel möglich.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_geduld",
+    "wunsch_jung",
+    "wunsch_erfahrung",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "podengo_klein_a",
+   "modell_id": "podengo_klein",
+   "art": "hund",
+   "name": "Pipoca",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Portugal",
+   "typ": "Podengo Português, klein",
+   "vorgeschichte": "pt_hund_kaninchenjagd",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "auffangstation",
+    "jagdlich_motiviert",
+    "lebhaft",
+    "hundevertraeglich",
+    "katzen_unvertraeglich"
+   ],
+   "verborgene_eigenschaften": [
+    "ausbruchskuenstler",
+    "nasenarbeit",
+    "neugierig"
+   ],
+   "anspruch": 4,
+   "aktentext": "Pipoca wurde für die Kaninchenjagd gehalten und nach einer Pfotenverletzung abgegeben. Die Pfote ist verheilt. Sie ist klein, munter und mit Hunden sozial. Kleintiere jagt sie, deshalb vermitteln wir sie nicht zu Katzen oder Kaninchen. Wie sie in einem Haus zur Ruhe kommt, wissen wir noch nicht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_erfahrung",
+    "wunsch_klein",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "podengo_klein_b",
+   "modell_id": "podengo_klein",
+   "art": "hund",
+   "name": "Xico",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Portugal",
+   "typ": "Podengo Português, klein",
+   "vorgeschichte": "pt_hund_auffangstation_stadt",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "lange_im_tierheim",
+    "untergewicht",
+    "anhaenglich",
+    "wenig_bewegung",
+    "einzeltier"
+   ],
+   "verborgene_eigenschaften": [
+    "ressourcen_verteidigend",
+    "hunde_unsicher",
+    "kinder_unsicher"
+   ],
+   "anspruch": 3,
+   "aktentext": "Xico hat lange in einer überfüllten Auffangstation gelebt und kam dort beim Füttern oft zu kurz. Inzwischen hat er zugenommen. Zu Menschen, die er kennt, ist er sehr anhänglich. Mit anderen Hunden hatte er es schwer, deshalb suchen wir für ihn einen Platz als einziger Hund. Wie er vor der Station gelebt hat, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_wartet_lange",
+    "wunsch_klein",
+    "wunsch_einzeltier"
+   ]
+  },
+  {
+   "id": "welpe_podencomix_a",
+   "modell_id": "welpe_podencomix",
+   "art": "hund",
+   "name": "Nico",
+   "alter": "etwa vier Monate",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Podenco-Mischling",
+   "vorgeschichte": "es_hund_welpe_pflegestelle",
+   "sichtbare_eigenschaften": [
+    "pflegestelle",
+    "jungtier",
+    "kennt_haus",
+    "hundevertraeglich",
+    "verspielt",
+    "lernfreudig"
+   ],
+   "verborgene_eigenschaften": [
+    "jagdlich_motiviert",
+    "lebhaft",
+    "beharrlich"
+   ],
+   "anspruch": 2,
+   "aktentext": "Nico ist auf einer Pflegestelle zur Welt gekommen, nachdem seine Mutter trächtig gesichert wurde. Er kennt Staubsauger, Besuch und einen älteren Hund. Nico ist verspielt und lernt gern. Wer sein Vater ist, wissen wir nicht, und wie stark sein Jagdtrieb einmal wird, auch nicht. Er ist ein Welpe: Das bedeutet viel Freude und viel Arbeit.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_jung",
+    "wunsch_einsteiger",
+    "wunsch_kopfarbeit",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "welpe_podencomix_b",
+   "modell_id": "welpe_podencomix",
+   "art": "hund",
+   "name": "Lia",
+   "alter": "etwa fünf Monate",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Podenco-Mischling",
+   "vorgeschichte": "es_hund_wurf_am_feldweg",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "handaufzucht",
+    "pflegestelle",
+    "jungtier",
+    "menschenbezogen",
+    "verspielt"
+   ],
+   "verborgene_eigenschaften": [
+    "lebhaft",
+    "anhaenglich",
+    "kopfarbeit"
+   ],
+   "anspruch": 2,
+   "aktentext": "Lia wurde mit ihren Geschwistern in einer Kiste an einem Feldweg gefunden und mit der Flasche aufgezogen. Sie ist sehr auf Menschen bezogen und verspielt. Auf der Pflegestelle hat sie Haus und Alltag kennengelernt. Wie groß sie wird, können wir nur schätzen. Lia braucht Menschen, die Zeit für einen jungen Hund haben.",
+   "passt_zu": [
+    "wunsch_jung",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "schaeferhund_mix_a",
+   "modell_id": "schaeferhund_mix",
+   "art": "hund",
+   "name": "Balkan",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Bulgarien",
+   "typ": "Schäferhund-Mischling",
+   "vorgeschichte": "bg_hund_firmengelaende",
+   "sichtbare_eigenschaften": [
+    "hofhund",
+    "wachsam",
+    "kopfarbeit",
+    "lernfreudig",
+    "viel_bewegung",
+    "kennt_kein_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "hunde_unsicher",
+    "trennungsstress",
+    "maenner_unsicher"
+   ],
+   "anspruch": 4,
+   "aktentext": "Balkan hat allein ein Firmengelände bewacht. Als die Firma schloss, fand ihn der Insolvenzverwalter dort. Er lernt schnell, will arbeiten und sucht die Nähe von Menschen, die sich mit ihm beschäftigen. Mit fremden Hunden ist er unsicher. Ob er jemals einen festen Menschen hatte, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_geduld",
+    "wunsch_sportlich",
+    "wunsch_erfahrung",
+    "wunsch_gross",
+    "wunsch_kopfarbeit"
+   ]
+  },
+  {
+   "id": "schaeferhund_mix_b",
+   "modell_id": "schaeferhund_mix",
+   "art": "hund",
+   "name": "Mishka",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Bulgarien",
+   "typ": "Schäferhund-Mischling",
+   "vorgeschichte": "bg_hund_dorf_freilauf",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "verletzt_gefunden",
+    "hundevertraeglich",
+    "gelassen",
+    "eigenstaendig",
+    "narben"
+   ],
+   "verborgene_eigenschaften": [
+    "arthrose",
+    "ausbruchskuenstler"
+   ],
+   "anspruch": 3,
+   "aktentext": "Mishka hatte im Dorf einen Besitzer, lief aber den ganzen Tag frei. Nach einem Unfall hat eine Tierschützerin sie übernommen und behandeln lassen. Sie ist eine gelassene, selbstständige Hündin, die mit Hunden gut auskommt. Das verletzte Bein ist verheilt, im Alter kann es sich wieder melden. Mishka braucht einen Zaun, der hält, was er verspricht.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_eigenstaendig",
+    "wunsch_gross"
+   ]
+  },
+  {
+   "id": "pointer_mix_a",
+   "modell_id": "pointer_mix",
+   "art": "hund",
+   "name": "Duque",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Perdiguero-Mischling",
+   "vorgeschichte": "es_hund_jagdsaison_ende",
+   "sichtbare_eigenschaften": [
+    "jagdhund_aussortiert",
+    "ausgesetzt",
+    "jagdlich_motiviert",
+    "viel_bewegung",
+    "hundevertraeglich",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "nasenarbeit",
+    "lernfreudig",
+    "schreckhaft"
+   ],
+   "anspruch": 3,
+   "aktentext": "Duque wurde nach der Jagdsaison zurückgelassen und von einer Tierschützerin gesichert. Er ist freundlich, ausdauernd und mit Hunden verträglich. Draußen arbeitet seine Nase ununterbrochen, deshalb bleibt er an der Schleppleine. Wie er gehalten wurde und ob er ein Haus kennt, wissen wir nicht. Duque passt zu Menschen, die gern und viel draußen sind.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_sportlich",
+    "wunsch_garten",
+    "wunsch_jagdhund_ruhestand"
+   ]
+  },
+  {
+   "id": "pointer_mix_b",
+   "modell_id": "pointer_mix",
+   "art": "hund",
+   "name": "Vega",
+   "alter": "etwa sieben Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Perdiguero-Mischling",
+   "vorgeschichte": "es_hund_auffangstation_fund",
+   "sichtbare_eigenschaften": [
+    "auffangstation",
+    "menschenbezogen",
+    "gelassen",
+    "hundevertraeglich",
+    "katzenvertraeglich",
+    "reisekrankheit_kontrolle"
+   ],
+   "verborgene_eigenschaften": [
+    "lernfreudig",
+    "nasenarbeit",
+    "feste_routine"
+   ],
+   "anspruch": 1,
+   "aktentext": "Vega kam als Fundhund ohne Chip in eine Auffangstation, und niemand hat nach ihr gefragt. Sie ist eine ruhige, freundliche Hündin, die mit Hunden und im Test auch mit Katzen gut zurechtkam. Ein Bluttest wird nach der Einreise wiederholt. Über ihr früheres Leben wissen wir fast nichts. Manches an ihr lässt vermuten, dass sie einmal ein Zuhause hatte.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_einsteiger"
+   ]
+  },
+  {
+   "id": "katze_tabby_a",
+   "modell_id": "katze_tabby",
+   "art": "katze",
+   "name": "Thea",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, getigert",
+   "vorgeschichte": "gr_katze_kolonie_ohrspitze",
+   "sichtbare_eigenschaften": [
+    "futterstelle",
+    "ohrspitze",
+    "freigang_gewohnt",
+    "katzenvertraeglich",
+    "vorsichtig",
+    "eigenstaendig"
+   ],
+   "verborgene_eigenschaften": [
+    "beobachter",
+    "verfressen",
+    "hoehe_ausblick"
+   ],
+   "anspruch": 3,
+   "aktentext": "Thea lebte in einer betreuten Kolonie neben einer Kirche. Sie ist kastriert; die gekappte Ohrspitze zeigt das schon von Weitem. Mit anderen Katzen ist sie verträglich, Menschen sieht sie sich erst eine Weile an. Thea braucht nach der Eingewöhnung Freigang in ruhiger Lage. Wie viel Nähe sie auf Dauer möchte, wird sie dir selbst zeigen.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_eigenstaendig",
+    "wunsch_freigang"
+   ]
+  },
+  {
+   "id": "katze_tabby_b",
+   "modell_id": "katze_tabby",
+   "art": "katze",
+   "name": "Zoi",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, getigert",
+   "vorgeschichte": "gr_katze_hotelanlage",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "ohrspitze",
+    "menschenbezogen",
+    "besuch_gelassen",
+    "kinderlieb",
+    "katzenvertraeglich",
+    "freigang_gewohnt"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "anhaenglich"
+   ],
+   "anspruch": 1,
+   "aktentext": "Zoi wurde den Sommer über in einer Hotelanlage von Gästen gefüttert und gestreichelt. Als das Hotel im Herbst schloss, blieben Futter und Menschen aus. Sie ist zutraulich, freundlich zu Kindern und nimmt Besuch gelassen. Zoi ist kastriert und an Freigang gewöhnt. Wie viele Sommer sie dort verbracht hat, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_kinder",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "katze_schwarz_a",
+   "modell_id": "katze_schwarz",
+   "art": "katze",
+   "name": "Noche",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Hauskatze, schwarz",
+   "vorgeschichte": "es_katze_wohnung_zurueckgelassen",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "kennt_haus",
+    "wohnungshaltung",
+    "untergewicht",
+    "anhaenglich"
+   ],
+   "verborgene_eigenschaften": [
+    "lautfreudig",
+    "einzeltier",
+    "feste_routine"
+   ],
+   "anspruch": 1,
+   "aktentext": "Noche blieb nach einem Auszug allein in einer Mietwohnung zurück, bis die Hausverwaltung sie fand. Sie war dünn, aber gesund, und nimmt gut zu. Noche kennt das Leben in der Wohnung und sucht die Nähe von Menschen. Wie lange sie allein war und ob sie andere Katzen kennt, wissen wir nicht. Sie braucht Menschen, die verlässlich da sind.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "katze_schwarz_b",
+   "modell_id": "katze_schwarz",
+   "art": "katze",
+   "name": "Sombra",
+   "alter": "etwa zwei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Hauskatze, schwarz",
+   "vorgeschichte": "es_katze_kolonie_hafen",
+   "sichtbare_eigenschaften": [
+    "futterstelle",
+    "katzenvertraeglich",
+    "braucht_artgenossen",
+    "freigang_gewohnt",
+    "vorsichtig"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "beobachter",
+    "lautfreudig"
+   ],
+   "anspruch": 3,
+   "aktentext": "Sombra stammt aus einer betreuten Kolonie am Hafen und fiel auf, weil er die Nähe der Fütternden suchte. Er ist kastriert und mit Katzen sehr sozial. Geschlossene Räume sind für ihn neu, und bei Fremden ist er vorsichtig. Wir vermitteln ihn zu einer vorhandenen Katze und mit späterem Freigang. Sein Alter ist geschätzt.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_freigang",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "katze_schwarzweiss_a",
+   "modell_id": "katze_schwarzweiss",
+   "art": "katze",
+   "name": "Pisi",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Hauskatze, schwarz-weiß",
+   "vorgeschichte": "ro_katze_hinterhof",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "futterstelle",
+    "freigang_gewohnt",
+    "eigenstaendig",
+    "katzenvertraeglich"
+   ],
+   "verborgene_eigenschaften": [
+    "maenner_unsicher",
+    "hoehe_ausblick",
+    "beobachter"
+   ],
+   "anspruch": 3,
+   "aktentext": "Pisi lebte im Innenhof eines Wohnblocks und schlief im Winter im Heizungskeller. Bewohnerinnen haben sie gefüttert. Sie ist kastriert, mit Katzen verträglich und lässt sich von Menschen anfassen, die sie kennt. Ob sie je in einer Wohnung war, wissen wir nicht. Pisi geht gern eigene Wege und braucht Freigang.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_eigenstaendig",
+    "wunsch_freigang"
+   ]
+  },
+  {
+   "id": "katze_schwarzweiss_b",
+   "modell_id": "katze_schwarzweiss",
+   "art": "katze",
+   "name": "Domino",
+   "alter": "etwa vier Jahre",
+   "geschlecht": "männlich",
+   "land": "Rumänien",
+   "typ": "Hauskatze, schwarz-weiß",
+   "vorgeschichte": "ro_katze_tierheim_zwischen_hunden",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "lange_im_tierheim",
+    "hundevertraeglich",
+    "gelassen",
+    "besuch_gelassen",
+    "menschenbezogen",
+    "wohnungshaltung"
+   ],
+   "verborgene_eigenschaften": [
+    "lautfreudig",
+    "verspielt"
+   ],
+   "anspruch": 1,
+   "aktentext": "Domino wurde als Jungtier am Tor eines Hundetierheims abgestellt und lebt seitdem dort im Büro. Hunde, Besuch und Betrieb bringen ihn nicht aus der Ruhe. Er ist menschenfreundlich und immer mitten im Geschehen. Andere Katzen hat er kaum getroffen; wie er mit ihnen auskommt, wissen wir nicht. Nach Jahren im Büro wird es Zeit für ein Zuhause.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_wartet_lange",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "kater_rot_a",
+   "modell_id": "kater_rot",
+   "art": "katze",
+   "name": "Portakal",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Türkei",
+   "typ": "Hauskatze, rot getigert",
+   "vorgeschichte": "tr_katze_werkstatt",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "gelassen",
+    "menschenbezogen",
+    "verfressen",
+    "eigenstaendig",
+    "freigang_gewohnt",
+    "bleibt_allein"
+   ],
+   "verborgene_eigenschaften": [
+    "zahnprobleme",
+    "hoehe_ausblick",
+    "beobachter"
+   ],
+   "anspruch": 1,
+   "aktentext": "Portakal lebte in einer Autowerkstatt, schlief auf Reifenstapeln und teilte das Mittagessen der Mechaniker. Als die Werkstatt schloss, brachte ihn der Besitzer zu uns. Lärm macht ihm nichts aus, und er ist es gewohnt, draußen ein- und auszugehen. Er ist freundlich, etwas rundlich und für Futter sehr zu haben. Sein Alter und sein Verhältnis zu anderen Katzen kennen wir nicht.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_allein",
+    "wunsch_naehe",
+    "wunsch_eigenstaendig",
+    "wunsch_einsteiger",
+    "wunsch_freigang",
+    "wunsch_kennt_haus",
+    "wunsch_futter"
+   ]
+  },
+  {
+   "id": "kater_rot_b",
+   "modell_id": "kater_rot",
+   "art": "katze",
+   "name": "Kaplan",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Türkei",
+   "typ": "Hauskatze, rot getigert",
+   "vorgeschichte": "tr_katze_gasse",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "futterstelle",
+    "menschenbezogen",
+    "besuch_gelassen",
+    "freigang_gewohnt",
+    "katzenvertraeglich",
+    "kinderlieb"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "lautfreudig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Kaplan lebte in einer Gasse, in der die Nachbarschaft Futter, Wasser und Häuschen für die Katzen aufstellte. Als sein Schlafplatz abgerissen wurde, gab ihn eine Anwohnerin an einen Verein. Er ist zutraulich, kennt viele Menschen und kommt mit Katzen aus. Kaplan ist Freigang gewohnt. Wie er mit geschlossenen Türen zurechtkommt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_kinder",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "katze_schildpatt_a",
+   "modell_id": "katze_schildpatt",
+   "art": "katze",
+   "name": "Kori",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, Schildpatt",
+   "vorgeschichte": "gr_katze_tierklinik",
+   "sichtbare_eigenschaften": [
+    "verletzt_gefunden",
+    "kennt_haus",
+    "wohnungshaltung",
+    "anhaenglich",
+    "viel_ruhe"
+   ],
+   "verborgene_eigenschaften": [
+    "arthrose",
+    "beruehrungsempfindlich",
+    "beharrlich",
+    "feinfuehlig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Kori wurde nach einem Autounfall in eine Tierklinik gebracht und dort wochenlang behandelt. Sie kennt deshalb Hände, Transportbox und Medikamente. Kori ist ruhig und sucht sich ihre Menschen aus; dann ist sie anhänglich. Ob das verheilte Hinterbein im Alter Probleme macht, wissen wir nicht. Wir vermitteln sie in eine ruhige Wohnung.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "katze_schildpatt_b",
+   "modell_id": "katze_schildpatt",
+   "art": "katze",
+   "name": "Dafni",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, Schildpatt",
+   "vorgeschichte": "gr_katze_hotelanlage",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "menschenbezogen",
+    "anhaenglich",
+    "besuch_gelassen",
+    "kinderlieb",
+    "freigang_gewohnt"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "einzeltier",
+    "schreckhaft"
+   ],
+   "anspruch": 2,
+   "aktentext": "Dafni war eine Hotelkatze: Im Sommer wurde sie von Gästen verwöhnt, im Herbst stand die Anlage plötzlich leer. Sie ist sehr an Menschen gewöhnt, freundlich zu Kindern und sucht Schoß und Hände. Dafni braucht Freigang. Wie sie sich mit anderen Katzen im selben Haus versteht, haben wir nicht testen können. Sag uns bitte, ob bei dir schon eine Katze lebt.",
+   "passt_zu": [
+    "wunsch_kinder",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "katze_dreifarbig_a",
+   "modell_id": "katze_dreifarbig",
+   "art": "katze",
+   "name": "Mimosa",
+   "alter": "etwa zehn Monate",
+   "geschlecht": "weiblich",
+   "land": "Italien",
+   "typ": "Hauskatze, dreifarbig",
+   "vorgeschichte": "it_katze_altstadt",
+   "sichtbare_eigenschaften": [
+    "futterstelle",
+    "jungtier",
+    "katzenvertraeglich",
+    "braucht_artgenossen",
+    "verspielt",
+    "vorsichtig"
+   ],
+   "verborgene_eigenschaften": [
+    "geraeuschempfindlich",
+    "kletterfreudig",
+    "neugierig"
+   ],
+   "anspruch": 3,
+   "aktentext": "Mimosa gehörte zu einer Kolonie in einer Altstadt, um die sich seit Jahren dieselbe Frau kümmert. Weil nebenan gebaut wurde, hat die Betreuerin für die Jungtiere ein Zuhause gesucht. Mimosa ist verspielt und mit Katzen verträglich, bei Lärm aber vorsichtig. Wir vermitteln sie zu einer vorhandenen Katze. Wie sie sich ohne ihre Gruppe einlebt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_jung",
+    "wunsch_verspielt",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "katze_dreifarbig_b",
+   "modell_id": "katze_dreifarbig",
+   "art": "katze",
+   "name": "Fiamma",
+   "alter": "etwa ein Jahr",
+   "geschlecht": "weiblich",
+   "land": "Italien",
+   "typ": "Hauskatze, dreifarbig",
+   "vorgeschichte": "it_katze_bauernhof",
+   "sichtbare_eigenschaften": [
+    "jungtier",
+    "freigang_gewohnt",
+    "eigenstaendig",
+    "hundevertraeglich",
+    "katzenvertraeglich",
+    "verspielt"
+   ],
+   "verborgene_eigenschaften": [
+    "menschenscheu",
+    "kopfarbeit",
+    "lebhaft"
+   ],
+   "anspruch": 4,
+   "aktentext": "Fiamma ist auf einem Bauernhof geboren, auf dem es zu viele Katzen gab. Sie kennt Hunde, Hühner und Traktoren und kommt mit anderen Katzen aus. Fiamma ist selbstständig und verspielt und braucht später Freigang. Wie viel Kontakt zu Menschen sie in ihren ersten Wochen hatte, wissen wir nicht. Es kann sein, dass sie lange braucht, bis sie sich anfassen lässt.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_hunde",
+    "wunsch_jung",
+    "wunsch_eigenstaendig",
+    "wunsch_erfahrung",
+    "wunsch_freigang",
+    "wunsch_verspielt"
+   ]
+  },
+  {
+   "id": "katze_grau_a",
+   "modell_id": "katze_grau",
+   "art": "katze",
+   "name": "Sivka",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Bulgarien",
+   "typ": "Hauskatze, blaugrau",
+   "vorgeschichte": "bg_katze_keller",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "menschenscheu",
+    "katzenvertraeglich",
+    "braucht_artgenossen",
+    "kennt_kein_haus",
+    "vorsichtig"
+   ],
+   "verborgene_eigenschaften": [
+    "nachtaktiv",
+    "beobachter",
+    "hoehe_ausblick",
+    "schreckhaft"
+   ],
+   "anspruch": 4,
+   "aktentext": "Sivka lebte mit anderen Katzen im Keller eines Wohnblocks. Sie ist kastriert, scheu und zugleich neugierig. Mit Katzen ist sie sehr sozial, deshalb vermitteln wir sie nur zu einer zweiten Katze. Wie weit sie sich Menschen einmal nähern wird, kann niemand versprechen. Wer Sivka aufnimmt, sollte sich auch über eine Katze freuen können, die man vor allem nachts hört.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_erfahrung",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "katze_grau_b",
+   "modell_id": "katze_grau",
+   "art": "katze",
+   "name": "Mara",
+   "alter": "etwa sieben Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Bulgarien",
+   "typ": "Hauskatze, blaugrau",
+   "vorgeschichte": "bg_katze_markt",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "einzeltier",
+    "menschenbezogen",
+    "gelassen",
+    "besuch_gelassen",
+    "freigang_gewohnt",
+    "bleibt_allein"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "beharrlich"
+   ],
+   "anspruch": 1,
+   "aktentext": "Mara hatte ihren festen Platz am Stand einer Käsehändlerin auf einem Wochenmarkt. Als die Händlerin in Rente ging, nahm sie Mara mit nach Hause, wo es mit dem vorhandenen Kater nicht klappte. Zu Menschen ist Mara zutraulich und gelassen. Sie möchte die einzige Katze sein und braucht Freigang. Wie sie auf Hunde reagiert, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_allein",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang",
+    "wunsch_kennt_haus",
+    "wunsch_einzeltier",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "katze_van_a",
+   "modell_id": "katze_van",
+   "art": "katze",
+   "name": "Pamuk",
+   "alter": "etwa zwei Jahre",
+   "geschlecht": "weiblich",
+   "land": "Türkei",
+   "typ": "Hauskatze, weiß mit roten Abzeichen",
+   "vorgeschichte": "tr_katze_balkonwohnung",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "wohnungshaltung",
+    "anhaenglich",
+    "verspielt"
+   ],
+   "verborgene_eigenschaften": [
+    "taub",
+    "lautfreudig",
+    "schreckhaft"
+   ],
+   "anspruch": 2,
+   "aktentext": "Pamuk wurde als Kitten auf einem Markt verschenkt und nach einem Jahr abgegeben, weil sie als eigensinnig galt. Bei uns zeigt sie sich anhänglich und verspielt. Uns fällt auf, dass sie auf Geräusche kaum reagiert; ihr Gehör wird noch untersucht. Sie kennt nur die Wohnung und soll dort auch bleiben. Pamuk braucht Menschen, die genau hinsehen.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "katze_van_b",
+   "modell_id": "katze_van",
+   "art": "katze",
+   "name": "Boncuk",
+   "alter": "etwa vier Jahre",
+   "geschlecht": "männlich",
+   "land": "Türkei",
+   "typ": "Hauskatze, weiß mit roten Abzeichen",
+   "vorgeschichte": "de_katze_abgabe_allergie",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "kennt_haus",
+    "kinderlieb",
+    "wohnungshaltung",
+    "verspielt",
+    "menschenbezogen",
+    "besuch_gelassen",
+    "bleibt_allein"
+   ],
+   "verborgene_eigenschaften": [
+    "feste_routine",
+    "anhaenglich"
+   ],
+   "anspruch": 1,
+   "aktentext": "Boncuk kam vor zwei Jahren aus der Türkei zu einer Familie in Deutschland. Als ein Kind eine starke Allergie entwickelte, haben wir gemeinsam mit der Familie entschieden, ein neues Zuhause zu suchen. Er kennt Wohnung, Kinder und Besuch, ist verspielt und blieb tagsüber einige Stunden allein. Boncuk ist ein unkomplizierter Kater. Wie er den Wechsel verkraftet, wird sich zeigen.",
+   "passt_zu": [
+    "wunsch_kinder",
+    "wunsch_allein",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "katze_point_a",
+   "modell_id": "katze_point",
+   "art": "katze",
+   "name": "Thalia",
+   "alter": "etwa vier Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Zypern",
+   "typ": "Hauskatze, Point-Mischling",
+   "vorgeschichte": "cy_katze_ferienanlage",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "futterstelle",
+    "menschenbezogen",
+    "lautfreudig",
+    "anhaenglich",
+    "katzenvertraeglich",
+    "freigang_gewohnt"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "beharrlich"
+   ],
+   "anspruch": 2,
+   "aktentext": "Thalia lebte in einer Ferienanlage und lief dort jedem Menschen nach. Im Winter stand die Anlage leer. Sie ist sehr menschenbezogen, redet viel und kommt mit Katzen aus. Thalia braucht Freigang. Ob sie je ein eigenes Zuhause hatte, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang"
+   ]
+  },
+  {
+   "id": "katze_point_b",
+   "modell_id": "katze_point",
+   "art": "katze",
+   "name": "Kimon",
+   "alter": "etwa sechs Jahre",
+   "geschlecht": "männlich",
+   "land": "Zypern",
+   "typ": "Hauskatze, Point-Mischling",
+   "vorgeschichte": "cy_katze_auswanderer",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "kennt_haus",
+    "anhaenglich",
+    "feinfuehlig",
+    "wohnungshaltung",
+    "gesicherter_auslauf",
+    "einzeltier"
+   ],
+   "verborgene_eigenschaften": [
+    "trennungsstress",
+    "lautfreudig",
+    "kopfarbeit"
+   ],
+   "anspruch": 3,
+   "aktentext": "Kimon lebte bei einem Paar, das von der Insel wegzog und ihn im Garten zurückließ. Er kennt Haus und Garten und hing sehr an seinen Menschen. Kimon ist feinfühlig und meldet sich oft mit der Stimme. Wir vermitteln ihn als einzige Katze zu Menschen, die viel zu Hause sind, mit gesichertem Balkon oder Garten. Wie lange er allein war, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_wohnungskatze",
+    "wunsch_garten",
+    "wunsch_kennt_haus",
+    "wunsch_einzeltier"
+   ]
+  },
+  {
+   "id": "kitten_tabby_a",
+   "modell_id": "kitten_tabby",
+   "art": "katze",
+   "name": "Nano",
+   "alter": "etwa vier Monate",
+   "geschlecht": "männlich",
+   "land": "Spanien",
+   "typ": "Hauskatze, grau getigert",
+   "vorgeschichte": "es_katze_kitten_karton",
+   "sichtbare_eigenschaften": [
+    "ausgesetzt",
+    "handaufzucht",
+    "jungtier",
+    "pflegestelle",
+    "menschenbezogen",
+    "verspielt",
+    "braucht_artgenossen"
+   ],
+   "verborgene_eigenschaften": [
+    "lebhaft",
+    "kletterfreudig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Nano stand mit seinen Geschwistern in einem Karton vor einer Tierarztpraxis und wurde mit der Flasche aufgezogen. Er ist sehr menschenbezogen und spielt mit allem, was sich bewegt. Weil er ohne Mutter aufgewachsen ist, braucht er eine zweite Katze, von der er lernt. Wir vermitteln ihn deshalb nur zu zweit oder zu einer vorhandenen Katze. Woher der Wurf stammt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_jung",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_verspielt",
+    "wunsch_kennt_haus",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "kitten_tabby_b",
+   "modell_id": "kitten_tabby",
+   "art": "katze",
+   "name": "Oliva",
+   "alter": "etwa fünf Monate",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Hauskatze, grau getigert",
+   "vorgeschichte": "es_katze_kitten_kolonie",
+   "sichtbare_eigenschaften": [
+    "futterstelle",
+    "jungtier",
+    "vorsichtig",
+    "verspielt",
+    "katzenvertraeglich",
+    "braucht_artgenossen"
+   ],
+   "verborgene_eigenschaften": [
+    "schreckhaft",
+    "nachtaktiv",
+    "kletterfreudig"
+   ],
+   "anspruch": 3,
+   "aktentext": "Oliva kam in einer betreuten Kolonie zur Welt und wurde früh eingefangen, damit sie sich an Menschen gewöhnt. Sie spielt gern, ist bei schnellen Bewegungen aber noch vorsichtig. Mit Katzen versteht sie sich gut. Wir vermitteln sie zu einer vorhandenen Katze. Wie zutraulich sie einmal wird, zeigt erst die Zeit.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_jung",
+    "wunsch_verspielt",
+    "wunsch_zweittier"
+   ]
+  },
+  {
+   "id": "katze_senior_a",
+   "modell_id": "katze_senior",
+   "art": "katze",
+   "name": "Florica",
+   "alter": "etwa 13 Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Hauskatze, Langhaar, grau-weiß",
+   "vorgeschichte": "ro_katze_seniorin_nachlass",
+   "sichtbare_eigenschaften": [
+    "abgabe_haushalt",
+    "senior",
+    "kennt_haus",
+    "wohnungshaltung",
+    "langes_fell",
+    "anhaenglich",
+    "einzeltier",
+    "viel_ruhe"
+   ],
+   "verborgene_eigenschaften": [
+    "nierenschwaeche",
+    "feste_routine"
+   ],
+   "anspruch": 2,
+   "aktentext": "Florica lebte viele Jahre bei einer älteren Frau, die verstorben ist. Im Tierheim zieht sie sich zurück und frisst schlecht. In einem ruhigen Zuhause ist sie eine Katze für Schoß und Bürste; ihr langes Fell braucht tägliche Pflege. Wir suchen für sie eine ruhige Wohnung als Einzelkatze. Ihr genaues Alter kennen wir nicht, und in ihrem Alter gehören regelmäßige Kontrollen bei der Tierärztin dazu.",
+   "passt_zu": [
+    "wunsch_ruhig",
+    "wunsch_senior",
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_kennt_haus",
+    "wunsch_einzeltier"
+   ]
+  },
+  {
+   "id": "katze_senior_b",
+   "modell_id": "katze_senior",
+   "art": "katze",
+   "name": "Ileana",
+   "alter": "etwa elf Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Rumänien",
+   "typ": "Hauskatze, Langhaar, grau-weiß",
+   "vorgeschichte": "ro_katze_tierheim_zwischen_hunden",
+   "sichtbare_eigenschaften": [
+    "lange_im_tierheim",
+    "senior",
+    "hundevertraeglich",
+    "gelassen",
+    "besuch_gelassen",
+    "langes_fell",
+    "wohnungshaltung"
+   ],
+   "verborgene_eigenschaften": [
+    "zahnprobleme",
+    "arthrose",
+    "menschenbezogen"
+   ],
+   "anspruch": 2,
+   "aktentext": "Ileana lebt seit Jahren im Büro eines Tierheims, das fast nur Hunde aufnimmt. Hunde und Besuch kennt sie gut und bleibt dabei gelassen. Ihr langes Fell muss regelmäßig gebürstet werden. Wie sie mit anderen Katzen auskommt, wissen wir nicht. Ileana ist eine ältere Katze, die einen warmen, ruhigen Platz verdient hat.",
+   "passt_zu": [
+    "wunsch_hunde",
+    "wunsch_ruhig",
+    "wunsch_senior",
+    "wunsch_wartet_lange",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_besuch"
+   ]
+  },
+  {
+   "id": "kater_rotweiss_a",
+   "modell_id": "kater_rotweiss",
+   "art": "katze",
+   "name": "Stavros",
+   "alter": "etwa sechs Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, rot-weiß",
+   "vorgeschichte": "gr_katze_revierkaempfe",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "fiv_positiv",
+    "narben",
+    "wohnungshaltung",
+    "gesicherter_auslauf",
+    "anhaenglich",
+    "menschenbezogen"
+   ],
+   "verborgene_eigenschaften": [
+    "gelassen",
+    "einzeltier",
+    "verfressen",
+    "zahnprobleme"
+   ],
+   "anspruch": 2,
+   "aktentext": "Stavros war ein unkastrierter Straßenkater; die Kerben in seinen Ohren stammen aus dieser Zeit. Bei der Kastration wurde er positiv auf FIV getestet, eine Virusinfektion, mit der viele Katzen lange gut leben. Zu Menschen ist er sehr anhänglich. Er soll in der Wohnung oder mit gesichertem Garten leben. Was FIV für den Alltag bedeutet, besprechen wir vor der Adoption offen mit dir.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_garten",
+    "wunsch_chronisch"
+   ]
+  },
+  {
+   "id": "kater_rotweiss_b",
+   "modell_id": "kater_rotweiss",
+   "art": "katze",
+   "name": "Nikos",
+   "alter": "etwa acht Jahre (geschätzt)",
+   "geschlecht": "männlich",
+   "land": "Griechenland",
+   "typ": "Hauskatze, rot-weiß",
+   "vorgeschichte": "gr_katze_hafen",
+   "sichtbare_eigenschaften": [
+    "strasse",
+    "verletzt_gefunden",
+    "freigang_gewohnt",
+    "menschenbezogen",
+    "lautfreudig",
+    "narben"
+   ],
+   "verborgene_eigenschaften": [
+    "zahnprobleme",
+    "verfressen",
+    "eigenstaendig"
+   ],
+   "anspruch": 2,
+   "aktentext": "Nikos lebte am Hafen und wartete jeden Morgen auf die Fischerboote. Nach einer Verletzung am Bein wurde er von einem Verein auf der Insel versorgt. Er ist zutraulich, laut und liebt Futter. Nikos braucht Freigang. Wie er mit anderen Katzen im Haus auskommt, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_einsteiger",
+    "wunsch_freigang"
+   ]
+  },
+  {
+   "id": "katze_einauge_a",
+   "modell_id": "katze_einauge",
+   "art": "katze",
+   "name": "Perla",
+   "alter": "etwa drei Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Hauskatze, silber getigert mit Weiß",
+   "vorgeschichte": "es_katze_auge_verloren",
+   "sichtbare_eigenschaften": [
+    "verletzt_gefunden",
+    "einaeugig",
+    "pflegestelle",
+    "wohnungshaltung",
+    "anhaenglich",
+    "kennt_haus"
+   ],
+   "verborgene_eigenschaften": [
+    "schreckhaft",
+    "beruehrungsempfindlich"
+   ],
+   "anspruch": 1,
+   "aktentext": "Perla wurde mit einer schweren Augenentzündung an einer Futterstelle bemerkt; das Auge musste entfernt werden. Alles ist gut verheilt, und im Alltag kommt sie bestens zurecht. Auf der Pflegestelle ist sie anhänglich geworden. Sie soll in der Wohnung oder mit gesichertem Balkon leben. Wie lange sie vorher draußen gelebt hat, wissen wir nicht.",
+   "passt_zu": [
+    "wunsch_naehe",
+    "wunsch_handicap",
+    "wunsch_einsteiger",
+    "wunsch_wohnungskatze",
+    "wunsch_kennt_haus"
+   ]
+  },
+  {
+   "id": "katze_einauge_b",
+   "modell_id": "katze_einauge",
+   "art": "katze",
+   "name": "Luz",
+   "alter": "etwa fünf Jahre (geschätzt)",
+   "geschlecht": "weiblich",
+   "land": "Spanien",
+   "typ": "Hauskatze, silber getigert mit Weiß",
+   "vorgeschichte": "es_katze_kolonie_hafen",
+   "sichtbare_eigenschaften": [
+    "futterstelle",
+    "einaeugig",
+    "katzenvertraeglich",
+    "braucht_artgenossen",
+    "vorsichtig",
+    "gesicherter_auslauf"
+   ],
+   "verborgene_eigenschaften": [
+    "verfressen",
+    "beobachter",
+    "schreckhaft"
+   ],
+   "anspruch": 3,
+   "aktentext": "Luz lebte in einer betreuten Kolonie am Hafen; wie sie ihr Auge verloren hat, weiß niemand. Mit anderen Katzen ist sie verträglich und fühlt sich in ihrer Nähe sicher. Menschen gegenüber ist sie vorsichtig, den Fütternden kam sie aber immer näher. Wir vermitteln sie zu einer vorhandenen Katze, mit gesichertem Balkon oder Garten. Geschlossene Räume sind für sie neu.",
+   "passt_zu": [
+    "wunsch_katzen",
+    "wunsch_geduld",
+    "wunsch_handicap",
+    "wunsch_garten",
+    "wunsch_zweittier"
+   ]
+  }
+ ],
+ "vorgeschichten": {
+  "es_hund_jagdsaison_ende": {
+   "titel": "Nach der Jagdsaison",
+   "text": "Der Hund wurde zur Jagd gehalten, zusammen mit vielen anderen in einem Verschlag am Ortsrand. Als die Saison im Februar endete, wurde er nicht mehr gebraucht und an einer Landstraße zurückgelassen. Eine Tierschützerin, die dort regelmäßig Futter auslegt, konnte ihn nach einigen Tagen sichern. In Spanien sind Jagdhunde vom neuen Tierschutzgesetz ausgenommen; Vereine vor Ort setzen sich dafür ein, dass sich das ändert."
+  },
+  "es_hund_galgo_im_alter": {
+   "titel": "Zu langsam geworden",
+   "text": "Viele Jahre lief der Hund bei der Hasenjagd mit. Als er langsamer wurde, gab ihn der Jäger bei einer Auffangstation ab. Dort fiel er den Ehrenamtlichen auf, weil er stundenlang still auf seiner Decke lag. Ein Verein holte ihn auf eine Pflegestelle."
+  },
+  "es_hund_finca_meute": {
+   "titel": "Meute auf der Finca",
+   "text": "Der Hund lebte mit rund zwei Dutzend anderen in einem Gehege auf einem Landgut und wurde für die Kaninchenjagd eingesetzt. Als der Besitzer die Jagd aufgab, bat er einen Tierschutzverein um Hilfe. Die Hunde wurden nach und nach übernommen, kastriert und vermittelt."
+  },
+  "es_hund_auffangstation_fund": {
+   "titel": "Fundhund ohne Chip",
+   "text": "Der Hund lief tagelang durch ein Gewerbegebiet, bis ihn die Gemeinde einfangen ließ. In der städtischen Auffangstation meldete sich niemand; einen Chip hatte er nicht. Ehrenamtliche stellten ihn einem Partnerverein vor, der ihn übernahm."
+  },
+  "es_hund_wurf_am_feldweg": {
+   "titel": "Wurf am Feldweg",
+   "text": "Spaziergänger fanden einen Wurf Welpen in einer Kiste an einem Feldweg. Die Mutter war nicht dabei. Ein Verein zog die Welpen auf einer Pflegestelle groß, bis sie alt genug für Impfung und Reise waren. Ungewollte Würfe sind einer der häufigsten Gründe, warum Hunde im Tierschutz landen; Kastration verhindert sie."
+  },
+  "es_hund_hofwache_mastin": {
+   "titel": "Wächter am Hof",
+   "text": "Der Hund bewachte ein Gehöft mit Schafen und lebte Tag und Nacht draußen. Nach dem Verkauf des Hofs blieb er zurück, Nachbarn fütterten ihn weiter und riefen schließlich einen Verein. Dort lebt er seit vielen Monaten, weil große Hunde selten angefragt werden."
+  },
+  "es_hund_landhaus_abgabe": {
+   "titel": "Abgegeben nach dem Umzug",
+   "text": "Der Hund lebte bei einer Familie auf dem Land. Als sie in eine Stadtwohnung zog, in der Hunde nicht erlaubt waren, brachte sie ihn zu einem Tierschutzverein und gab alle Unterlagen mit. Der Verein kennt deshalb Alter, Impfungen und Gewohnheiten."
+  },
+  "es_hund_stall_bodeguero": {
+   "titel": "Rattenfänger im Pferdestall",
+   "text": "Der kleine Hund lebte in einem Reitstall und hielt dort Mäuse und Ratten fern. Er schlief im Stroh und bekam, was übrig blieb. Als der Stall schloss, nahm ihn eine Einstellerin mit und übergab ihn einem Verein."
+  },
+  "es_hund_welpe_pflegestelle": {
+   "titel": "Auf der Pflegestelle geboren",
+   "text": "Die Mutter wurde trächtig an einer Tankstelle gesichert. Die Welpen kamen auf einer Pflegestelle zur Welt und wuchsen mit Menschen, Haushaltsgeräuschen und einem älteren Hund auf. Die Mutter wurde nach der Aufzucht kastriert und ebenfalls vermittelt."
+  },
+  "es_hund_schafherde": {
+   "titel": "Bei der Schafherde",
+   "text": "Der Hund half einem Schäfer beim Treiben der Herde. Als der Schäfer aus Altersgründen aufhörte, fand sich für den Hund kein Platz. Ein Tierarzt aus dem Ort stellte den Kontakt zu einem Verein her."
+  },
+  "es_katze_kolonie_hafen": {
+   "titel": "Kolonie am Hafen",
+   "text": "Die Katze lebte in einer betreuten Kolonie zwischen Bootsschuppen. Freiwillige fütterten täglich, ließen die Tiere kastrieren und setzten sie zurück, so wie es das spanische Gesetz für Kolonien vorsieht. Diese Katze suchte auffallend die Nähe der Fütternden und wurde deshalb für die Vermittlung ausgewählt."
+  },
+  "es_katze_kitten_karton": {
+   "titel": "Kitten im Karton",
+   "text": "Vor der Tür einer Tierarztpraxis stand morgens ein Karton mit Kitten. Die Praxis versorgte sie und gab sie an einen Verein weiter, der sie auf einer Pflegestelle mit der Flasche aufzog. Im Frühjahr und Sommer kommen bei den Vereinen sehr viele Kitten an, weil unkastrierte Katzen mehrmals im Jahr Junge bekommen."
+  },
+  "es_katze_auge_verloren": {
+   "titel": "Ein Auge, ein neues Leben",
+   "text": "Die Katze wurde mit einer schweren Augenentzündung an einer Futterstelle bemerkt. Eine Tierärztin musste das Auge entfernen. Während der Wochen der Nachsorge gewöhnte sich die Katze an Menschen und Wohnräume."
+  },
+  "es_katze_wohnung_zurueckgelassen": {
+   "titel": "In der Wohnung geblieben",
+   "text": "Nach einem Auszug blieb die Katze allein in einer Mietwohnung zurück. Die Hausverwaltung bemerkte sie nach einigen Tagen und rief einen Verein. Sie war dünn, aber gesund."
+  },
+  "es_katze_kitten_kolonie": {
+   "titel": "In der Kolonie geboren",
+   "text": "Das Kitten kam in einer betreuten Kolonie zur Welt. Die Betreuerin fing es früh ein, weil junge Katzen sich in den ersten Lebenswochen am leichtesten an Menschen gewöhnen. Die Mutter wurde kastriert und zurückgesetzt."
+  },
+  "ro_hund_stadtrand": {
+   "titel": "Am Stadtrand groß geworden",
+   "text": "Der Hund lebte mit zwei, drei anderen an einem Wohnblock am Stadtrand. Anwohner stellten Futter hin, andere vertrieben die Hunde. Ein rumänischer Tierschutzverein nahm ihn auf, bevor die Hundefänger der Gemeinde kamen, und ließ ihn kastrieren und impfen."
+  },
+  "ro_hund_kette_hof": {
+   "titel": "Jahre an der Kette",
+   "text": "Der Hund war an einer kurzen Kette neben einer Hütte angebunden und sollte den Hof bewachen. Als die Besitzer wegzogen, blieb er dort. Eine Nachbarin versorgte ihn und bat einen Verein um Hilfe. Kettenhaltung ist in mehreren Ländern Europas noch verbreitet; Tierschützende setzen sich für Verbote ein."
+  },
+  "ro_hund_toetungsstation": {
+   "titel": "Aus dem öffentlichen Tierheim",
+   "text": "Hundefänger brachten den Hund in ein öffentliches Tierheim. Dort dürfen eingefangene Hunde nach einer gesetzlichen Frist eingeschläfert werden; solche Einrichtungen heißen Tötungsstation. Ehrenamtliche eines Partnervereins holten ihn vor Ablauf der Frist heraus und brachten ihn in ein privates Tierheim."
+  },
+  "ro_hund_wurf_im_tierheim": {
+   "titel": "Im Tierheim zur Welt gekommen",
+   "text": "Die Mutter kam trächtig in ein privates Tierheim, der Wurf wurde dort geboren. Die Welpen kennen andere Hunde, Tierheimlärm und die Menschen, die füttern. Alles außerhalb des Geheges ist neu."
+  },
+  "ro_hund_herde_karpaten": {
+   "titel": "Von den Schafen getrennt",
+   "text": "Der Hund lebte bei einer Schafherde in den Bergen und passte nachts auf sie auf. Als die Herde verkauft wurde, blieb er zurück und zog in ein Dorf, wo er nicht geduldet wurde. Ein Verein nahm ihn in ein Tierheim mit großem Auslauf."
+  },
+  "ro_hund_senior_gewartet": {
+   "titel": "Der Alte aus Gehege sieben",
+   "text": "Der kleine Hund lebt seit Jahren im Tierheim. Besucherinnen und Besucher gingen an ihm vorbei zu den Welpen. Die Pflegerinnen beschreiben ihn als den Ruhigsten im Gehege. Ältere Hunde warten deutlich länger als junge."
+  },
+  "ro_hund_winterfund": {
+   "titel": "Im Schnee gefunden",
+   "text": "Im Januar fand ein Lastwagenfahrer den Hund an einer Raststätte und brachte ihn zu einem Tierheim. Die Winter in Rumänien sind hart, und viele Tierheime haben keine beheizten Räume. Der Hund erholte sich dort gut."
+  },
+  "ro_hund_dorf_halter_verstorben": {
+   "titel": "Allein auf dem Hof geblieben",
+   "text": "Der Hund gehörte einem alten Mann in einem Dorf und lief dort frei herum. Nach dem Tod des Mannes kümmerte sich niemand um ihn. Die Dorflehrerin meldete sich bei einem Verein."
+  },
+  "ro_katze_hinterhof": {
+   "titel": "Hinterhofkatze",
+   "text": "Die Katze lebte im Innenhof eines Wohnblocks. Einige Bewohnerinnen stellten Futter hin, im Winter schlief sie im Heizungskeller. Ein Verein fing die Katzen des Hofs ein, ließ sie kastrieren und nahm die zutraulichen in die Vermittlung."
+  },
+  "ro_katze_seniorin_nachlass": {
+   "titel": "Die Katze der alten Dame",
+   "text": "Die Katze lebte viele Jahre bei einer älteren Frau. Als die Frau starb, wollte niemand aus der Familie das Tier übernehmen. Ein Verein nahm sie auf; im Tierheim zog sie sich zurück und fraß schlecht."
+  },
+  "ro_katze_tierheim_zwischen_hunden": {
+   "titel": "Zwischen den Hunden",
+   "text": "In einem Tierheim, das fast nur Hunde aufnimmt, lebte die Katze im Büro. Sie war als Jungtier am Tor abgestellt worden und blieb, weil es keine Katzenräume gab. Die Mitarbeitenden kümmerten sich zwischen ihren Aufgaben um sie."
+  },
+  "gr_hund_dorfplatz": {
+   "titel": "Der Hund vom Dorfplatz",
+   "text": "Der kleine Hund gehörte niemandem und allen: Er lebte auf dem Platz eines Inseldorfs und bekam Reste aus den Tavernen. Als nach der Saison die Lokale schlossen, wurde das Futter knapp. Eine Tierschützerin von der Insel nahm ihn zu sich."
+  },
+  "gr_hund_jagd_berge": {
+   "titel": "In den Bergen zurückgeblieben",
+   "text": "Der Hund wurde für die Jagd auf Hasen und Wildschweine gehalten. Nach einem Jagdtag kam er nicht zurück zum Auto, oder er wurde nicht gesucht. Wanderer fanden ihn Wochen später und meldeten ihn einem Verein."
+  },
+  "gr_hund_olivenhain": {
+   "titel": "Angebunden im Olivenhain",
+   "text": "Der Hund war an einem Baum in einem Olivenhain festgemacht, mit einem Fass als Unterstand. Solche Hunde sollen Felder bewachen und sehen ihren Besitzer oft nur zum Füttern. Nach einem Gespräch mit dem Verein gab der Besitzer ihn ab."
+  },
+  "gr_hund_balkon": {
+   "titel": "Der Hund vom Balkon",
+   "text": "Der kleine Hund lebte auf dem Balkon einer Stadtwohnung und kam selten hinunter. Nachbarn hörten ihn über Monate bellen und sprachen die Besitzerin an, die mit dem Tier überfordert war. Sie gab ihn an einen Verein ab."
+  },
+  "gr_katze_kolonie_ohrspitze": {
+   "titel": "Kolonie mit Ohrspitze",
+   "text": "Die Katze lebte in einer Kolonie neben einer Kirche. Ein Kastrationsprojekt fing die Tiere ein, kastrierte sie und kürzte unter Narkose die Spitze eines Ohrs. Daran ist aus der Entfernung zu sehen, dass sie nicht noch einmal eingefangen werden muss. Weil diese Katze sich anfassen ließ, kam sie in die Vermittlung."
+  },
+  "gr_katze_hafen": {
+   "titel": "Bei den Fischerbooten",
+   "text": "Der Kater lebte am Hafen und wartete morgens auf die Boote. Fischer warfen ihm Beifang zu. Als er humpelnd auftauchte, brachte ihn eine Urlauberin zu einem Verein auf der Insel, der ihn versorgte."
+  },
+  "gr_katze_hotelanlage": {
+   "titel": "Saisonende in der Hotelanlage",
+   "text": "Den Sommer über wurde die Katze in einer Hotelanlage von Gästen gefüttert und gestreichelt. Im Oktober schloss das Hotel, und Futter und Menschen blieben von einem Tag auf den anderen aus. Ein Verein, der die Anlagen im Herbst abfährt, nahm sie auf."
+  },
+  "gr_katze_revierkaempfe": {
+   "titel": "Der Kater mit den Ohrkerben",
+   "text": "Der unkastrierte Kater streifte durch ein Hafenviertel und trug Kämpfe mit anderen Katern aus. Bei einer Kastrationsaktion wurde er untersucht; der Test auf FIV war positiv. Weil er sich als zutraulich erwies, suchte der Verein für ihn ein Zuhause statt ihn zurückzusetzen."
+  },
+  "gr_katze_tierklinik": {
+   "titel": "Lange in der Tierklinik",
+   "text": "Die Katze wurde nach einem Autounfall von einem Taxifahrer in eine Tierklinik gebracht. Die Behandlung dauerte Wochen. Das Klinikteam gewöhnte sie in dieser Zeit an Hände, Transportbox und Medikamente."
+  },
+  "it_hund_canile_jahre": {
+   "titel": "Jahre in der Auffangstation",
+   "text": "In Italien dürfen Hunde in Auffangstationen nicht eingeschläfert werden. Weil zu wenige vermittelt werden, bleiben viele dort ihr Leben lang. Dieser Hund kam jung hinein und teilte sich über Jahre ein Gehege mit zwei anderen. Eine Ehrenamtliche, die jede Woche kommt, stellte ihn einem deutschen Partnerverein vor."
+  },
+  "it_hund_herdenschutz_ohne_herde": {
+   "titel": "Herdenschutzhund ohne Herde",
+   "text": "Der große weiße Hund wurde als Welpe gekauft, weil er hübsch aussah, und lebte in einem Reihenhausgarten. Als er erwachsen wurde, bellte er nachts und ließ niemanden mehr aufs Grundstück. Die Familie gab ihn ab. Hunde dieses Typs sind für die Arbeit an der Herde gemacht und in dichter Bebauung überfordert."
+  },
+  "it_hund_segugio_meute": {
+   "titel": "Laufhund aus der Meute",
+   "text": "Der Hund lebte mit einer Meute in einem Gehege im Hügelland und wurde in der Saison zur Hasenjagd herausgeholt. Als der Jäger starb, wusste die Familie nicht, wohin mit den Hunden. Ein Verein übernahm die ganze Gruppe."
+  },
+  "it_katze_altstadt": {
+   "titel": "Kolonie in der Altstadt",
+   "text": "Die junge Katze gehörte zu einer Kolonie in einer Altstadt, um die sich seit Jahren dieselbe Frau kümmert. Katzenkolonien sind in Italien gesetzlich geschützt. Weil die Kolonie neben einer Baustelle lag, suchte die Betreuerin für die Jungtiere ein Zuhause."
+  },
+  "it_katze_bauernhof": {
+   "titel": "Vom Hof",
+   "text": "Auf einem Bauernhof lebten viele unkastrierte Katzen. Als es zu viele wurden, bat die Bäuerin einen Verein um Hilfe. Die erwachsenen Tiere wurden kastriert und blieben, die Jungen kamen in die Vermittlung."
+  },
+  "tr_hund_stadtviertel": {
+   "titel": "Der Hund des Viertels",
+   "text": "Der große Hund lebte seit Jahren in einem Wohnviertel. Ladenbesitzer fütterten ihn, er schlief vor einer Bäckerei. Seit einer Gesetzesänderung im Jahr 2024 sollen Gemeinden Straßenhunde einsammeln und in Tierheime bringen, in denen es viel zu wenige Plätze gibt. Anwohner brachten ihn deshalb zu einem privaten Verein. Weil die Türkei kein EU-Land ist, dauerte die Ausreise mit Bluttest und Wartezeit mehrere Monate."
+  },
+  "tr_hund_baustelle": {
+   "titel": "Wächter der Baustelle",
+   "text": "Als Junghund wurde er auf eine Baustelle gebracht, damit er nachts aufpasst. Als das Gebäude fertig war, zogen die Arbeiter weiter, der Hund blieb. Eine Tierärztin, die dort vorbeifuhr, nahm ihn mit in ihre Praxis und suchte einen Verein."
+  },
+  "tr_katze_gasse": {
+   "titel": "Katze einer Gasse",
+   "text": "In vielen türkischen Städten gehören Katzen zum Straßenbild; Nachbarschaften stellen Futter, Wasser und kleine Häuschen auf. Diese Katze lebte in einer solchen Gasse, bis das Haus, an dem sie schlief, abgerissen wurde. Eine Anwohnerin gab sie an einen Verein."
+  },
+  "tr_katze_werkstatt": {
+   "titel": "Der Kater aus der Werkstatt",
+   "text": "Der Kater lebte in einer Autowerkstatt und schlief auf Reifenstapeln. Die Mechaniker teilten ihr Mittagessen mit ihm. Als die Werkstatt schloss, brachte ihn der Besitzer zu einem Verein."
+  },
+  "tr_katze_balkonwohnung": {
+   "titel": "Die Katze, die nicht hörte",
+   "text": "Die weiße Katze mit roten Abzeichen wurde als Kitten auf einem Markt verschenkt und lebte in einer Wohnung. Die Familie hielt sie für eigensinnig, weil sie auf nichts reagierte, und gab sie nach einem Jahr ab. Erst im Verein fiel auf, dass sie nichts hört."
+  },
+  "bg_hund_wohnblock": {
+   "titel": "Zwischen den Wohnblöcken",
+   "text": "Der junge Hund wuchs zwischen Plattenbauten auf. Kinder spielten mit ihm, eine Rentnerin fütterte ihn vom Balkon aus. Nach Beschwerden sollte er eingefangen werden; die Rentnerin rief vorher einen Verein an. In Bulgarien dürfen Straßenhunde nicht zur Bestandskontrolle getötet werden, die Tierheime sind aber voll."
+  },
+  "bg_hund_firmengelaende": {
+   "titel": "Wachhund auf dem Firmengelände",
+   "text": "Der Hund lebte allein auf einem umzäunten Firmengelände. Nachts bewachte er es, tagsüber war er in einem Gehege. Als die Firma schloss, fand der Insolvenzverwalter ihn dort und wandte sich an einen Verein."
+  },
+  "bg_hund_dorf_freilauf": {
+   "titel": "Dorfhund mit Halsband",
+   "text": "Im Dorf hatte der Hund einen Besitzer, lief aber den ganzen Tag frei. Nach einem Zusammenstoß mit einem Auto ließ der Besitzer ihn nicht behandeln. Eine Tierschützerin übernahm ihn mit dessen Einverständnis."
+  },
+  "bg_katze_keller": {
+   "titel": "Aus dem Keller eines Wohnblocks",
+   "text": "Die Katze lebte mit anderen im Keller eines Wohnblocks. Als die Kellerfenster vergittert werden sollten, organisierte eine Bewohnerin mit einem Verein das Einfangen und Kastrieren. Diese Katze war scheu, aber neugierig."
+  },
+  "bg_katze_markt": {
+   "titel": "Die Katze vom Markt",
+   "text": "Zwischen den Ständen eines Wochenmarkts hatte die Katze ihren festen Platz bei einer Käsehändlerin. Als die Händlerin in Rente ging, nahm sie die Katze mit nach Hause, wo sie sich mit dem vorhandenen Kater nicht vertrug. Über eine Bekannte kam sie zu einem Verein."
+  },
+  "hu_hund_gehoeft": {
+   "titel": "Vom Gehöft in der Tiefebene",
+   "text": "Der junge Hütehund lebte auf einem Einzelgehöft und half bei Schafen und Gänsen. Er hatte zu viel Energie für den alten Bauern, der ihn schließlich in ein Tierheim brachte. Dort fiel auf, wie schnell er lernt."
+  },
+  "hu_hund_hortung": {
+   "titel": "Einer von vielen",
+   "text": "Auf einem Grundstück am Ortsrand hielt eine Frau über 40 Hunde. Sie hatte immer mehr aufgenommen und kam mit Futter und Pflege nicht mehr nach. Behörde und Tierschutzverein lösten die Haltung gemeinsam auf; die Frau bekam Unterstützung. Die Hunde kannten einander gut und Menschen kaum."
+  },
+  "hu_hund_auffangstation_frist": {
+   "titel": "Vor Ablauf der Frist",
+   "text": "Der Hund wurde ohne Chip auf einer Landstraße aufgegriffen und in eine städtische Auffangstation gebracht. Dort dürfen Hunde nach einer Frist eingeschläfert werden, wenn sich niemand meldet. Ein ungarischer Verein, der die Station regelmäßig besucht, übernahm ihn vorher."
+  },
+  "pt_hund_kaninchenjagd": {
+   "titel": "Kleiner Jäger",
+   "text": "Der kleine Podengo wurde mit anderen für die Kaninchenjagd gehalten. Als er sich an der Pfote verletzte, war er für die Jagd nicht mehr zu gebrauchen und wurde an einer Auffangstation abgegeben. Die Pfote ist verheilt."
+  },
+  "pt_hund_auffangstation_stadt": {
+   "titel": "Überfüllte Auffangstation",
+   "text": "Seit 2018 dürfen städtische Auffangstationen in Portugal keine Tiere mehr töten. Weil vielerorts zu wenig kastriert wird, sind die Stationen überfüllt. Dieser kleine Hund teilte sich ein Gehege mit acht anderen und kam beim Füttern oft zu kurz. Eine Ehrenamtliche bat einen Verein, ihn zu übernehmen."
+  },
+  "cy_katze_ferienanlage": {
+   "titel": "Zwischen den Ferienhäusern",
+   "text": "Die Katze mit den dunklen Abzeichen lebte in einer Ferienanlage und wurde von wechselnden Gästen gefüttert. Im Winter stand die Anlage leer. Ein Verein, der dort Futterstellen betreut und kastriert, nahm sie auf, weil sie jedem Menschen nachlief."
+  },
+  "cy_katze_auswanderer": {
+   "titel": "Zurückgeblieben nach dem Wegzug",
+   "text": "Ein Paar aus dem Ausland hatte die Katze auf Zypern aufgenommen. Als es wegzog, blieb sie im Garten des Mietshauses. Die neue Mieterin wollte keine Katze und wandte sich an einen Verein."
+  },
+  "de_hund_rueckgabe_ueberforderung": {
+   "titel": "Zurück an den Verein",
+   "text": "Der Hund wurde vor einem Jahr aus dem Ausland nach Deutschland vermittelt. Die Familie hatte sich einen unkomplizierten Begleiter vorgestellt und kam mit seiner Unsicherheit nicht zurecht. Sie meldete sich beim Verein, so wie es der Schutzvertrag vorsieht, und der Hund zog auf eine Pflegestelle."
+  },
+  "de_hund_halter_verstorben": {
+   "titel": "Nach dem Tod des Halters",
+   "text": "Der Hund lebte mehrere Jahre bei einem alleinstehenden Mann in Deutschland, der ihn aus dem Auslandstierschutz adoptiert hatte. Als der Mann starb, konnte niemand aus der Familie den Hund nehmen. Die Tochter wandte sich an den Verein, der ihn damals vermittelt hatte."
+  },
+  "de_katze_abgabe_allergie": {
+   "titel": "Abgabe wegen Allergie",
+   "text": "Die Katze kam vor zwei Jahren aus dem Auslandstierschutz in eine Familie in Deutschland. Als ein Kind eine starke Allergie entwickelte, suchte die Familie Rat beim Verein. Gemeinsam entschieden sie, ein neues Zuhause zu suchen."
+  },
+  "de_katze_halterin_pflegeheim": {
+   "titel": "Die Halterin zog ins Pflegeheim",
+   "text": "Die Katze lebte viele Jahre bei einer älteren Frau in Deutschland. Als die Frau in ein Pflegeheim zog, durfte die Katze nicht mit. Die Frau gab dem Verein einen Zettel mit allen Gewohnheiten ihrer Katze mit."
+  }
+ }
+}
