@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-B22x7Avz.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dcllke6T.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-CFte2Ttq.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Ckd8TcuE.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -74,6 +74,7 @@
         <span class="leiste-tier" id="a-leiste-tier"><img id="a-leiste-tier-bild" alt="" draggable="false" /></span>
         <span class="leiste-fahne"><img data-bild="k-zielfahne" alt="" draggable="false" /></span>
       </div>
+      <div class="hilfe-meldung versteckt" id="a-hilfe" role="status"><img id="a-hilfe-bild" alt="" /><span id="a-hilfe-text"></span></div><!-- 13 -->
       <div class="band versteckt" id="a-band" aria-live="polite"><svg class="band-zeichen versteckt" id="a-band-zeichen" aria-hidden="true"><use href="#i-haken" /></svg><span class="band-text"><span class="band-titel" id="a-band-titel"></span><span class="band-zeile" id="a-band-zeile"></span></span></div>
       <button type="button" id="k-pause" data-klang="tafel_auf" class="rund-knopf rund-pause oben-rechts" data-t-aria="pause"></button>
       <div class="wirkungen" id="a-wirkungen">
@@ -156,7 +157,7 @@
         <img class="tier-bild" id="tw-bild" data-bild="hund" alt="" />
         <button type="button" id="k-tier-naechstes" class="rund-knopf pfeil" data-t-aria="tierNaechstes"><svg aria-hidden="true"><use href="#i-rechts" /></svg></button>
       </div>
-      <div class="tafel tierwahl-tafel">
+      <div class="tafel tierwahl-tafel" id="tw-haupt">
         <div class="segment" id="tw-segment" role="radiogroup" data-t-aria="tierwahlTitel">
           <button type="button" class="segment-knopf karte" data-tier="hund" role="radio"><span class="karte-name"></span></button>
           <button type="button" class="segment-knopf karte" data-tier="katze" role="radio"><span class="karte-name"></span></button>
@@ -166,10 +167,21 @@
           <p class="erholung tw-erholung" id="tw-erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-satz"></span></p><!-- 6i; 11: Satz zum Aussehen -->
         </div>
         <p class="tier-zeile" id="tw-zeile"></p>
+        <div class="tw-knoepfe"><!-- 13 -->
+          <button type="button" id="k-tw-aussehen" class="tw-wahl" data-klang="bestaetigen" data-t="auswahlAussehen"></button>
+          <button type="button" id="k-tw-begleiter" class="tw-wahl" data-klang="bestaetigen"><span id="tw-begleiter-name"></span></button>
+        </div>
         <div class="knopf-reihe">
           <button type="button" id="k-tier-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
           <button type="button" id="k-loslaufen" data-fokus data-klang="bestaetigen" class="knopf knopf-haupt" data-t="loslaufen"></button>
         </div>
+      </div>
+      <!-- 13: Begleiter oder Aussehen, an derselben Stelle -->
+      <div class="tafel tierwahl-tafel auswahl-tafel versteckt" id="tw-auswahl" role="group" aria-labelledby="au-titel">
+        <h2 class="tafel-kopf" id="au-titel"></h2>
+        <div class="au-inhalt" id="au-inhalt"></div>
+        <p class="au-satz" id="au-satz" aria-live="polite"></p>
+        <button type="button" id="k-au-fertig" data-klang="zurueck" class="knopf knopf-haupt" data-t="fertig"></button>
       </div>
     </section>
 
@@ -275,6 +287,7 @@
               <p class="anl-zeile"><img data-z="napf" alt="" /><span data-t="anl_napf"></span></p>
               <p class="anl-zeile"><img data-z="haus" alt="" /><span data-t="anl_gegenden"></span></p>
               <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-karma" /></svg><span data-t="anl_karma"></span></p>
+              <p class="anl-zeile"><svg class="anl-svg" aria-hidden="true"><use href="#i-karma" /></svg><span data-t="anl_begleiter"></span></p>
             </div>
           </section>
         </div>
