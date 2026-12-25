@@ -1,0 +1,350 @@
+{
+ "fassung": 1,
+ "praxis": {
+  "besuche": {
+   "kennen": {
+    "titel": "Kennenlern-Untersuchung",
+    "kurz": "Die Tierärztin lernt {Name} kennen.",
+    "stationen": [
+     "waage",
+     "abhoeren",
+     "ohren"
+    ]
+   },
+   "jahr": {
+    "titel": "Jahres-Check mit Impfung",
+    "kurz": "Einmal von der Nase bis zu den Pfoten.",
+    "stationen": [
+     "waage",
+     "abhoeren",
+     "zaehne",
+     "impfung"
+    ]
+   },
+   "reise": {
+    "titel": "Bluttest auf Reisekrankheiten",
+    "kurz": "Manche Erreger aus dem Süden zeigen sich erst Wochen nach der Ankunft.",
+    "stationen": [
+     "waage",
+     "blut"
+    ]
+   },
+   "kontrolle": {
+    "titel": "Kontrolltermin",
+    "kurz": "Kurz nachsehen, ob alles gut eingestellt ist.",
+    "stationen": [
+     "waage",
+     "abhoeren"
+    ]
+   },
+   "beschwerde": {
+    "titel": "Untersuchung",
+    "kurz": "Dir ist etwas aufgefallen.",
+    "stationen": [
+     "stelle"
+    ]
+   },
+   "uebung": {
+    "titel": "Übungsbesuch",
+    "kurz": "Hineingehen, etwas Gutes bekommen, wieder gehen. Mehr nicht.",
+    "stationen": [
+     "waage"
+    ]
+   }
+  },
+  "stationen": {
+   "waage": {
+    "mechanik": "marker",
+    "titel": "Auf die Waage",
+    "text": "Führ {Name} auf die Waage und lobe, sobald die Anzeige ruhig steht.",
+    "ja": [
+     "Die Anzeige steht still."
+    ],
+    "nein": [
+     "Eine Pfote ist noch auf dem Boden.",
+     "Die Zahl springt noch."
+    ],
+    "schluss": "Gewogen.",
+    "pose": "stehen",
+    "geuebt": [
+     "ak_b_waage"
+    ]
+   },
+   "abhoeren": {
+    "mechanik": "halten",
+    "titel": "Abhören",
+    "text": "Die Tierärztin hört Herz und Lunge ab. Halt {Name} ruhig die Hand an die Schulter. Wird es zu viel, melde eine Pause.",
+    "knopf": "Halten: Hand an der Schulter",
+    "ja": [
+     "{Name} atmet ruhig."
+    ],
+    "nein": [
+     "{Name} leckt sich über die Nase. Pause melden: loslassen."
+    ],
+    "schluss": "Alles abgehört.",
+    "geuebt": [
+     "ak_b_medical_pfote",
+     "ak_b_kinnauflage"
+    ]
+   },
+   "ohren": {
+    "mechanik": "halten",
+    "titel": "Augen und Ohren",
+    "text": "Ein Blick in jedes Ohr. Solange {Name} mitmacht, geht es weiter.",
+    "knopf": "Halten: weitermachen",
+    "ja": [
+     "{Name} hält den Kopf still."
+    ],
+    "nein": [
+     "{Name} dreht den Kopf weg. Pause melden: loslassen."
+    ],
+    "schluss": "Beide Ohren angesehen.",
+    "geuebt": [
+     "ak_b_kinnauflage",
+     "ak_b_medical_pfote"
+    ]
+   },
+   "zaehne": {
+    "mechanik": "marker",
+    "titel": "Zähne zeigen",
+    "text": "Die Lefze nur ganz kurz anheben. Lobe, sobald {Name} still hält.",
+    "ja": [
+     "{Name} hält still, die Zähne sind zu sehen."
+    ],
+    "nein": [
+     "{Name} leckt sich über die Nase.",
+     "{Name} schaut zur Tür."
+    ],
+    "schluss": "Zähne angesehen.",
+    "pose": "sitzen",
+    "geuebt": [
+     "ak_b_medical_maul"
+    ]
+   },
+   "impfung": {
+    "mechanik": "takt",
+    "titel": "Impfung",
+    "text": "Halt {Name} die Schleckmatte hin und bleib ganz ruhig. Den Rest macht die Tierärztin.",
+    "knopf": "Schleckmatte halten",
+    "ja": [
+     "{Name} schleckt.",
+     "Die Tierärztin redet leise vom Wetter.",
+     "{Name} schleckt weiter.",
+     "„Schon vorbei“, sagt sie."
+    ],
+    "schluss": "{Name} hat vor lauter Schlecken nichts gemerkt.",
+    "geuebt": []
+   },
+   "blut": {
+    "mechanik": "halten",
+    "titel": "Ein wenig Blut",
+    "text": "Eine kleine Menge genügt. Bleib dicht bei {Name}. Wird es zu viel, melde eine Pause.",
+    "knopf": "Halten: dicht dabei sein",
+    "ja": [
+     "{Name} lehnt sich an dich."
+    ],
+    "nein": [
+     "{Name} zieht die Pfote zurück. Pause melden: loslassen."
+    ],
+    "schluss": "Geschafft. Das Ergebnis kommt mit der Post.",
+    "bewegung": "anlehnen",
+    "geuebt": [
+     "ak_b_medical_pfote"
+    ]
+   },
+   "stelle": {
+    "mechanik": "halten",
+    "titel": "Die Stelle ansehen",
+    "text": "Die Tierärztin sieht sich die Stelle an. Du hältst die Hand ruhig an der Schulter. Wird es zu viel, melde eine Pause.",
+    "knopf": "Halten: Hand an der Schulter",
+    "ja": [
+     "{Name} lässt es zu."
+    ],
+    "nein": [
+     "{Name} macht sich steif. Pause melden: loslassen."
+    ],
+    "schluss": "Gefunden und versorgt.",
+    "geuebt": [
+     "ak_b_medical_pfote",
+     "ak_b_kinnauflage",
+     "ak_b_medical_maul"
+    ]
+   }
+  },
+  "wartezimmer": {
+   "hund": [
+    {
+     "lage": "Im Wartezimmer sitzt schon jemand mit einem großen Hund.",
+     "antworten": [
+      [
+       "Draußen warten und Bescheid geben.",
+       1,
+       "„Ich rufe Sie rein“, sagt die Helferin. {Name} schnüffelt so lange am Fahrradständer."
+      ],
+      [
+       "Den Stuhl direkt daneben nehmen.",
+       0.4,
+       "{Name} macht sich klein. Ihr setzt euch in die andere Ecke, und es wird besser."
+      ]
+     ]
+    },
+    {
+     "lage": "Die Tür zum Behandlungszimmer geht auf. {Name} bleibt stehen.",
+     "antworten": [
+      [
+       "Warten, bis {Name} selbst losgeht.",
+       1,
+       "Ein Schritt, ein Stück Futter, noch ein Schritt. Drin."
+      ],
+      [
+       "Zügig hineinziehen, dann ist es vorbei.",
+       0.3,
+       "{Name} stemmt sich dagegen. „Wir haben Zeit“, sagt die Tierärztin. Ihr fangt noch einmal an."
+      ]
+     ]
+    }
+   ],
+   "katze": [
+    {
+     "lage": "Du kommst mit der Transportbox ins Wartezimmer.",
+     "antworten": [
+      [
+       "Die Box erhöht abstellen und halb zudecken.",
+       1,
+       "Unter der Decke ist es dunkel und ruhig. {Name} rührt sich nicht, aber atmet langsam."
+      ],
+      [
+       "Die Box auf den Boden stellen.",
+       0.4,
+       "Eine Hundenase schaut vorbei. Du hebst die Box auf den Stuhl, und {Name} wird ruhiger."
+      ]
+     ]
+    },
+    {
+     "lage": "Im Behandlungszimmer steht die Box offen. {Name} bleibt drin.",
+     "antworten": [
+      [
+       "Den Deckel abnehmen und {Name} sitzen lassen.",
+       1,
+       "Die Tierärztin untersucht einfach in der unteren Hälfte der Box. {Name} findet das akzeptabel."
+      ],
+      [
+       "{Name} herausheben.",
+       0.3,
+       "Vier Pfoten spreizen sich gegen den Rand. „Lassen wir sie drin“, sagt die Tierärztin und meint die Pfoten."
+      ]
+     ]
+    }
+   ]
+  },
+  "befunde": {
+   "gewicht_gut": "„{Name} ist gut im Futter. So darf es bleiben.“",
+   "gewicht_leicht": "„Noch etwas zu leicht, aber auf einem guten Weg. Lieber langsam zunehmen als schnell.“",
+   "gewicht_erreicht": "„Sieh mal an: Die Rippen sind verschwunden. Genau so habe ich mir das gewünscht.“",
+   "herz": "„Herz und Lunge klingen, wie sie sollen.“",
+   "alt": "„Für dieses Alter bin ich sehr zufrieden. Wir sehen uns künftig einfach etwas öfter.“",
+   "kontrolle": "„Gut eingestellt. Weiter so, und beim nächsten Mal sehe ich wieder nach.“",
+   "reise": "„Das Blut geht ins Labor. In zwei Tagen habt ihr Post.“",
+   "uebung": "„Heute war gar nichts. Genau das merkt sich {Name}.“"
+  },
+  "entdeckt": {
+   "arthrose": "„Hier in der Hüfte ist es etwas steif. Das ist Arthrose. Weiche Plätze und kurze, ruhige Runden helfen.“",
+   "nierenschwaeche": "„Die Nieren arbeiten nicht mehr so kräftig. Das behalten wir im Auge, und Trinken ist jetzt besonders wichtig.“",
+   "zahnprobleme": "„Der Zahn hier hinten gefällt mir nicht. Das bekommen wir in den Griff.“",
+   "taub": "„{Name} hört mich nicht, auch nicht den Schlüsselbund. Mit Handzeichen kommt ihr wunderbar zurecht.“",
+   "empfindlicher_magen": "„Der Bauch ist empfindlich. Bleibt bei einem Futter und wechselt nur ganz langsam.“"
+  },
+  "brief": {
+   "gut": "Das Labor schreibt: Kein Erreger gefunden. Die Tierärztin hat von Hand darunter gesetzt: „Schön!“",
+   "bekannt": "Das Labor bestätigt, was in der Akte steht. Die Tierärztin schreibt dazu: „Nichts Neues und kein Grund zur Sorge. Wir kontrollieren das regelmäßig, und {Name} kann damit gut leben.“"
+  },
+  "beschwerden": [
+   {
+    "id": "ohr",
+    "art": [
+     "hund",
+     "katze"
+    ],
+    "zeichen": "{Name} schüttelt immer wieder den Kopf und kratzt sich am selben Ohr.",
+    "bewegung": "kratzen_ohr",
+    "befund": "„Das Ohr ist entzündet. Unangenehm, aber gut zu behandeln. Gut, dass ihr gleich gekommen seid.“",
+    "medizin": "Ohrentropfen",
+    "danach": "Kein Kopfschütteln mehr. Das Ohr ist wieder gut."
+   },
+   {
+    "id": "granne",
+    "art": [
+     "hund"
+    ],
+    "zeichen": "{Name} leckt ständig an einer Vorderpfote.",
+    "bewegung": "pfote_lecken",
+    "befund": "Die Tierärztin zieht eine Granne zwischen den Zehen heraus. „So klein, und so lästig.“",
+    "medizin": "Pfote baden",
+    "danach": "Die Pfote ist verheilt. {Name} läuft, als wäre nie etwas gewesen."
+   },
+   {
+    "id": "bauch",
+    "art": [
+     "hund",
+     "katze"
+    ],
+    "zeichen": "Der Bauch von {Name} gluckert, und das Häufchen war heute gar keins.",
+    "bewegung": "umsehen",
+    "befund": "„Ein verstimmter Magen. Ein paar Tage Schonkost, dann ist das wieder gut.“",
+    "medizin": "Schonkost",
+    "danach": "Der Bauch ist wieder in Ordnung. Der Appetit sowieso."
+   },
+   {
+    "id": "auge",
+    "art": [
+     "hund",
+     "katze"
+    ],
+    "zeichen": "{Name} kneift ein Auge zu, und es tränt.",
+    "bewegung": "umsehen",
+    "befund": "„Eine Bindehautentzündung, vermutlich vom Zug. Dafür haben wir eine Salbe.“",
+    "medizin": "Augensalbe",
+    "danach": "Das Auge ist wieder klar und schaut in Richtung Küche."
+   },
+   {
+    "id": "kralle",
+    "art": [
+     "hund",
+     "katze"
+    ],
+    "zeichen": "{Name} tritt vorsichtig auf. Eine Kralle ist eingerissen.",
+    "bewegung": "pfote_lecken",
+    "befund": "Die Tierärztin kürzt die Kralle und legt einen kleinen Verband an. „In ein paar Tagen ist das vergessen.“",
+    "medizin": "Verband wechseln",
+    "danach": "Der Verband ist ab. {Name} hat ihn persönlich zerlegt."
+   },
+   {
+    "id": "zahn",
+    "art": [
+     "hund",
+     "katze"
+    ],
+    "zeichen": "{Name} kaut nur auf einer Seite und lässt die harten Stücke liegen.",
+    "bewegung": "gaehnen",
+    "befund": "„Zahnfleisch entzündet, hier hinten. Ich mache das sauber, und ihr gebt ein paar Tage etwas dagegen.“",
+    "medizin": "Medizin im Futter",
+    "danach": "{Name} kaut wieder auf beiden Seiten."
+   }
+  ],
+  "medizin": {
+   "lage": "Zeit für: {Medizin}. {Name} hat dich längst durchschaut.",
+   "antworten": [
+    [
+     "In Ruhe hinsetzen, erst belohnen, dann machen, dann wieder belohnen.",
+     1,
+     "Belohnung, Medizin, Belohnung. {Name} fragt, ob es noch mehr davon gibt."
+    ],
+    [
+     "Es schnell nebenbei erledigen.",
+     0.5,
+     "Beim zweiten Versuch klappt es. Mit etwas mehr Ruhe geht es morgen leichter."
+    ]
+   ]
+  }
+ }
+}

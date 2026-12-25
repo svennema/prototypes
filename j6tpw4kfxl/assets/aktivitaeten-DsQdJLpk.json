@@ -1,0 +1,2772 @@
+{
+ "fassung": 1,
+ "aktivitaeten": [
+  {
+   "nichtMit": [
+    "taub"
+   ],
+   "mechanik": "takt",
+   "text": "Lies laut vor, irgendetwas. {Name} lernt deine Stimme kennen, ohne gemeint zu sein.",
+   "knopf": "Weiterlesen",
+   "ja": [
+    "Du liest die erste Seite. Es geht um einen Leuchtturm.",
+    "{Name} dreht ein Ohr zu dir.",
+    "Der Leuchtturmwärter kocht Tee.",
+    "{Name} legt den Kopf ab.",
+    "Seite vier. Draußen wird es still.",
+    "Du liest leiser. {Name} atmet langsam."
+   ],
+   "schluss": "Das Kapitel ist aus. {Name} kennt deine Stimme jetzt ein bisschen besser.",
+   "pose": "liegen",
+   "id": "ak_w_vorlesen",
+   "titel": "Vorlesen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "ab": 0,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Stell einen leeren Karton hin und geh weg. Mehr brauchst du nicht zu tun.",
+   "ja": [
+    "Der Karton steht da.",
+    "{Name} schaut. Lange.",
+    "Eine Pfote am Rand, dann die Nase.",
+    "Drin. Selbstverständlich drin."
+   ],
+   "schluss": "Der Karton gehört jetzt {Name}.",
+   "bewegung": "schnueffeln",
+   "id": "ak_w_karton_erkunden",
+   "titel": "Ein Karton steht im Raum",
+   "art": [
+    "katze"
+   ],
+   "phase": 0,
+   "ab": 0,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Ein paar Sekunden streicheln, dann die Hand wegnehmen und fragen: Noch mehr?",
+   "knopf": "Halten: streicheln",
+   "ja": [
+    "{Name} rückt nach. Das heißt: weiter."
+   ],
+   "nein": [
+    "Kurz aufhören und abwarten, was {Name} möchte."
+   ],
+   "schluss": "Ihr habt miteinander geredet, ganz ohne Worte.",
+   "bewegung": "anlehnen",
+   "id": "ak_w_streicheln_nachfragen",
+   "titel": "Streicheln mit Nachfragen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Sag „Fein“ und gib sofort eine Belohnung. So lernt {Name}, dass nach diesem Wort immer etwas Gutes kommt.",
+   "ja": [
+    "{Name} schaut dich an."
+   ],
+   "nein": [
+    "{Name} schaut zum Fenster.",
+    "{Name} schnuppert am Teppich."
+   ],
+   "schluss": "Beim letzten „Fein“ haben die Ohren schon vorher gezuckt.",
+   "bewegung": "kopfschief",
+   "id": "ak_w_marker_aufbauen",
+   "titel": "Marker aufbauen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "suchen",
+   "text": "Versteck Futter im Schnüffelteppich und tritt zurück.",
+   "orte": [
+    "In der Mitte",
+    "Tief unten",
+    "Am Rand",
+    "Unter der Lasche",
+    "Zwischen den Streifen",
+    "In der Tasche"
+   ],
+   "schluss": "Alles gefunden. Schnüffeln macht müde und zufrieden.",
+   "bewegung": "schnueffeln",
+   "artikel": [
+    "schnueffelteppich"
+   ],
+   "id": "ak_w_schnueffelteppich",
+   "titel": "Schnüffelteppich",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 15,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Führ die Belohnung langsam über die Nase nach hinten. Sag „Fein“, sobald das Hinterteil unten ist.",
+   "ja": [
+    "Das Hinterteil berührt den Boden."
+   ],
+   "nein": [
+    "{Name} schaut der Hand nach.",
+    "{Name} geht einen Schritt zurück.",
+    "Fast. Die Knie beugen sich."
+   ],
+   "schluss": "{Name} sitzt und sieht aus, als wäre es die eigene Idee gewesen.",
+   "pose": "sitzen",
+   "em": [
+    "em_h_sitz",
+    3
+   ],
+   "id": "ak_w_sitz",
+   "titel": "Sitz",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Halt die flache Hand hin und warte. Die Nase kommt von selbst.",
+   "ja": [
+    "Eine feuchte Nase tippt an deine Hand."
+   ],
+   "nein": [
+    "{Name} schaut die Hand an.",
+    "{Name} schnuppert in der Luft."
+   ],
+   "schluss": "Praktisch: Wo die Hand ist, will {Name} hin.",
+   "bewegung": "anstupsen",
+   "id": "ak_w_nase_an_hand",
+   "titel": "Nase an die Hand",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Jede Pfote auf der Decke lohnt sich. Die Belohnung fällt auf die Decke, nicht in die Luft.",
+   "ja": [
+    "Beide Vorderpfoten stehen auf der Decke.",
+    "{Name} legt sich auf der Decke ab."
+   ],
+   "nein": [
+    "{Name} schnuppert am Rand der Decke.",
+    "{Name} geht an der Decke vorbei."
+   ],
+   "schluss": "Die Decke ist ab heute ein guter Ort.",
+   "pose": "liegen",
+   "id": "ak_w_deckentraining",
+   "titel": "Deckentraining",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Führ die Belohnung zwischen den Vorderpfoten zum Boden.",
+   "ja": [
+    "Die Ellbogen liegen auf."
+   ],
+   "nein": [
+    "{Name} macht sich lang, das Hinterteil bleibt oben.",
+    "{Name} schaut fragend."
+   ],
+   "schluss": "{Name} liegt und schaut, ob das alles war. Es war alles.",
+   "pose": "platz",
+   "braucht": [
+    [
+     "ak_w_sitz",
+     2
+    ]
+   ],
+   "id": "ak_w_platz",
+   "titel": "Platz",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 35,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "lesen",
+   "text": "Ihr zieht beide, und {Name} darf oft gewinnen.",
+   "knopf": "Weiterziehen",
+   "ja": [
+    "{Name} zieht mit weichem Körper und schwingender Rute.",
+    "{Name} bringt dir das Tau zurück: noch mal!",
+    "Ein gespieltes Brummen, der Po wackelt."
+   ],
+   "nein": [
+    "{Name} wird steif und hält das Tau fest.",
+    "{Name} lässt los und dreht den Kopf weg."
+   ],
+   "schluss": "Am Ende tauschst du das Tau gegen ein Stück Futter. Beide haben gewonnen.",
+   "bewegung": "spielzeug_schuetteln",
+   "artikel": [
+    "spielzeug_tau"
+   ],
+   "em": [
+    "em_h_tauschen",
+    2
+   ],
+   "id": "ak_w_zergeln",
+   "titel": "Zergeln mit Regeln",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 35,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "suchen",
+   "text": "Unter welche Becher kommt das Futter? {Name} zeigt dir mit der Nase, welchen du heben sollst.",
+   "orte": [
+    "Linker Becher",
+    "Mittlerer Becher",
+    "Rechter Becher",
+    "Der hinterste",
+    "Der mit dem Sprung",
+    "Der blaue"
+   ],
+   "schluss": "Die Nase lag jedes Mal richtig. Fast jedes Mal.",
+   "bewegung": "schnueffeln",
+   "id": "ak_w_becherspiel",
+   "titel": "Becherspiel",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "lesen",
+   "text": "{Name} arbeitet an den Schiebern. Lass machen, aber hilf, bevor es ärgerlich wird.",
+   "knopf": "Machen lassen",
+   "pause": "Schieber öffnen",
+   "ja": [
+    "Die Pfote schiebt, die Nase hilft nach.",
+    "Klack. Ein Fach ist offen.",
+    "{Name} probiert die andere Seite."
+   ],
+   "nein": [
+    "{Name} schlägt auf das Brett und schaut dich an.",
+    "{Name} hört auf und atmet laut aus."
+   ],
+   "schluss": "Alle Fächer leer. {Name} schaut zur Sicherheit noch einmal nach.",
+   "bewegung": "schnueffeln",
+   "artikel": [
+    "futterspiel"
+   ],
+   "id": "ak_w_futterspiel",
+   "titel": "Futterspiel mit Schiebern",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Geh einen Schritt weg und komm zurück, bevor {Name} aufsteht.",
+   "knopf": "Halten: weggehen",
+   "ja": [
+    "{Name} sitzt ruhig und schaut dir nach."
+   ],
+   "nein": [
+    "Eine Pfote hebt sich. Zurückgehen und belohnen."
+   ],
+   "schluss": "Drei Schritte weit. Morgen vielleicht vier.",
+   "pose": "sitzen",
+   "braucht": [
+    [
+     "ak_w_sitz",
+     3
+    ]
+   ],
+   "id": "ak_w_bleib",
+   "titel": "Bleib",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "nichtMit": [
+    "taub"
+   ],
+   "mechanik": "marker",
+   "text": "Sag den Namen nur, wenn {Name} ohnehin zu dir schaut. So wird der Name ein Versprechen.",
+   "ja": [
+    "{Name} sieht dich an und macht einen Schritt."
+   ],
+   "nein": [
+    "{Name} beobachtet eine Fliege.",
+    "{Name} putzt sich die Schulter."
+   ],
+   "schluss": "{Name} kam. Nicht sofort, aber {Name} kam.",
+   "bewegung": "begruessung",
+   "braucht": [
+    [
+     "ak_w_marker_aufbauen",
+     2
+    ]
+   ],
+   "id": "ak_w_katze_herankommen",
+   "titel": "Auf Zuruf kommen",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Es klingelt gleich. {Name} soll selbst entscheiden dürfen, wie nah der Besuch kommt.",
+   "schritte": [
+    {
+     "lage": "Der Besuch steht in der Tür und ruft: „Wo ist denn der Schatz?“",
+     "antworten": [
+      [
+       "„Setz dich erst mal und schau nicht hin.“",
+       1,
+       "Der Besuch setzt sich und redet über das Wetter. {Name} entspannt sich."
+      ],
+      [
+       "„Streck ruhig die Hand aus.“",
+       0.4,
+       "{Name} geht einen Schritt zurück. Die Hand kommt wieder weg."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} steht an der Tür zum Zimmer und schaut.",
+     "antworten": [
+      [
+       "Schauen lassen.",
+       1,
+       "Nach einer Weile kommt {Name} zwei Schritte näher. Ganz von selbst."
+      ],
+      [
+       "Mit Futter zum Besuch locken.",
+       0.5,
+       "{Name} holt das Futter mit langem Hals und verschwindet wieder."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} gähnt und geht zum Rückzugsort.",
+     "antworten": [
+      [
+       "„Dann ist jetzt Pause.“",
+       1,
+       "Der Besuch trinkt Kaffee. {Name} schläft."
+      ],
+      [
+       "Hinterhergehen und nachsehen.",
+       0.5,
+       "{Name} hebt den Kopf. Du gehst wieder."
+      ]
+     ]
+    }
+   ],
+   "schluss": "„Beim nächsten Mal kommt {Name} vielleicht zu mir“, sagt der Besuch.",
+   "em": [
+    "em_besuch_gelassen",
+    2
+   ],
+   "id": "ak_w_besuch",
+   "titel": "Besuch kommt",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "wohnzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "{Name} hat sich verkrochen. Stell Futter hin, setz dich mit dem Rücken dazu und tu nichts.",
+   "ja": [
+    "Hinter dir ist es still.",
+    "Etwas raschelt.",
+    "Du hörst leises Kauen.",
+    "Du drehst dich nicht um."
+   ],
+   "schluss": "Der Napf ist leer. Gesehen hast du nichts, und das war richtig.",
+   "ort": "heim",
+   "id": "ak_s_unter_dem_bett",
+   "titel": "Unter dem Bett ist besetzt",
+   "art": [
+    "katze"
+   ],
+   "phase": 0,
+   "ab": 0,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Zeig mit der Hand auf den Schlafplatz und belohne dort.",
+   "ja": [
+    "{Name} steht mit allen vier Pfoten auf dem Platz."
+   ],
+   "nein": [
+    "{Name} schaut auf die Hand.",
+    "{Name} schaut auf das große Bett."
+   ],
+   "schluss": "{Name} dreht sich dreimal im Kreis und legt sich hin.",
+   "pose": "liegen",
+   "id": "ak_s_schlafplatz_zeigen",
+   "titel": "Der eigene Schlafplatz",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "schlafzimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Der Wecker ist aus. Bleibt noch einen Moment liegen.",
+   "schritte": [
+    {
+     "lage": "{Name} streckt sich, erst vorn, dann hinten, und gähnt.",
+     "antworten": [
+      [
+       "Liegen bleiben und leise „Guten Morgen“ sagen.",
+       1,
+       "{Name} schaut zu dir herüber und blinzelt."
+      ],
+      [
+       "Aufspringen, der Tag ruft!",
+       0.4,
+       "{Name} zuckt zusammen. Na gut, dann eben aufstehen."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} kommt ans Bett und bleibt davor stehen.",
+     "antworten": [
+      [
+       "Die Hand über die Kante hängen lassen.",
+       1,
+       "Eine Nase, dann eine Wange. Guten Morgen."
+      ],
+      [
+       "{Name} zu dir hochheben.",
+       0.3,
+       "{Name} macht sich steif. Lieber selbst entscheiden lassen."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Fünf Minuten, die niemand geplant hat.",
+   "bewegung": "aufstehstrecken",
+   "id": "ak_s_ausschlafen",
+   "titel": "Zusammen aufwachen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "schlafzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Lass den Korb mit getragener Wäsche stehen. Er riecht nach euch allen.",
+   "ja": [
+    "{Name} schnuppert an einem Pullover.",
+    "Eine Pfote prüft, wie weich es ist.",
+    "Einmal im Kreis.",
+    "Die Wäsche ist jetzt besetzt."
+   ],
+   "schluss": "Die Wäsche muss warten. {Name} schläft darin.",
+   "bewegung": "treteln",
+   "id": "ak_s_waeschekorb",
+   "titel": "Der Wäschekorb",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "schlafzimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "takt",
+   "text": "Arbeite ein wenig und schau {Name} nicht an. Mensch im Raum heißt nicht, dass gleich etwas passiert.",
+   "knopf": "Tippen",
+   "ja": [
+    "Betreff: Rückfrage.",
+    "{Name} schaut, was du da machst.",
+    "Mit freundlichen Grüßen.",
+    "{Name} legt sich hin.",
+    "Noch eine Nachricht.",
+    "{Name} seufzt und schläft ein."
+   ],
+   "schluss": "Du hast drei Nachrichten geschafft. {Name} hat ein Nickerchen geschafft.",
+   "pose": "liegen",
+   "id": "ak_a_dabei_sein",
+   "titel": "Dabei sein, während du arbeitest",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Geh vor die Tür und komm zurück, bevor {Name} unruhig wird.",
+   "knopf": "Halten: draußen bleiben",
+   "ja": [
+    "Durch den Türspalt: {Name} liegt entspannt."
+   ],
+   "nein": [
+    "{Name} hebt den Kopf und schaut zur Tür. Hineingehen."
+   ],
+   "schluss": "Du warst weg, du kamst wieder. Das ist die ganze Übung.",
+   "pose": "liegen",
+   "em": [
+    "em_h_allein_zehn",
+    5
+   ],
+   "id": "ak_a_allein_tuer",
+   "titel": "Alleinbleiben üben: die Tür",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Jacke, Schlüssel, Tür. Heute geht ihr wirklich kurz aus dem Haus.",
+   "schritte": [
+    {
+     "lage": "Du nimmst die Schlüssel. {Name} springt auf.",
+     "antworten": [
+      [
+       "Die Schlüssel hinlegen und dich wieder setzen.",
+       1,
+       "{Name} legt sich hin. Schlüssel bedeuten also gar nichts Besonderes."
+      ],
+      [
+       "Schnell gehen, dann ist es vorbei.",
+       0.4,
+       "{Name} steht noch lange an der Tür."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} liegt. Jetzt gehst du.",
+     "antworten": [
+      [
+       "Ruhig gehen, fünf Minuten.",
+       1,
+       "Nach fünf Minuten: {Name} schläft."
+      ],
+      [
+       "Lange verabschieden.",
+       0.5,
+       "{Name} merkt, dass etwas Großes passiert."
+      ]
+     ]
+    },
+    {
+     "lage": "Du kommst zurück.",
+     "antworten": [
+      [
+       "Ruhig hereinkommen, dann begrüßen.",
+       1,
+       "{Name} wedelt einmal und schläft weiter."
+      ],
+      [
+       "„Du armes Tier, ganz allein!“",
+       0.5,
+       "{Name} ist jetzt sehr wach."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Im Familienbuch steht später: hat geschlafen.",
+   "braucht": [
+    [
+     "ak_a_allein_tuer",
+     3
+    ]
+   ],
+   "em": [
+    "em_h_allein_stunde",
+    5
+   ],
+   "id": "ak_a_allein_haus",
+   "titel": "Alleinbleiben üben: kurz aus dem Haus",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 60,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Leg eine Decke neben die Tastatur. Jede Pfote darauf lohnt sich.",
+   "ja": [
+    "{Name} steht auf der Decke."
+   ],
+   "nein": [
+    "{Name} schreibt mit der Pfote: ggggggg.",
+    "{Name} schaut auf den Bildschirm."
+   ],
+   "schluss": "Ihr teilt euch jetzt ein Büro.",
+   "pose": "sitzen",
+   "id": "ak_a_schreibtischplatz",
+   "titel": "Ein Platz neben der Tastatur",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "lesen",
+   "text": "Ein Knäuel aus dem Papierkorb, flach über den Boden geworfen.",
+   "knopf": "Knäuel werfen",
+   "ja": [
+    "{Name} lauert, das Hinterteil wackelt.",
+    "Das Knäuel fliegt durch die Luft und wird gefangen.",
+    "{Name} schiebt dir das Knäuel vor die Füße."
+   ],
+   "nein": [
+    "{Name} setzt sich darauf und schaut unbeteiligt.",
+    "{Name} putzt sich ausgiebig."
+   ],
+   "schluss": "Das Knäuel liegt jetzt unter dem Schrank, bei den anderen.",
+   "bewegung": "pfoteln",
+   "id": "ak_a_papierknaeuel",
+   "titel": "Papierknäuel",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Zeig auf den Hocker. Sag „Fein“, wenn alle vier Pfoten oben sind.",
+   "ja": [
+    "Vier Pfoten auf dem Hocker."
+   ],
+   "nein": [
+    "Zwei Pfoten oben, zwei unten.",
+    "{Name} geht einmal um den Hocker herum."
+   ],
+   "schluss": "{Name} thront. Das hilft später beim Wiegen und Bürsten.",
+   "pose": "sitzen",
+   "braucht": [
+    [
+     "ak_w_marker_aufbauen",
+     2
+    ]
+   ],
+   "id": "ak_a_klicker_hocker",
+   "titel": "Auf den Hocker",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Halt die Hand flach hin. Jede Berührung mit der Pfote zählt.",
+   "ja": [
+    "Eine Pfote liegt auf deiner Hand."
+   ],
+   "nein": [
+    "{Name} riecht an der Hand.",
+    "{Name} schaut auf die eigene Pfote."
+   ],
+   "schluss": "So fängt Krallenansehen an, ganz ohne Festhalten.",
+   "bewegung": "pfoteln",
+   "braucht": [
+    [
+     "ak_w_marker_aufbauen",
+     2
+    ]
+   ],
+   "id": "ak_a_klicker_pfote",
+   "titel": "Pfote auf die Hand",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Die Hand führt die Nase einmal im Kreis. Nur zum Vergnügen.",
+   "ja": [
+    "Einmal ganz herum."
+   ],
+   "nein": [
+    "{Name} steht quer und überlegt.",
+    "Halb herum, dann ein Blick zu dir."
+   ],
+   "schluss": "Wozu man das braucht? Für gar nichts. Schön, oder?",
+   "bewegung": "umsehen",
+   "braucht": [
+    [
+     "ak_w_nase_an_hand",
+     2
+    ]
+   ],
+   "id": "ak_a_klicker_drehen",
+   "titel": "Einmal im Kreis",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "arbeitszimmer",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Die Bürste ist nur ein Ding. Ein Strich an der Schulter, dann eine Pause.",
+   "knopf": "Halten: ein Strich",
+   "ja": [
+    "{Name} schnuppert an der Bürste und bleibt stehen."
+   ],
+   "nein": [
+    "{Name} schaut weg. Bürste weg."
+   ],
+   "schluss": "Die Bürste ist offenbar harmlos.",
+   "id": "ak_b_buerste_kennenlernen",
+   "titel": "Die Bürste kennenlernen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Halt das Handtuch hin und warte, bis {Name} selbst eine Pfote daraufstellt.",
+   "ja": [
+    "Eine Pfote steht auf dem Handtuch."
+   ],
+   "nein": [
+    "{Name} beschnuppert das Handtuch.",
+    "{Name} zieht am Zipfel."
+   ],
+   "schluss": "Vier trockene Pfoten. Der Boden dankt.",
+   "bewegung": "pfote_geben",
+   "id": "ak_b_pfoten_abtrocknen",
+   "titel": "Pfoten abtrocknen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Pfote halten, belohnen. Zieht {Name} sie weg, lässt du sofort los.",
+   "knopf": "Halten: Pfote halten",
+   "ja": [
+    "Die Pfote liegt locker in deiner Hand."
+   ],
+   "nein": [
+    "Die Pfote zieht zurück. Loslassen."
+   ],
+   "schluss": "Wer loslassen darf, hält viel eher still. Das hilft auch in der Praxis.",
+   "bewegung": "pfote_lecken",
+   "id": "ak_b_medical_pfote",
+   "titel": "Medical Training: Pfote halten",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Liegt das Kinn auf dem Kissen, darfst du in die Ohren schauen. Hebt {Name} den Kopf, ist Pause.",
+   "knopf": "Halten: Ohr ansehen",
+   "ja": [
+    "Das Kinn liegt auf dem Kissen: Du darfst."
+   ],
+   "nein": [
+    "{Name} hebt den Kopf: Pause."
+   ],
+   "schluss": "{Name} hat das Sagen, und genau deshalb klappt es.",
+   "pose": "sitzen",
+   "id": "ak_b_kinnauflage",
+   "titel": "Medical Training: Kinn ablegen",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Die Lefze ganz kurz anheben, dann gleich „Fein“.",
+   "ja": [
+    "{Name} hält still, die Zähne sind zu sehen."
+   ],
+   "nein": [
+    "{Name} leckt sich über die Nase.",
+    "{Name} dreht den Kopf. Kurz warten."
+   ],
+   "schluss": "Eine Sekunde heute, zwei beim nächsten Mal.",
+   "pose": "sitzen",
+   "braucht": [
+    [
+     "ak_b_medical_pfote",
+     2
+    ]
+   ],
+   "id": "ak_b_medical_maul",
+   "titel": "Medical Training: Maul ansehen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 50,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Führ {Name} mit der Hand auf die Waage und warte, bis die Anzeige ruhig steht.",
+   "ja": [
+    "Die Anzeige steht still."
+   ],
+   "nein": [
+    "Drei Pfoten auf der Waage zählen nicht.",
+    "Die Zahl springt noch."
+   ],
+   "schluss": "Gewogen, gelobt, fertig.",
+   "pose": "sitzen",
+   "id": "ak_b_waage",
+   "titel": "Auf die Waage",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Die Wanne ist leer und trocken. Heute wird sie nur besichtigt.",
+   "schritte": [
+    {
+     "lage": "{Name} schaut über den Rand.",
+     "antworten": [
+      [
+       "Hinsehen belohnen.",
+       1,
+       "{Name} schaut noch einmal hinein. Lohnt sich ja."
+      ],
+      [
+       "{Name} hineinheben.",
+       0.2,
+       "{Name} strampelt. Du setzt {Name} gleich wieder ab. Zu schnell."
+      ]
+     ]
+    },
+    {
+     "lage": "Zwei Pfoten stehen auf dem Rand.",
+     "antworten": [
+      [
+       "Belohnen und aufhören.",
+       1,
+       "Aufhören, solange es gut ist. {Name} schaut der Wanne nach."
+      ],
+      [
+       "Schnell noch das Wasser zeigen.",
+       0.4,
+       "Das Rauschen ist laut. {Name} geht zur Tür. Wasser kommt viel später."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Die Wanne ist kein Monster, nur kalt und weiß.",
+   "id": "ak_b_wanne",
+   "titel": "Die Wanne kennenlernen",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Dreh den Hahn so weit auf, dass er tropft. Dann schau zu, wie {Name} zuschaut.",
+   "ja": [
+    "Tropf.",
+    "{Name} schaut dem Tropfen hinterher.",
+    "Tropf. Eine Pfote schnellt vor.",
+    "Nasse Pfote. Ausschütteln. Noch mal."
+   ],
+   "schluss": "Der Wasserhahn hat verloren. Bis morgen.",
+   "bewegung": "pfoteln",
+   "id": "ak_b_wasserhahn",
+   "titel": "Tropfender Wasserhahn",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "bad",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Halt Futter auf der flachen Hand still am Boden und schau weg.",
+   "ja": [
+    "Du schaust zum Fenster.",
+    "Warmer Atem an deinen Fingern.",
+    "Ein Stück ist weg.",
+    "Und noch eins."
+   ],
+   "schluss": "Die Hand ist leer und ein bisschen nass.",
+   "ort": "heim",
+   "bewegung": "schnueffeln",
+   "em": [
+    "em_aus_der_hand",
+    1
+   ],
+   "id": "ak_k_aus_der_hand",
+   "titel": "Aus der Hand fressen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 0,
+   "ab": 10,
+   "tag": 2,
+   "mittel": 0,
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Der Napf sinkt nur, solange {Name} ruhig wartet.",
+   "knopf": "Halten: Napf senken",
+   "ja": [
+    "{Name} steht ruhig und schaut."
+   ],
+   "nein": [
+    "{Name} springt hoch. Der Napf bleibt oben."
+   ],
+   "schluss": "Der Napf steht, und niemand hat geschimpft.",
+   "pose": "sitzen",
+   "id": "ak_k_warten_am_napf",
+   "titel": "Ruhig warten, bis der Napf steht",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "suchen",
+   "text": "Verteil die Portion auf drei Stellen. {Name} jagt heute das Abendessen.",
+   "orte": [
+    "Auf dem Regalbrett",
+    "Im Karton",
+    "Unter dem Stuhl",
+    "Hinter dem Blumentopf",
+    "Auf der Fensterbank",
+    "Neben dem Schrank"
+   ],
+   "schluss": "Alles erlegt. {Name} putzt sich sehr zufrieden.",
+   "bewegung": "schnueffeln",
+   "id": "ak_k_futterverstecke",
+   "titel": "Futterverstecke",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 15,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "takt",
+   "text": "Schicht für Schicht in den Kegel, nicht zu fest. Schlecken beruhigt.",
+   "knopf": "Eine Schicht",
+   "ja": [
+    "Eine Schicht Futter.",
+    "Ein Klecks Quark als Kleber.",
+    "{Name} steht sehr nah neben dir.",
+    "Noch eine Schicht.",
+    "{Name} steht jetzt auf deinem Fuß.",
+    "Fertig, ab auf die Decke damit."
+   ],
+   "schluss": "Eine Viertelstunde lang hört man nur Schlecken.",
+   "pose": "liegen",
+   "id": "ak_k_kegel_fuellen",
+   "titel": "Den Kegel füllen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "lesen",
+   "text": "Du kochst, {Name} liegt auf der Decke. Ab und zu fliegt eine Belohnung dorthin.",
+   "knopf": "Belohnen",
+   "pause": "Rühren und warten",
+   "ja": [
+    "{Name} liegt auf der Decke und schaut zu.",
+    "{Name} hat den Kopf abgelegt.",
+    "Der Löffel klappert, {Name} bleibt liegen."
+   ],
+   "nein": [
+    "{Name} steht am Herd und hat große Augen.",
+    "{Name} sitzt halb auf der Decke, halb auf deinem Schuh."
+   ],
+   "schluss": "Das Essen ist fertig, und die Decke war der beste Platz im Haus.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_w_deckentraining",
+     3
+    ]
+   ],
+   "id": "ak_k_kochen_decke",
+   "titel": "Kochen, und der Hund liegt auf der Decke",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "sortieren",
+   "text": "Die Tierärztin hat eine Liste an den Kühlschrank gehängt. Was muss weg von {Name}?",
+   "dinge": [
+    [
+     "Schokolade",
+     true
+    ],
+    [
+     "Weintrauben und Rosinen",
+     true
+    ],
+    [
+     "Zwiebeln und Knoblauch",
+     true
+    ],
+    [
+     "Birkenzucker (Xylit)",
+     true
+    ],
+    [
+     "Macadamianüsse",
+     true
+    ],
+    [
+     "Gekochte Möhre",
+     false
+    ],
+    [
+     "Gekochtes Huhn ohne Knochen",
+     false
+    ],
+    [
+     "Gekochter Kürbis",
+     false
+    ]
+   ],
+   "schluss": "Die Liste bleibt am Kühlschrank. Im Zweifel fragt ihr in der Praxis nach.",
+   "id": "ak_k_was_nicht_in_den_napf",
+   "titel": "Was nicht in den Napf gehört",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 0,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Stell den Topf mit Katzengras auf den Boden.",
+   "ja": [
+    "{Name} umrundet den Topf.",
+    "Ein Halm wird geprüft.",
+    "Der Halm wird gefressen.",
+    "Der Topf wird umgeworfen."
+   ],
+   "schluss": "Ernte beendet. Du holst den Besen.",
+   "bewegung": "schnueffeln",
+   "id": "ak_k_fensterbrett_kraeuter",
+   "titel": "Katzengras ernten",
+   "art": [
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 10,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "kueche",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "{Name} geht vor, du folgst mit lockerer Leine.",
+   "knopf": "Halten: mitgehen",
+   "ja": [
+    "{Name} zieht los, die Nase voran."
+   ],
+   "nein": [
+    "{Name} bleibt stehen und schaut. Warten."
+   ],
+   "schluss": "Ihr geht hinein, solange alles gut ist. Der Garten ist morgen noch da.",
+   "bewegung": "wittern",
+   "id": "ak_g_erkunden",
+   "titel": "Den Garten erkunden",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "ab": 5,
+   "tag": 2,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "suchen",
+   "text": "Eine Handvoll Futter ins Gras. Wohin?",
+   "orte": [
+    "Neben den Weg",
+    "Unter den Baum",
+    "Ans Beet",
+    "In die Sonne",
+    "An den Zaun",
+    "Neben die Bank"
+   ],
+   "schluss": "Nase tief, Rute locker. Danach ist {Name} wunderbar müde.",
+   "bewegung": "schnueffeln",
+   "id": "ak_g_futter_im_gras",
+   "titel": "Futter im Gras",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "warten",
+   "text": "Setz dich auf die Bank und tu nichts. {Name} findet den besten Platz allein.",
+   "ja": [
+    "Eine Hummel fliegt vorbei.",
+    "{Name} prüft den Schatten. Zu kühl.",
+    "{Name} prüft die Sonne. Genau richtig.",
+    "{Name} streckt alle viere von sich."
+   ],
+   "schluss": "Zwei Lebewesen, eine Sonne, kein Plan.",
+   "pose": "seitenlage",
+   "id": "ak_g_sonnenplatz",
+   "titel": "In der Sonne liegen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "nichtMit": [
+    "taub"
+   ],
+   "mechanik": "marker",
+   "text": "Ruf nur, wenn {Name} ohnehin zu dir schaut. Dann gibt es das Beste, was du hast.",
+   "knopf": "Rufen",
+   "ja": [
+    "{Name} hebt den Kopf und schaut zu dir."
+   ],
+   "nein": [
+    "{Name} steckt mit der Nase im Gras.",
+    "{Name} lauscht dem Nachbarn."
+   ],
+   "schluss": "{Name} kommt angerannt, mit fliegenden Ohren.",
+   "bewegung": "wedeln",
+   "em": [
+    "em_h_rueckruf",
+    6
+   ],
+   "id": "ak_g_rueckruf",
+   "titel": "Rückruf an der Schleppleine",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Kies, Holz, Gitter: Leg Futter an den Rand und warte auf die erste Pfote.",
+   "ja": [
+    "Eine Pfote steht auf dem Neuen."
+   ],
+   "nein": [
+    "{Name} macht den Hals sehr lang.",
+    "{Name} schnuppert am Rand."
+   ],
+   "schluss": "Der Kies knirscht. {Name} hat beschlossen, dass das lustig ist.",
+   "bewegung": "zoegern",
+   "id": "ak_g_untergruende",
+   "titel": "Neue Untergründe",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "lesen",
+   "text": "Eine Ecke im Garten gehört {Name}. Hier ist Buddeln erlaubt.",
+   "knopf": "Etwas vergraben",
+   "ja": [
+    "Erde fliegt.",
+    "Man sieht nur noch das Hinterteil.",
+    "{Name} schaut aus dem Loch: Ist da noch was?"
+   ],
+   "nein": [
+    "{Name} liegt neben dem Loch und hechelt.",
+    "{Name} schüttelt sich und schaut zur Tür."
+   ],
+   "schluss": "Das Loch bleibt. Die Nase braucht einen Lappen.",
+   "bewegung": "graben",
+   "id": "ak_g_buddeln",
+   "titel": "Buddelkiste",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Zwei Finger hoch Wasser im Becken. {Name} entscheidet.",
+   "schritte": [
+    {
+     "lage": "{Name} steht am Rand und schaut ins Wasser.",
+     "antworten": [
+      [
+       "Ein Spielzeug schwimmen lassen.",
+       1,
+       "Eine Pfote, noch eine Pfote. Platsch."
+      ],
+      [
+       "{Name} hineinheben.",
+       0.2,
+       "{Name} springt sofort wieder heraus. Lieber selbst entscheiden lassen."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} steht bis zu den Knöcheln im Wasser und schaut dich an.",
+     "antworten": [
+      [
+       "Mitmachen.",
+       1,
+       "Jetzt sind beide nass."
+      ],
+      [
+       "Mehr Wasser einlassen.",
+       0.5,
+       "{Name} steigt aus. Zwei Finger hoch waren genau richtig."
+      ]
+     ]
+    }
+   ],
+   "schluss": "{Name} schüttelt sich genau neben dir.",
+   "bewegung": "schuetteln",
+   "artikel": [
+    "hundepool"
+   ],
+   "em": [
+    "em_h_wasser",
+    1
+   ],
+   "id": "ak_g_planschen",
+   "titel": "Planschbecken",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "halten",
+   "text": "{Name} führt, du folgst. Erstarrt {Name}, wartest du.",
+   "knopf": "Halten: folgen",
+   "ja": [
+    "{Name} schleicht durchs Gras."
+   ],
+   "nein": [
+    "{Name} erstarrt und lauscht. Warten."
+   ],
+   "schluss": "Zwei Meter in fünf Minuten. Ein großer Ausflug.",
+   "bewegung": "wittern",
+   "id": "ak_g_katze_geschirr",
+   "titel": "Garten am Katzengeschirr",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 60,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "takt",
+   "text": "Gieß die Beete und zupf Unkraut. {Name} ist dabei, ohne gemeint zu sein.",
+   "knopf": "Gießen",
+   "ja": [
+    "Die Kräuter bekommen Wasser.",
+    "{Name} riecht an der Gießkanne.",
+    "Ein Unkraut. Oder doch keins?",
+    "{Name} legt sich genau aufs nächste Beet.",
+    "Du gießt drum herum.",
+    "Die Kanne ist leer."
+   ],
+   "schluss": "Der Garten ist versorgt. {Name} hat beaufsichtigt.",
+   "pose": "liegen",
+   "id": "ak_g_gartenstunde",
+   "titel": "Gartenstunde",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "garten",
+   "rubrik": "zuhause"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Halt das Geschirr hin. {Name} steckt den Kopf selbst hindurch.",
+   "ja": [
+    "Der Kopf ist durch die Öffnung."
+   ],
+   "nein": [
+    "{Name} beschnuppert die Schnalle.",
+    "{Name} weicht einen halben Schritt zurück."
+   ],
+   "schluss": "Klick. Und nichts Schlimmes ist passiert.",
+   "bewegung": "schuetteln",
+   "em": [
+    "em_h_geschirr",
+    2
+   ],
+   "id": "ak_f_geschirr_anlegen",
+   "titel": "Geschirr anlegen üben",
+   "art": [
+    "hund"
+   ],
+   "phase": 0,
+   "ab": 5,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Die Box steht offen da, mit der Lieblingsdecke. Belohnt wird jeder Schritt hinein.",
+   "ja": [
+    "{Name} steht mit allen Pfoten in der Box."
+   ],
+   "nein": [
+    "{Name} schaut hinein.",
+    "Eine Pfote drin, der Rest draußen."
+   ],
+   "schluss": "Die Tür bleibt offen. Das spricht sich herum.",
+   "pose": "liegen",
+   "em": [
+    "em_k_box_freiwillig",
+    3
+   ],
+   "id": "ak_f_transportbox",
+   "titel": "Die Transportbox ist ein guter Ort",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 15,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "marker",
+   "text": "Futter auf die erste Stufe, später auf die zweite. Niemand zieht, niemand schiebt.",
+   "ja": [
+    "Eine Pfote steht auf der Stufe."
+   ],
+   "nein": [
+    "{Name} schaut nach oben.",
+    "{Name} schnuppert an der Kante."
+   ],
+   "schluss": "Eine Stufe weiter als gestern.",
+   "bewegung": "zoegern",
+   "em": [
+    "em_h_treppe",
+    4
+   ],
+   "id": "ak_f_treppe",
+   "titel": "Die Treppe",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "halten",
+   "text": "Die Tür geht auf, solange {Name} wartet.",
+   "knopf": "Halten: Tür öffnen",
+   "ja": [
+    "{Name} sitzt und schaut dich an."
+   ],
+   "nein": [
+    "{Name} drängt nach vorn. Tür sanft zu."
+   ],
+   "schluss": "Ihr geht gemeinsam hinaus, ohne Gedränge.",
+   "pose": "sitzen",
+   "id": "ak_f_tuer_warten",
+   "titel": "An der Tür warten",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 35,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "wahl",
+   "text": "Du kommst nach Hause. Hinter der Tür hörst du schon Pfoten.",
+   "schritte": [
+    {
+     "lage": "Die Tür geht auf. {Name} weiß gar nicht, wohin mit der Freude.",
+     "antworten": [
+      [
+       "Ruhig stehen bleiben, bis alle Pfoten am Boden sind.",
+       1,
+       "Einmal im Kreis, zweimal schnaufen, dann stehen alle Pfoten."
+      ],
+      [
+       "Laut jubeln.",
+       0.6,
+       "Jetzt freuen sich zwei. Es fällt nur eine Jacke herunter."
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} drückt sich an dich.",
+     "antworten": [
+      [
+       "In die Hocke gehen.",
+       1,
+       "Stirn an Stirn, einen Moment lang."
+      ],
+      [
+       "Erst mal die Einkäufe auspacken.",
+       0.5,
+       "{Name} hilft beim Auspacken. Sehr gründlich."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Dafür kommt man gern nach Hause.",
+   "bewegung": "wedeln",
+   "id": "ak_f_heimkommen",
+   "titel": "Heimkommen",
+   "art": [
+    "hund",
+    "katze"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "zuhause"
+  },
+  {
+   "nichtMit": [
+    "taub"
+   ],
+   "mechanik": "marker",
+   "text": "Jemand klingelt leise. Schick {Name} auf die Decke und belohne dort.",
+   "ja": [
+    "Es klingelt, und {Name} geht zur Decke."
+   ],
+   "nein": [
+    "{Name} schaut zur Tür.",
+    "{Name} schaut zu dir: Und jetzt?"
+   ],
+   "schluss": "Klingel heißt jetzt Decke. Der Paketbote staunt.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_w_deckentraining",
+     3
+    ]
+   ],
+   "id": "ak_f_klingel",
+   "titel": "Klingel heißt: auf die Decke",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "ort": "heim",
+   "rubrik": "ueben"
+  },
+  {
+   "mechanik": "halten",
+   "ort": "weg",
+   "text": "Heute bestimmt {Name} den Weg. Steht {Name}, stehst du auch.",
+   "knopf": "Halten: mitgehen",
+   "ja": [
+    "{Name} biegt links ab. Also links."
+   ],
+   "nein": [
+    "Ein sehr wichtiger Grashalm. Warten."
+   ],
+   "schluss": "Zweihundert Meter, tausend Nachrichten.",
+   "bewegung": "schnueffeln",
+   "em": [
+    "em_h_erste_runde",
+    1
+   ],
+   "id": "ak_d_schnueffelrunde",
+   "titel": "Schnüffelrunde: Der Hund führt",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 15,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "halten",
+   "ort": "weg",
+   "text": "Hängt die Leine durch, geht es weiter. Spannt sie, bleibst du stehen.",
+   "knopf": "Halten: gehen",
+   "ja": [
+    "Die Leine hängt durch."
+   ],
+   "nein": [
+    "Die Leine spannt. Stehen bleiben."
+   ],
+   "schluss": "Zwischen euch hing die Leine wie ein Lächeln.",
+   "bewegung": "wedeln",
+   "em": [
+    "em_h_lockere_leine",
+    2
+   ],
+   "id": "ak_d_leine_locker",
+   "titel": "Lockere Leine",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 30,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "weg",
+   "text": "Da vorn kommt jemand. Wie viel Platz braucht {Name}?",
+   "schritte": [
+    {
+     "lage": "Ein Mensch mit Hund kommt euch entgegen. {Name} wird langsamer.",
+     "antworten": [
+      [
+       "Einen weiten Bogen über die Wiese gehen.",
+       1,
+       "{Name} schaut kurz hinüber und schnüffelt weiter."
+      ],
+      [
+       "Geradeaus weiter, die sind sicher nett.",
+       0.3,
+       "{Name} bleibt stehen. Ihr dreht um und atmet durch."
+      ]
+     ]
+    },
+    {
+     "lage": "Ein Rad klingelt hinter euch.",
+     "antworten": [
+      [
+       "Stehen bleiben, dich dazwischenstellen, Futter anbieten.",
+       1,
+       "{Name} nimmt das Futter. Das Rad ist schon weg."
+      ],
+      [
+       "Die Leine schnell kurz nehmen.",
+       0.4,
+       "Die kurze Leine macht {Name} erst recht unruhig."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Bögen sind unter Hunden gute Manieren.",
+   "em": [
+    "em_h_begegnung_bogen",
+    2
+   ],
+   "id": "ak_d_bogen",
+   "titel": "Im Bogen vorbeigehen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "weg",
+   "text": "Eine Baustelle! Bleibt mit Abstand stehen. Jeder Blick zurück zu dir lohnt sich.",
+   "ja": [
+    "{Name} schaut zu dir."
+   ],
+   "nein": [
+    "{Name} schaut auf den Bagger.",
+    "Die Ohren stehen nach vorn."
+   ],
+   "schluss": "Der Bagger ist jetzt bekannt und darf weiterarbeiten.",
+   "bewegung": "umsehen",
+   "id": "ak_d_stehen_und_schauen",
+   "titel": "Stehen und schauen",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "warten",
+   "ort": "stadt",
+   "text": "Setzt euch auf die Bank, weit genug weg von der Straße, und schaut zu.",
+   "ja": [
+    "Ein Bus.",
+    "Jemand trägt einen Teppich vorbei.",
+    "{Name} legt sich hin.",
+    "Noch ein Bus. {Name} schaut nicht einmal hin."
+   ],
+   "schluss": "Die Stadt war heute sehr interessant und völlig egal.",
+   "pose": "liegen",
+   "id": "ak_d_bank_an_der_strasse",
+   "titel": "Bank an der Straße",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "takt",
+   "ort": "weg",
+   "text": "Derselbe Weg wie immer. Genau das ist das Schöne daran.",
+   "knopf": "Weitergehen",
+   "ja": [
+    "Am Gartentor vorbei.",
+    "Hier wird immer geschnüffelt.",
+    "Die Laterne geht an.",
+    "{Name} kennt die Abkürzung und nimmt sie nicht.",
+    "Die Bank.",
+    "Und wieder nach Hause."
+   ],
+   "schluss": "{Name} hat heute den Weg gezeigt.",
+   "bewegung": "wedeln",
+   "em": [
+    "em_ritual_erwartet",
+    7
+   ],
+   "id": "ak_d_abendrunde_ritual",
+   "titel": "Dieselbe Runde, jeden Abend",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 20,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "lesen",
+   "ort": "park",
+   "text": "Ihr sitzt am Rand und schaut zu. Du merkst, wann es genug ist.",
+   "knopf": "Noch bleiben",
+   "pause": "Aufbrechen",
+   "ja": [
+    "{Name} sitzt locker und schaut den Enten zu.",
+    "{Name} schnuppert in den Wind.",
+    "{Name} lehnt an deinem Bein."
+   ],
+   "nein": [
+    "{Name} gähnt und schaut zum Ausgang.",
+    "{Name} hechelt, obwohl es kühl ist."
+   ],
+   "schluss": "Ihr geht, bevor es zu viel wird. Das ist die Kunst.",
+   "pose": "sitzen",
+   "id": "ak_d_park_bank",
+   "titel": "Parkbank",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "suchen",
+   "ort": "park",
+   "text": "{Name} wartet, du versteckst den Ball. Suchen statt hetzen.",
+   "orte": [
+    "Hinter dem Baum",
+    "Im hohen Gras",
+    "Neben der Bank",
+    "Unter dem Laub",
+    "Am Busch",
+    "In der Kuhle"
+   ],
+   "schluss": "Gefunden! {Name} trägt den Ball mit erhobenem Kopf nach Hause.",
+   "bewegung": "schnueffeln",
+   "artikel": [
+    "spielzeug_ball"
+   ],
+   "id": "ak_d_park_suchen",
+   "titel": "Spielzeug im Gras suchen",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "park",
+   "text": "Mehr Platz, mehr Ablenkung, dieselbe Regel: Ruf im guten Moment.",
+   "knopf": "Rufen",
+   "ja": [
+    "{Name} schaut auf und zu dir."
+   ],
+   "nein": [
+    "Eine Ente watschelt vorbei.",
+    "{Name} liest gerade eine Nachricht am Baum.",
+    "Kinder lachen auf der Wiese."
+   ],
+   "schluss": "Die ganze Wiese war da, und {Name} kam zu dir.",
+   "bewegung": "wedeln",
+   "braucht": [
+    [
+     "ak_g_rueckruf",
+     3
+    ]
+   ],
+   "em": [
+    "em_h_rueckruf",
+    2
+   ],
+   "id": "ak_d_park_rueckruf",
+   "titel": "Rückruf mit viel Raum",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 60,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "lesen",
+   "ort": "park",
+   "text": "Die Trainerin hat Balu mitgebracht, einen ruhigen Rüden. Erst nebeneinander, mit Abstand.",
+   "knopf": "Etwas näher",
+   "pause": "Abstand halten",
+   "ja": [
+    "Beide gehen im Bogen, mit lockerer Rute.",
+    "{Name} legt die Vorderpfoten ab, das Hinterteil bleibt oben.",
+    "Ein kurzes Schnuppern, dann ein Hüpfer."
+   ],
+   "nein": [
+    "{Name} bleibt stehen und macht sich steif.",
+    "{Name} schaut weg und leckt sich über die Nase."
+   ],
+   "schluss": "Balu und {Name} liegen im Gras. Man sieht sich.",
+   "bewegung": "spielhuepfer",
+   "nichtMit": [
+    "hunde_unsicher"
+   ],
+   "em": [
+    "em_h_hundefreund",
+    1
+   ],
+   "id": "ak_d_park_hundefreund",
+   "titel": "Ein passender Hundefreund",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 55,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "park",
+   "text": "Die Beute hüpft, {Name} wartet. Gib das Zeichen, wenn {Name} zu dir schaut.",
+   "knopf": "Los!",
+   "ja": [
+    "{Name} bebt vor Spannung und schaut zu dir."
+   ],
+   "nein": [
+    "Die Augen kleben an der Beute.",
+    "Eine Pfote ist schon unterwegs."
+   ],
+   "schluss": "Dreimal, dann ist Schluss. Futter im Gras bringt den Puls herunter.",
+   "bewegung": "sprungansatz",
+   "nur": [
+    "jagdlich_motiviert",
+    "jagdhund_aussortiert"
+   ],
+   "id": "ak_d_park_reizangel",
+   "titel": "Reizangel: abwarten und starten",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 55,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "halten",
+   "ort": "wald",
+   "text": "Weicher Boden, tausend Gerüche. Halt die Schleppleine frei von Ästen.",
+   "knopf": "Halten: mitgehen",
+   "ja": [
+    "{Name} trabt über das Moos."
+   ],
+   "nein": [
+    "Die Leine hängt am Ast. Stehen bleiben und lösen."
+   ],
+   "schluss": "Ihr riecht beide nach Wald.",
+   "bewegung": "schnueffeln",
+   "id": "ak_d_wald_spaziergang",
+   "titel": "Waldrunde an der Schleppleine",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 15,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "suchen",
+   "ort": "wald",
+   "text": "Leg eine Spur um die Bäume. Wo soll sie langgehen?",
+   "orte": [
+    "Um die Buche",
+    "Über das Moos",
+    "Am Baumstamm vorbei",
+    "Durch den Farn",
+    "Um den Stein",
+    "Zum Weg zurück"
+   ],
+   "schluss": "Stück für Stück, die Nase immer am Boden. Meisterarbeit.",
+   "bewegung": "schnueffeln",
+   "id": "ak_d_wald_futterspur",
+   "titel": "Futterspur",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 50,
+   "tag": 1,
+   "mittel": 15,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "wald",
+   "text": "Vorderpfoten auf den Stamm. Weiter geht es nur, wenn {Name} möchte.",
+   "ja": [
+    "Zwei Pfoten stehen auf dem Stamm."
+   ],
+   "nein": [
+    "{Name} riecht am Moos.",
+    "{Name} misst den Stamm mit den Augen."
+   ],
+   "schluss": "{Name} schaut von dort oben über das ganze Reich.",
+   "bewegung": "huepfer",
+   "id": "ak_d_wald_baumstamm",
+   "titel": "Über den Baumstamm",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 50,
+   "tag": 1,
+   "mittel": 15,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "wald",
+   "text": "Da war ein Reh. Zieh nicht. Warte auf den ersten Blick zu dir.",
+   "ja": [
+    "{Name} löst den Blick und schaut dich an."
+   ],
+   "nein": [
+    "Die Nase steht im Wind.",
+    "{Name} steht wie eine Statue.",
+    "Ein Vorderlauf ist angehoben."
+   ],
+   "schluss": "Dieser Blick war mehr wert als jedes Kommando. Ihr geht in die andere Richtung.",
+   "bewegung": "wittern",
+   "nur": [
+    "jagdlich_motiviert",
+    "jagdhund_aussortiert"
+   ],
+   "braucht": [
+    [
+     "ak_g_rueckruf",
+     3
+    ]
+   ],
+   "id": "ak_d_wald_umorientieren",
+   "titel": "Wild gewittert: zu dir schauen",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 60,
+   "tag": 1,
+   "mittel": 15,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "warten",
+   "ort": "wald",
+   "text": "Decke ausrollen, hinsetzen, nichts tun.",
+   "ja": [
+    "Ein Specht.",
+    "Die Sonne wandert ein Stück weiter.",
+    "{Name} legt den Kopf auf deine Schuhe.",
+    "Der Wald macht alles allein."
+   ],
+   "schluss": "Auf dem Rückweg redet niemand. Es ist alles gesagt.",
+   "pose": "liegen",
+   "id": "ak_d_wald_pause",
+   "titel": "Pause auf der Lichtung",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 15,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "schule",
+   "text": "Die Hundetrainerin schaut euch zu und hat Zeit nur für euch zwei.",
+   "schritte": [
+    {
+     "lage": "„Was machst du, wenn {Name} nicht reagiert?“, fragt sie.",
+     "antworten": [
+      [
+       "„Es leichter machen.“",
+       1,
+       "„Genau. Dann war der Schritt zu groß, nicht der Hund zu stur.“"
+      ],
+      [
+       "„Es noch mal lauter sagen.“",
+       0.4,
+       "„Hunde hören sehr gut“, sagt sie und lächelt. „Mach es lieber leichter.“"
+      ]
+     ]
+    },
+    {
+     "lage": "{Name} leckt sich über die Nase und schaut weg.",
+     "antworten": [
+      [
+       "Einen Schritt zurückgehen.",
+       1,
+       "{Name} atmet aus. „Gut gesehen“, sagt die Trainerin."
+      ],
+      [
+       "Weiterüben, gleich klappt es.",
+       0.4,
+       "„Das war ein leises ‚Mir ist das zu viel‘“, erklärt sie."
+      ]
+     ]
+    },
+    {
+     "lage": "„Und wann hört ihr auf?“",
+     "antworten": [
+      [
+       "„Wenn es gerade gut läuft.“",
+       1,
+       "„Dann freut sich {Name} aufs nächste Mal.“"
+      ],
+      [
+       "„Wenn {Name} keine Lust mehr hat.“",
+       0.5,
+       "„Einen Moment früher, dann bleibt die Lust.“"
+      ]
+     ]
+    }
+   ],
+   "schluss": "Ihr bekommt eine kleine Übung für die Woche mit. {Name} bekommt ein Stück Käse.",
+   "pose": "sitzen",
+   "em": [
+    "em_h_hundeschule",
+    1
+   ],
+   "id": "ak_d_schule_einzel",
+   "titel": "Einzelstunde",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 25,
+   "tag": 1,
+   "mittel": 40,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "lesen",
+   "ort": "schule",
+   "text": "Drei Hunde, viel Abstand. Wie nah geht es heute?",
+   "knopf": "Mitmachen",
+   "pause": "Mehr Abstand",
+   "ja": [
+    "{Name} nimmt Futter und schaut zu dir.",
+    "{Name} sitzt locker, die anderen sind Luft.",
+    "{Name} wedelt der Trainerin zu."
+   ],
+   "nein": [
+    "{Name} lässt das Futter fallen und starrt hinüber.",
+    "{Name} fiept leise."
+   ],
+   "schluss": "Drei Hunde, drei Tempi, alle bekommen Applaus.",
+   "pose": "sitzen",
+   "braucht": [
+    [
+     "ak_d_schule_einzel",
+     1
+    ]
+   ],
+   "id": "ak_d_schule_gruppe",
+   "titel": "Kleine Gruppe",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 50,
+   "tag": 1,
+   "mittel": 40,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "stadt",
+   "text": "Früh am Morgen auf dem Marktplatz. Die Trainerin ist dabei.",
+   "schritte": [
+    {
+     "lage": "Glatter Steinboden. {Name} setzt die Pfoten ganz vorsichtig.",
+     "antworten": [
+      [
+       "Langsam gehen und jeden Schritt loben.",
+       1,
+       "Nach zehn Metern läuft {Name} normal."
+      ],
+      [
+       "Zügig hinüberziehen.",
+       0.3,
+       "{Name} stemmt sich dagegen. Ihr geht zurück und fangt neu an."
+      ]
+     ]
+    },
+    {
+     "lage": "Ein Lieferwagen piept beim Rückwärtsfahren.",
+     "antworten": [
+      [
+       "Abstand nehmen und zuschauen.",
+       1,
+       "{Name} schaut, frisst ein Stück Käse, schaut nicht mehr."
+      ],
+      [
+       "Direkt vorbeigehen, zur Übung.",
+       0.4,
+       "Zu nah. {Name} drückt sich an dein Bein."
+      ]
+     ]
+    },
+    {
+     "lage": "„Wollt ihr noch zum Aufzug?“, fragt die Trainerin.",
+     "antworten": [
+      [
+       "„Den heben wir uns auf.“",
+       1,
+       "„Sehr klug“, sagt sie."
+      ],
+      [
+       "„Klar, alles auf einmal!“",
+       0.5,
+       "{Name} gähnt dreimal. Ihr dreht vor der Tür um."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Zwei Dinge gelernt, eins aufgehoben.",
+   "bewegung": "umsehen",
+   "braucht": [
+    [
+     "ak_d_schule_einzel",
+     1
+    ]
+   ],
+   "id": "ak_d_schule_stadt",
+   "titel": "Stadtstunde",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 55,
+   "tag": 1,
+   "mittel": 50,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "suchen",
+   "ort": "schule",
+   "text": "Jemand aus der Familie versteckt sich. Welche Wege nimmt die Spur?",
+   "orte": [
+    "Um die Hütte",
+    "Am Zaun entlang",
+    "Hinter die Hecke",
+    "Durch die Wiese",
+    "Zum Schuppen",
+    "Unter den Baum"
+   ],
+   "schluss": "Gefunden! Lachen, Wedeln, und niemand weiß, wer sich mehr freut.",
+   "bewegung": "schnueffeln",
+   "braucht": [
+    [
+     "ak_d_schule_einzel",
+     1
+    ]
+   ],
+   "id": "ak_d_schule_personensuche",
+   "titel": "Personensuche",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "ab": 65,
+   "tag": 1,
+   "mittel": 60,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "lesen",
+   "ort": "cafe",
+   "text": "Ein Tisch am Rand, die Matte liegt. Belohnungen fallen leise darauf.",
+   "knopf": "Noch ein Schluck",
+   "pause": "Zahlen, bitte",
+   "ja": [
+    "{Name} liegt auf der Matte und schaut.",
+    "Der Kopf liegt auf den Pfoten.",
+    "Die Bedienung geht vorbei, {Name} blinzelt."
+   ],
+   "nein": [
+    "{Name} steht auf und schaut die Straße hinunter.",
+    "{Name} hechelt und rückt näher an dich."
+   ],
+   "schluss": "Der Kaffee war kalt, der Nachmittag war warm.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_w_deckentraining",
+     4
+    ]
+   ],
+   "id": "ak_d_cafe_draussen",
+   "titel": "Café, Tisch am Rand",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 55,
+   "tag": 1,
+   "mittel": 20,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "cafe",
+   "text": "Heute drinnen, an der Wand, mit der Matte unter dem Tisch.",
+   "schritte": [
+    {
+     "lage": "Die Bedienung beugt sich vor: „Darf ich mal streicheln?“",
+     "antworten": [
+      [
+       "„Bitte nicht, wir üben gerade.“",
+       1,
+       "„Klar“, sagt sie. {Name} hat nichts davon gemerkt."
+      ],
+      [
+       "„Ja, warum nicht?“",
+       0.5,
+       "{Name} weicht unter den Stuhl aus. Ein Nein ist auch höflich."
+      ]
+     ]
+    },
+    {
+     "lage": "Hinter der Theke fällt ein Tablett.",
+     "antworten": [
+      [
+       "Ruhig bleiben und Futter auf die Matte legen.",
+       1,
+       "{Name} zuckt, schaut, frisst. Erledigt."
+      ],
+      [
+       "„Schon gut, schon gut!“ rufen.",
+       0.5,
+       "{Name} schaut dich an: War das doch wichtig?"
+      ]
+     ]
+    }
+   ],
+   "schluss": "Ihr seid jetzt Stammgäste.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_d_cafe_draussen",
+     2
+    ]
+   ],
+   "id": "ak_d_cafe_drinnen",
+   "titel": "Café, drinnen",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "ab": 70,
+   "tag": 1,
+   "mittel": 20,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "marker",
+   "ort": "auto",
+   "text": "Futter auf die Kante. Der Motor bleibt aus, heute fährt niemand.",
+   "ja": [
+    "{Name} steht mit den Vorderpfoten im Kofferraum.",
+    "{Name} ist eingestiegen."
+   ],
+   "nein": [
+    "{Name} riecht am Reifen.",
+    "{Name} schaut auf die Decke im Auto."
+   ],
+   "schluss": "Einsteigen, aussteigen, fertig. So wird ein Auto langweilig, und das ist gut.",
+   "bewegung": "sprungansatz",
+   "em": [
+    "em_h_auto",
+    2
+   ],
+   "id": "ak_d_auto_einsteigen",
+   "titel": "Auto: einsteigen, aussteigen, fertig",
+   "art": [
+    "hund"
+   ],
+   "phase": 1,
+   "ab": 35,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "lesen",
+   "ort": "auto",
+   "text": "Einmal um den Block. {Name} ist in der Box gesichert.",
+   "knopf": "Weiterfahren",
+   "pause": "Anhalten",
+   "ja": [
+    "{Name} liegt und schaut aus dem Fenster.",
+    "Von hinten hört man ein Gähnen, dann nichts mehr.",
+    "{Name} schläft vor der Ampel ein."
+   ],
+   "nein": [
+    "{Name} hechelt und schluckt oft.",
+    "{Name} steht in der Box und dreht sich."
+   ],
+   "schluss": "Wieder zu Hause, und es war gar nicht die Praxis.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_d_auto_einsteigen",
+     2
+    ]
+   ],
+   "em": [
+    "em_transport_ruhig",
+    2
+   ],
+   "id": "ak_d_auto_kurze_fahrt",
+   "titel": "Eine kurze Fahrt",
+   "art": [
+    "hund"
+   ],
+   "phase": 2,
+   "ab": 45,
+   "tag": 1,
+   "mittel": 0,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "wald",
+   "text": "Ein Wochenende im Ferienhaus am Wald, mit der ganzen Familie.",
+   "schritte": [
+    {
+     "lage": "Ihr kommt an. Alles riecht anders.",
+     "antworten": [
+      [
+       "Zuerst die vertraute Decke in eine ruhige Ecke legen.",
+       1,
+       "{Name} legt sich darauf. Ein Stück Zuhause."
+      ],
+      [
+       "Erst einmal alle Zimmer zeigen.",
+       0.5,
+       "{Name} läuft hin und her und findet keine Ruhe. Die Decke hilft."
+      ]
+     ]
+    },
+    {
+     "lage": "Die erste Runde am neuen Ort.",
+     "antworten": [
+      [
+       "An der Schleppleine.",
+       1,
+       "{Name} liest jeden Baum. Die Leine hängt durch."
+      ],
+      [
+       "Ohne Leine, hier ist doch niemand.",
+       0.3,
+       "Ein Rascheln, und {Name} spannt sich an. Die Leine kommt schnell wieder dran."
+      ]
+     ]
+    },
+    {
+     "lage": "Abends sitzen alle vor der Tür.",
+     "antworten": [
+      [
+       "Zusammenrücken.",
+       1,
+       "{Name} liegt auf mehreren Füßen gleichzeitig."
+      ],
+      [
+       "Noch schnell die Koffer auspacken.",
+       0.6,
+       "{Name} wartet, bis du auch kommst."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Zu Hause ist da, wo ihr alle seid.",
+   "pose": "liegen",
+   "braucht": [
+    [
+     "ak_d_auto_kurze_fahrt",
+     2
+    ]
+   ],
+   "id": "ak_d_urlaub_ferienhaus",
+   "titel": "Wochenende im Ferienhaus",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "ab": 70,
+   "tag": 1,
+   "mittel": 200,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "meer",
+   "text": "Außerhalb der Saison gehört euch der ganze Strand.",
+   "schritte": [
+    {
+     "lage": "Die erste Welle. {Name} bleibt stehen und starrt das Meer an.",
+     "antworten": [
+      [
+       "Stehen bleiben und mitstaunen.",
+       1,
+       "Lange passiert nichts. Dann geht {Name} einen Schritt vor."
+      ],
+      [
+       "Vorlaufen und rufen.",
+       0.6,
+       "{Name} schaut dir nach und bleibt lieber im Trockenen."
+      ]
+     ]
+    },
+    {
+     "lage": "Eine Welle leckt an den Pfoten.",
+     "antworten": [
+      [
+       "{Name} entscheiden lassen.",
+       1,
+       "Ein Satz zurück. Ein Satz vor. Und dann noch mal."
+      ],
+      [
+       "Ins Wasser führen.",
+       0.3,
+       "{Name} stemmt sich dagegen. Ihr bleibt am Rand."
+      ]
+     ]
+    },
+    {
+     "lage": "Der Wind zerrt an den Ohren.",
+     "antworten": [
+      [
+       "Rennen!",
+       1,
+       "Ihr rennt, bis keiner mehr weiß, warum."
+      ],
+      [
+       "Eine Kuhle suchen und sitzen.",
+       1,
+       "{Name} kuschelt sich in den Windschatten, den du machst."
+      ]
+     ]
+    }
+   ],
+   "schluss": "Zu Hause rieselt noch tagelang Sand aus dem Fell.",
+   "bewegung": "spielhuepfer",
+   "braucht": [
+    [
+     "ak_d_urlaub_ferienhaus",
+     1
+    ]
+   ],
+   "em": [
+    "em_h_wasser",
+    1
+   ],
+   "id": "ak_d_urlaub_meer",
+   "titel": "Ein Tag am Meer",
+   "art": [
+    "hund"
+   ],
+   "phase": 3,
+   "ab": 75,
+   "tag": 1,
+   "mittel": 250,
+   "rubrik": "draussen"
+  },
+  {
+   "mechanik": "wahl",
+   "ort": "heim",
+   "text": "Ihr fahrt ein Wochenende weg, {Name} bleibt im eigenen Reich. Die Katzensitterin kommt zum Einweisen.",
+   "schritte": [
+    {
+     "lage": "„Was muss ich wissen?“, fragt sie.",
+     "antworten": [
+      [
+       "Futterzeiten, Verstecke und das Lieblingsspiel aufschreiben.",
+       1,
+       "Sie heftet den Zettel an den Kühlschrank."
+      ],
+      [
+       "„Ach, das findet sich.“",
+       0.4,
+       "Sie holt selbst einen Zettel hervor und fragt nach."
+      ]
+     ]
+    },
+    {
+     "lage": "„Und wenn {Name} sich nicht zeigt?“",
+     "antworten": [
+      [
+       "„In Ruhe lassen und sich dazusetzen.“",
+       1,
+       "Sie nickt und bringt ein Buch mit."
+      ],
+      [
+       "„Dann einfach hervorholen.“",
+       0.2,
+       "„Lieber nicht“, sagt sie. „Ich setze mich dazu und lese.“"
+      ]
+     ]
+    }
+   ],
+   "schluss": "Auf ihrem Zettel steht am Sonntag: Hat gefressen, hat gespielt, hat mich angeblinzelt.",
+   "id": "ak_d_urlaub_katze_bleibt",
+   "titel": "Die Katze bleibt zu Hause",
+   "art": [
+    "katze"
+   ],
+   "phase": 2,
+   "ab": 40,
+   "tag": 1,
+   "mittel": 60,
+   "rubrik": "zuhause"
+  }
+ ]
+}
