@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-CFte2Ttq.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Ckd8TcuE.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-BswoKZeB.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-D93XGYRP.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -225,13 +225,13 @@
       <div class="rollen">
         <div class="seiten-inhalt">
           <!-- 11: Aufgabe des Tages, Ziel der Woche -->
-          <div class="au-kopf"><h3 data-t="aufgabeTag"></h3><span id="au-tag-rest"></span></div>
+          <div class="aufgaben-kopf"><h3 data-t="aufgabeTag"></h3><span id="au-tag-rest"></span></div>
           <div class="platte aufgaben-liste" id="au-tag"></div>
-          <div class="au-kopf"><h3 data-t="aufgabeWoche"></h3><span id="au-woche-rest"></span></div>
+          <div class="aufgaben-kopf"><h3 data-t="aufgabeWoche"></h3><span id="au-woche-rest"></span></div>
           <div class="platte aufgaben-liste" id="au-woche"></div>
-          <div class="au-kopf"><h3 data-t="aufgabenLauf"></h3><span></span></div>
+          <div class="aufgaben-kopf"><h3 data-t="aufgabenLauf"></h3><span></span></div>
           <div class="platte aufgaben-liste" id="au-liste"></div>
-          <p class="nebentext aufgaben-satz" id="au-satz"></p>
+          <p class="nebentext aufgaben-satz" id="au-lauf-satz"></p>
         </div>
       </div>
     </section>
@@ -505,6 +505,7 @@
           <div class="platte platte-zeile"><dt data-t="punkte"></dt><dd id="ee-punkte"></dd></div>
           <div class="platte platte-zeile wert-energie" data-energie><dt data-t="energie"></dt><dd><span class="energie-zahl"></span><span class="energie-zeit"></span></dd></div><!-- 6i -->
         </dl>
+        <div class="platte aufgaben-liste e-aufgaben versteckt" id="ee-bitte"></div><!-- 14 -->
         <div class="platte napf-zeile" id="ee-napf">
           <p class="napf-plus"><img data-z="napf" alt="" /><strong id="ee-napf-plus"></strong><strong class="karma-plus"><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span id="ee-karma-plus"></span></strong></p>
           <p class="erholung" data-erholung><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-rest"></span></p>
