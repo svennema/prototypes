@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-title" content="VETO-ESCAPE">
   <link rel="manifest" href="manifest.webmanifest">
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#060b1a" />
     <link rel="icon" href="./symbol-32.png" type="image/png" sizes="32x32" />
     <link rel="icon" href="./symbol-192.png" type="image/png" sizes="192x192" />
@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-BswoKZeB.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-D93XGYRP.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-CAtQwqMx.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DqtP2bST.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -121,6 +121,9 @@
       <!-- 6h: oben die Energie als Zähler und die Einstellungen -->
       <span class="energie energie-titel versteckt" data-energie role="group" data-t-aria="energie"><span class="pille"><img class="energie-zeichen" data-z="energie" alt="" /><strong class="energie-zahl"></strong></span><span class="energie-zeit"></span></span>
       <span class="version titel-version" id="titel-version"></span>
+      <!-- 15: nur mit Anschluss: VETO-Coins, Feedback -->
+      <span class="pille coins-titel versteckt" data-coins role="group" data-t-aria="coins"><img alt="" /><strong></strong></span>
+      <button type="button" id="k-titel-feedback" class="feedback-klein versteckt"><span data-t="feedback"></span></button>
       <button type="button" id="k-titel-einstellungen" data-klang="tafel_auf" class="rund-knopf rund-einstellungen" data-t-aria="einstellungen"></button>
       <div class="titel-kopf">
         <h1 class="schriftzug"><img data-bild="logo" data-t-alt="spielname" alt="" /></h1>
@@ -359,7 +362,16 @@
               </div>
             </div>
           </section>
-          <section class="abschnitt abschnitt-test">
+          <!-- 15: nur mit Anschluss -->
+          <section class="abschnitt versteckt" id="e-konto">
+            <h3 class="abschnitt-titel"><svg aria-hidden="true"><use href="#i-pfote" /></svg><span data-t="abschnittKonto"></span></h3>
+            <div class="platte">
+              <div class="zeile versteckt" data-coins><span class="zeile-name" data-t="coins"></span><span class="af-preis"><img alt="" /><strong></strong></span></div>
+              <div class="konto-plaetze" id="e-plaetze"></div>
+              <button type="button" id="k-auffuellen" data-klang="tafel_auf" class="knopf knopf-zweit versteckt" data-t="auffuellen"></button>
+            </div>
+          </section>
+          <section class="abschnitt abschnitt-test" id="e-test">
             <h3 class="abschnitt-titel"><span class="plakette" data-t="testPlakette"></span><span data-t="abschnittTest"></span></h3>
             <div class="platte">
               <p class="test-satz" data-t="testSatz"></p>
@@ -412,6 +424,22 @@
         <p class="tafel-text" id="el-satz"></p>
         <div class="platte el-warten" id="el-warten"><img data-z="energie" alt="" /><span data-t="energieWarten"></span><strong class="el-zeit" id="el-zeit"></strong></div>
         <div class="knopf-spalte"><button type="button" id="k-el-zu" data-klang="zurueck" class="knopf knopf-haupt" data-t="verstanden"></button></div>
+      </div>
+    </section>
+
+    <!-- 15: Energie auffüllen (nur mit Server, nur aus den Einstellungen) -->
+    <section id="auffuellen" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="af-titel" aria-describedby="af-satz">
+      <div class="tafel tafel-schmal">
+        <h2 class="tafel-kopf" id="af-titel" data-t="auffuellen"></h2>
+        <p class="tafel-text" id="af-satz"></p>
+        <div class="platte platte-zeile"><span data-t="auffuellenPreis"></span><span class="af-preis" data-preis><img src="./oberflaeche/veto-coin.webp" loading="lazy" alt="" /><strong id="af-preis"></strong></span></div>
+        <div class="platte platte-zeile" data-coins><span data-t="auffuellenGuthaben"></span><span class="af-preis"><img alt="" /><strong></strong></span></div>
+        <p class="nebentext af-euro" id="af-euro"></p>
+        <p class="af-meldung" id="af-meldung" aria-live="polite"></p>
+        <div class="knopf-reihe">
+          <button type="button" id="k-af-zu" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
+          <button type="button" id="k-af-ja" data-klang="bestaetigen" class="knopf knopf-haupt" data-t="auffuellenJa"></button>
+        </div>
       </div>
     </section>
 
@@ -505,6 +533,7 @@
           <div class="platte platte-zeile"><dt data-t="punkte"></dt><dd id="ee-punkte"></dd></div>
           <div class="platte platte-zeile wert-energie" data-energie><dt data-t="energie"></dt><dd><span class="energie-zahl"></span><span class="energie-zeit"></span></dd></div><!-- 6i -->
         </dl>
+        <p class="ee-coins versteckt" id="ee-coins" data-coins-bild><img src="./oberflaeche/veto-coin.webp" loading="lazy" width="24" height="24" alt="" /><span id="ee-coins-text"></span></p><!-- 15 -->
         <div class="platte aufgaben-liste e-aufgaben versteckt" id="ee-bitte"></div><!-- 14 -->
         <div class="platte napf-zeile" id="ee-napf">
           <p class="napf-plus"><img data-z="napf" alt="" /><strong id="ee-napf-plus"></strong><strong class="karma-plus"><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span id="ee-karma-plus"></span></strong></p>
