@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-CAtQwqMx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DqtP2bST.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-Flgd8YjI.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-8TjO6n0N.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -37,7 +37,8 @@
       <symbol id="i-haken" viewBox="0 0 64 64"><path d="M25 52 6 33l7-7 12 12 26-26 7 7z"/></symbol>
       <symbol id="i-liste" viewBox="0 0 64 64"><path d="M8 10h10v10H8zm16 2h32v6H24zM8 27h10v10H8zm16 2h32v6H24zM8 44h10v10H8zm16 2h32v6H24z"/></symbol>
       <!-- 6i: Karma (Herz); die Energie zeigt seit 6h die gemeinsame Blitz-Plakette (z-energie) -->
-      <symbol id="i-karma" viewBox="0 0 64 64"><path d="M32 56 9 33C2 26 3 14 12 10c8-3 16 0 20 8 4-8 12-11 20-8 9 4 10 16 3 23z"/></symbol>
+      <symbol id="i-schild" viewBox="0 0 24 24"><path fill="currentColor" stroke="#f2b93b" stroke-width="1.6" stroke-linejoin="round" d="M12 2 20.5 5v6.2c0 5-3.4 8.9-8.5 10.8-5.1-1.900-8.500-5.800-8.500-10.800V5z"/><path fill="none" stroke="#0c1c46" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m8 12 3 3 5-6"/></symbol>
+        <symbol id="i-karma" viewBox="0 0 64 64"><path d="M32 56 9 33C2 26 3 14 12 10c8-3 16 0 20 8 4-8 12-11 20-8 9 4 10 16 3 23z"/></symbol>
       <symbol id="i-hand" viewBox="0 0 64 64"><path d="M26 6a5 5 0 0 1 5 5v20l2-1V19a5 5 0 0 1 10 0v13l2-1v-6a5 5 0 0 1 10 0v15c0 12-8 20-20 20-8 0-12-3-17-10L9 39a5 5 0 0 1 8-6l4 5V11a5 5 0 0 1 5-5z"/></symbol>
     </svg>
     <canvas id="buehne" aria-label="Ein Tier rennt über eine Straße am Stadtrand"></canvas>
@@ -122,7 +123,6 @@
       <span class="energie energie-titel versteckt" data-energie role="group" data-t-aria="energie"><span class="pille"><img class="energie-zeichen" data-z="energie" alt="" /><strong class="energie-zahl"></strong></span><span class="energie-zeit"></span></span>
       <span class="version titel-version" id="titel-version"></span>
       <!-- 15: nur mit Anschluss: VETO-Coins, Feedback -->
-      <span class="pille coins-titel versteckt" data-coins role="group" data-t-aria="coins"><img alt="" /><strong></strong></span>
       <button type="button" id="k-titel-feedback" class="feedback-klein versteckt"><span data-t="feedback"></span></button>
       <button type="button" id="k-titel-einstellungen" data-klang="tafel_auf" class="rund-knopf rund-einstellungen" data-t-aria="einstellungen"></button>
       <div class="titel-kopf">
@@ -131,6 +131,12 @@
         <div class="stand-zeile" id="titel-stand">
           <span class="erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span></span>
           <span class="karma" data-karma><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span class="karma-text"></span></span>
+        </div>
+        <!-- 16: Shop und Tagesgeschenk, nur mit Anschluss -->
+        <div class="titel-coins">
+          <button type="button" id="k-titel-shop" data-klang="tafel_auf" class="pille coins-titel versteckt" data-coins><img alt="" /><strong></strong><span class="coins-shop" data-t="shop"></span></button>
+          <button type="button" id="k-titel-geschenk" data-klang="bestaetigen" class="pille geschenk-titel versteckt"><span data-t="tagesgeschenk"></span><img src="./oberflaeche/veto-coin.webp" loading="lazy" alt="" /><strong id="tg-zahl"></strong></button>
+          <span id="tg-meldung" class="pille geschenk-meldung versteckt" role="status"></span>
         </div>
       </div>
       <nav class="titel-menue" data-t-aria="hauptmenue">
@@ -170,6 +176,8 @@
           <p class="erholung tw-erholung" id="tw-erholung" data-erholung><img data-z="napf" alt="" /><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-satz"></span></p><!-- 6i; 11: Satz zum Aussehen -->
         </div>
         <p class="tier-zeile" id="tw-zeile"></p>
+        <div class="mit versteckt" data-mit role="group" data-t-aria="mitnehmen" id="tw-mit"></div><!-- 16 -->
+        <p class="energie-frei versteckt" data-energie-frei="freier_lauf"></p>
         <div class="tw-knoepfe"><!-- 13 -->
           <button type="button" id="k-tw-aussehen" class="tw-wahl" data-klang="bestaetigen" data-t="auswahlAussehen"></button>
           <button type="button" id="k-tw-begleiter" class="tw-wahl" data-klang="bestaetigen"><span id="tw-begleiter-name"></span></button>
@@ -443,6 +451,20 @@
       </div>
     </section>
 
+    <!-- 16: Shop (nur mit Server, nur vom Titel aus) -->
+    <section id="shop" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="shop-titel" aria-describedby="shop-satz">
+      <div class="tafel shop-tafel">
+        <h2 class="tafel-kopf" id="shop-titel" data-t="shop"></h2>
+        <span class="shop-guthaben" data-coins><span data-t="auffuellenGuthaben"></span><img alt="" /><strong></strong></span>
+        <div class="shop-inhalt" id="shop-inhalt"></div>
+        <p class="shop-satz" id="shop-satz" aria-live="polite"></p>
+        <div class="knopf-reihe">
+          <button type="button" id="k-shop-zu" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
+          <button type="button" id="k-shop-kaufen" data-klang="bestaetigen" class="knopf knopf-haupt"></button>
+        </div>
+      </div>
+    </section>
+
     <!-- Sequenzen (nur zum Testen) -->
     <section id="sequenzen" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="sq-titel">
       <div class="tafel tafel-schmal">
@@ -476,6 +498,7 @@
         </div>
         <div class="e-rechts">
           <div class="platte aufgaben-liste e-aufgaben" id="e-aufgaben"></div>
+          <p class="ee-coins versteckt" id="e-coins" data-coins-bild><img src="./oberflaeche/veto-coin.webp" loading="lazy" width="24" height="24" alt="" /><span id="e-coins-text"></span></p><!-- 16 -->
           <div class="platte napf-zeile" id="e-napf">
             <p class="napf-plus"><img data-z="napf" alt="" /><strong id="e-napf-plus"></strong><strong class="karma-plus"><svg class="karma-zeichen" aria-hidden="true"><use href="#i-karma" /></svg><span id="e-karma-plus"></span></strong></p>
             <p class="erholung" data-erholung><span class="erholung-stufe"></span><span class="erholung-leiste"></span><span class="erholung-rest"></span></p>
@@ -506,6 +529,8 @@
           <div class="platte kt-ziele" id="kt-ziele"></div>
           <div class="platte platte-zeile kt-beste" id="kt-beste"><span data-t="besteWertung"></span><span class="kt-beste-wert" id="kt-beste-wert"></span></div>
           <div class="platte platte-zeile kt-energie" id="kt-energie"><span class="kt-vorrat-name"><img class="energie-zeichen" data-z="energie" alt="" /><span data-t="energie"></span></span><span class="energie-vorrat" data-energie><strong class="energie-zahl"></strong><span class="energie-zeit"></span></span></div><!-- 6i -->
+          <p class="energie-frei versteckt" data-energie-frei="etappe"></p><!-- 16 -->
+          <div class="mit versteckt" data-mit role="group" data-t-aria="mitnehmen" id="kt-mit"></div>
           <p class="tafel-text kt-gesperrt versteckt" id="kt-gesperrt"></p>
           <div class="knopf-reihe">
             <button type="button" id="k-kt-zurueck" data-klang="zurueck" class="knopf knopf-zweit" data-t="zurueck"></button>
