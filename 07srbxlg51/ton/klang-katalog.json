@@ -566,5 +566,95 @@
     "dauer": 6.69
    }
   ]
+ },
+ "stimme-ankunft2": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-ankunft2",
+    "dauer": 8.28
+   }
+  ]
+ },
+ "stimme-e10": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e10",
+    "dauer": 7.39
+   }
+  ]
+ },
+ "stimme-e11": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e11",
+    "dauer": 6.53
+   }
+  ]
+ },
+ "stimme-e12": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e12",
+    "dauer": 4.68
+   }
+  ]
+ },
+ "stimme-e13": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e13",
+    "dauer": 7.89
+   }
+  ]
+ },
+ "stimme-e14": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e14",
+    "dauer": 8.2
+   }
+  ]
+ },
+ "stimme-e15": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e15",
+    "dauer": 4.44
+   }
+  ]
+ },
+ "stimme-e16": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e16",
+    "dauer": 5.72
+   }
+  ]
+ },
+ "stimme-e9": {
+  "art": "stimme",
+  "zielLautheit": -21,
+  "dateien": [
+   {
+    "datei": "stimme-e9",
+    "dauer": 7.71
+   }
+  ]
  }
 }

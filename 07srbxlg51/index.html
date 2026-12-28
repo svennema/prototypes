@@ -17,8 +17,8 @@
     <link rel="preload" as="image" href="./oberflaeche/start-quer.webp" media="(orientation: landscape)" fetchpriority="high" />
     <link rel="preload" as="image" href="./oberflaeche/logo.webp" fetchpriority="high" />
     <title>VETO-ESCAPE</title>
-    <script type="module" fetchpriority="low" crossorigin src="./assets/index-Flgd8YjI.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-8TjO6n0N.css">
+    <script type="module" fetchpriority="low" crossorigin src="./assets/index-Cagv7GfC.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-YXiUMBQq.css">
   </head>
   <body>
     <!-- Schritt 6h (runde Oberfläche): alle sichtbaren Texte kommen aus spielewelt/oberflaeche.json (data-t), alle Bilder setzt
@@ -425,17 +425,25 @@
       </form>
     </section>
 
-    <!-- 6i: Energie leer (nur die Wartezeit) -->
+    <!-- 6i: Energie leer; 17: mit Auffüllen oder dem Weg zum Shop (nur mit Server) -->
     <section id="energie-leer" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="el-titel" aria-describedby="el-satz">
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="el-titel" data-t="energieLeer"></h2>
         <p class="tafel-text" id="el-satz"></p>
         <div class="platte el-warten" id="el-warten"><img data-z="energie" alt="" /><span data-t="energieWarten"></span><strong class="el-zeit" id="el-zeit"></strong></div>
-        <div class="knopf-spalte"><button type="button" id="k-el-zu" data-klang="zurueck" class="knopf knopf-haupt" data-t="verstanden"></button></div>
+        <div class="platte el-angebot versteckt" id="el-angebot">
+          <img src="./oberflaeche/veto-coin.webp" loading="lazy" alt="" />
+          <p><span id="el-preis"></span> <strong id="el-fehlt"></strong> <small id="el-euro"></small></p>
+        </div>
+        <p class="af-meldung el-meldung" id="el-meldung" aria-live="polite"></p>
+        <div class="knopf-spalte">
+          <button type="button" id="k-el-ja" data-klang="bestaetigen" class="knopf knopf-haupt versteckt"></button>
+          <button type="button" id="k-el-zu" data-klang="zurueck" class="knopf knopf-haupt" data-t="schliessen"></button>
+        </div>
       </div>
     </section>
 
-    <!-- 15: Energie auffüllen (nur mit Server, nur aus den Einstellungen) -->
+    <!-- 15: Energie auffüllen (nur mit Server, aus den Einstellungen) -->
     <section id="auffuellen" class="ansicht mitte ueber versteckt" role="dialog" aria-modal="true" aria-labelledby="af-titel" aria-describedby="af-satz">
       <div class="tafel tafel-schmal">
         <h2 class="tafel-kopf" id="af-titel" data-t="auffuellen"></h2>
