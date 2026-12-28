@@ -1,0 +1,175 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 25989,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6998,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 6998,
+      "max": [
+        4.293020725250244,
+        3.999999761581421,
+        2.1273961067199707
+      ],
+      "min": [
+        -4.293020725250244,
+        0,
+        -2.1273961067199707
+      ],
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 6998,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 51980,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 51980,
+      "byteLength": 223936,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Color_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "mimeType": "image/webp",
+      "uri": "neu_felsbogen_0.webp"
+    },
+    {
+      "name": "ORM_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "mimeType": "image/webp",
+      "uri": "neu_felsbogen_1.webp"
+    },
+    {
+      "name": "NormalGL_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "mimeType": "image/webp",
+      "uri": "neu_felsbogen_2.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "neu_felsbogen.bin",
+      "byteLength": 275916
+    }
+  ],
+  "materials": [
+    {
+      "name": "material_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "mesh_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "extras": {
+        "name": "mesh_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "NORMAL": 1,
+            "POSITION": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "node_cc6830c0-6a6c-4463-85d7-ea5d2404ab6c",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
