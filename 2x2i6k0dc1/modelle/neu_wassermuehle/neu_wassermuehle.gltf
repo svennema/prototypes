@@ -1,0 +1,175 @@
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 47856,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10381,
+      "max": [
+        3.206716299057007,
+        6.5,
+        3.1062538623809814
+      ],
+      "min": [
+        -3.206716299057007,
+        0,
+        -3.1062538623809814
+      ],
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5126,
+      "count": 10381,
+      "bufferView": 1,
+      "byteOffset": 12
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5126,
+      "count": 10381,
+      "bufferView": 1,
+      "byteOffset": 24
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 95712,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 95712,
+      "byteLength": 332192,
+      "byteStride": 32,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 2
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "Color_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "mimeType": "image/webp",
+      "uri": "neu_wassermuehle_0.webp"
+    },
+    {
+      "name": "ORM_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "mimeType": "image/webp",
+      "uri": "neu_wassermuehle_1.webp"
+    },
+    {
+      "name": "NormalGL_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "mimeType": "image/webp",
+      "uri": "neu_wassermuehle_2.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "neu_wassermuehle.bin",
+      "byteLength": 427904
+    }
+  ],
+  "materials": [
+    {
+      "name": "tripo_material_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "pbrMetallicRoughness": {
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicRoughnessTexture": {
+          "index": 2
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "extras": {
+        "name": "tripo_mesh_85fe3156-7330-44c0-959c-f706ecac40d5"
+      },
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_85fe3156-7330-44c0-959c-f706ecac40d5",
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}
