@@ -1,1 +1,174 @@
-{"asset":{"generator":"glTF-Transform v4.5.1","version":"2.0"},"accessors":[{"type":"SCALAR","componentType":5123,"count":9474,"bufferView":0,"byteOffset":0},{"type":"VEC3","componentType":5122,"count":1644,"max":[14061,14673,32767],"min":[-14061,-14673,-32767],"normalized":true,"bufferView":1,"byteOffset":0},{"type":"VEC3","componentType":5122,"count":1644,"normalized":true,"bufferView":1,"byteOffset":8},{"type":"VEC4","componentType":5121,"count":1644,"normalized":true,"bufferView":1,"byteOffset":16}],"bufferViews":[{"buffer":0,"byteOffset":0,"byteLength":18948,"target":34963},{"buffer":0,"byteOffset":18948,"byteLength":32880,"byteStride":20,"target":34962}],"buffers":[{"uri":"gast_transporter.bin","byteLength":51828}],"materials":[{"name":"lack","doubleSided":true,"pbrMetallicRoughness":{"baseColorFactor":[0.800000011920929,0.800000011920929,0.800000011920929,1],"roughnessFactor":0.41999998688697815,"metallicFactor":0}}],"meshes":[{"name":"kasten.001","primitives":[{"attributes":{"POSITION":1,"NORMAL":2,"COLOR_0":3},"mode":4,"material":0,"indices":0}]}],"nodes":[{"name":"gast_transporter","translation":[0,1.2000000476837158,0],"scale":[2.680000066757202,2.680000066757202,2.680000066757202],"mesh":0}],"scenes":[{"name":"Scene","nodes":[0]}],"scene":0,"extensionsUsed":["KHR_mesh_quantization"],"extensionsRequired":["KHR_mesh_quantization"]}
+{
+  "asset": {
+    "generator": "glTF-Transform v4.5.1",
+    "version": "2.0"
+  },
+  "accessors": [
+    {
+      "type": "SCALAR",
+      "componentType": 5123,
+      "count": 16497,
+      "bufferView": 0,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7657,
+      "max": [
+        16053,
+        18214,
+        32767
+      ],
+      "min": [
+        -16053,
+        -18214,
+        -32767
+      ],
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 0
+    },
+    {
+      "type": "VEC3",
+      "componentType": 5122,
+      "count": 7657,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 8
+    },
+    {
+      "type": "VEC2",
+      "componentType": 5123,
+      "count": 7657,
+      "normalized": true,
+      "bufferView": 1,
+      "byteOffset": 16
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 32996,
+      "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 32996,
+      "byteLength": 153140,
+      "byteStride": 20,
+      "target": 34962
+    }
+  ],
+  "samplers": [
+    {
+      "magFilter": 9729,
+      "minFilter": 9987,
+      "wrapS": 10497,
+      "wrapT": 10497
+    }
+  ],
+  "textures": [
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 1
+        }
+      }
+    },
+    {
+      "sampler": 0,
+      "extensions": {
+        "EXT_texture_webp": {
+          "source": 0
+        }
+      }
+    }
+  ],
+  "images": [
+    {
+      "name": "normale",
+      "mimeType": "image/webp",
+      "uri": "gast_transporter_normale.webp"
+    },
+    {
+      "name": "farbe",
+      "mimeType": "image/webp",
+      "uri": "gast_transporter_farbe.webp"
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "gast_transporter.bin",
+      "byteLength": 186136
+    }
+  ],
+  "materials": [
+    {
+      "name": "lack",
+      "doubleSided": true,
+      "pbrMetallicRoughness": {
+        "roughnessFactor": 0.55,
+        "metallicFactor": 0,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "normalTexture": {
+        "index": 1
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "tripo_mesh_6f1a0d3f-23c5-4ad1-bab2-c89a73f1fdb1.001",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 1,
+            "NORMAL": 2,
+            "TEXCOORD_0": 3
+          },
+          "mode": 4,
+          "material": 0,
+          "indices": 0
+        }
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "tripo_node_6f1a0d3f-23c5-4ad1-bab2-c89a73f1fdb1.001",
+      "translation": [
+        0,
+        1.3617750406265259,
+        0
+      ],
+      "scale": [
+        2.450000047683716,
+        2.450000047683716,
+        2.450000047683716
+      ],
+      "mesh": 0
+    }
+  ],
+  "scenes": [
+    {
+      "name": "Scene",
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "scene": 0,
+  "extensionsUsed": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "extensionsRequired": [
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ]
+}

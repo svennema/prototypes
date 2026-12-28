@@ -7,22 +7,22 @@
     {
       "type": "SCALAR",
       "componentType": 5123,
-      "count": 1692,
+      "count": 2550,
       "bufferView": 0,
       "byteOffset": 0
     },
     {
       "type": "VEC3",
       "componentType": 5122,
-      "count": 959,
+      "count": 1471,
       "max": [
-        18086,
-        22918,
+        11277,
+        15609,
         32767
       ],
       "min": [
-        -18086,
-        -22918,
+        -11277,
+        -15609,
         -32767
       ],
       "normalized": true,
@@ -32,7 +32,7 @@
     {
       "type": "VEC3",
       "componentType": 5120,
-      "count": 959,
+      "count": 1471,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 8
@@ -40,7 +40,7 @@
     {
       "type": "VEC2",
       "componentType": 5123,
-      "count": 959,
+      "count": 1471,
       "normalized": true,
       "bufferView": 1,
       "byteOffset": 12
@@ -50,13 +50,13 @@
     {
       "buffer": 0,
       "byteOffset": 0,
-      "byteLength": 3384,
+      "byteLength": 5100,
       "target": 34963
     },
     {
       "buffer": 0,
-      "byteOffset": 3384,
-      "byteLength": 15344,
+      "byteOffset": 5100,
+      "byteLength": 23536,
       "byteStride": 16,
       "target": 34962
     }
@@ -85,15 +85,16 @@
   "buffers": [
     {
       "uri": "fr_fangwagen_fern.bin",
-      "byteLength": 18728
+      "byteLength": 28636
     }
   ],
   "materials": [
     {
       "name": "fr_fangwagen_fern",
+      "doubleSided": true,
       "pbrMetallicRoughness": {
-        "roughnessFactor": 0.6415708205279183,
-        "metallicFactor": 0.07378388947131587,
+        "roughnessFactor": 0.6000000238418579,
+        "metallicFactor": 0,
         "baseColorTexture": {
           "index": 0
         }
@@ -102,7 +103,7 @@
   ],
   "meshes": [
     {
-      "name": "tripo_mesh_210ccd69-842c-408c-9cc2-2c69c0f6bd19.001",
+      "name": "tripo_mesh_000f94b4-2be0-41b0-afbc-39b467e1bcbc.002",
       "primitives": [
         {
           "attributes": {
@@ -121,14 +122,14 @@
     {
       "name": "fern",
       "translation": [
-        0.0004760622978210449,
-        1.8267921255901456,
-        -0.021741390228271484
+        -0.0090179443359375,
+        1.2463315967470407,
+        0.004078388214111328
       ],
       "scale": [
-        2.578258514404297,
-        2.578258514404297,
-        2.578258514404297
+        2.595921516418457,
+        2.595921516418457,
+        2.595921516418457
       ],
       "mesh": 0
     }
